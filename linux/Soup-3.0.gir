@@ -3674,20 +3674,20 @@ use a subclass for that.</doc>
       <virtual-method name="is_persistent" invoker="is_persistent">
         <doc xml:space="preserve"
              filename="libsoup/cookies/soup-cookie-jar.c"
-             line="1125">Gets whether @jar stores cookies persistenly.</doc>
+             line="1136">Gets whether @jar stores cookies persistenly.</doc>
         <source-position filename="libsoup/cookies/soup-cookie-jar.h"
                          line="35"/>
         <return-value transfer-ownership="none">
           <doc xml:space="preserve"
                filename="libsoup/cookies/soup-cookie-jar.c"
-               line="1131">%TRUE if @jar storage is persistent or %FALSE otherwise.</doc>
+               line="1142">%TRUE if @jar storage is persistent or %FALSE otherwise.</doc>
           <type name="gboolean" c:type="gboolean"/>
         </return-value>
         <parameters>
           <instance-parameter name="jar" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="libsoup/cookies/soup-cookie-jar.c"
-                 line="1127">a #SoupCookieJar</doc>
+                 line="1138">a #SoupCookieJar</doc>
             <type name="CookieJar" c:type="SoupCookieJar*"/>
           </instance-parameter>
         </parameters>
@@ -3835,7 +3835,7 @@ For secure cookies to work properly you may want to use
       <method name="all_cookies" c:identifier="soup_cookie_jar_all_cookies">
         <doc xml:space="preserve"
              filename="libsoup/cookies/soup-cookie-jar.c"
-             line="963">Constructs a [struct@GLib.List] with every cookie inside the @jar.
+             line="974">Constructs a [struct@GLib.List] with every cookie inside the @jar.
 
 The cookies in the list are a copy of the original, so
 you have to free them when you are done with them.
@@ -3846,7 +3846,7 @@ For historical reasons this list is in reverse order.</doc>
         <return-value transfer-ownership="full">
           <doc xml:space="preserve"
                filename="libsoup/cookies/soup-cookie-jar.c"
-               line="974">a #GSList
+               line="985">a #GSList
   with all the cookies in the @jar.</doc>
           <type name="GLib.SList" c:type="GSList*">
             <type name="Cookie"/>
@@ -3856,7 +3856,7 @@ For historical reasons this list is in reverse order.</doc>
           <instance-parameter name="jar" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="libsoup/cookies/soup-cookie-jar.c"
-                 line="965">a #SoupCookieJar</doc>
+                 line="976">a #SoupCookieJar</doc>
             <type name="CookieJar" c:type="SoupCookieJar*"/>
           </instance-parameter>
         </parameters>
@@ -3865,7 +3865,7 @@ For historical reasons this list is in reverse order.</doc>
               c:identifier="soup_cookie_jar_delete_cookie">
         <doc xml:space="preserve"
              filename="libsoup/cookies/soup-cookie-jar.c"
-             line="1004">Deletes @cookie from @jar.
+             line="1015">Deletes @cookie from @jar.
 
 Emits the [signal@CookieJar::changed] signal.</doc>
         <source-position filename="libsoup/cookies/soup-cookie-jar.h"
@@ -3877,13 +3877,13 @@ Emits the [signal@CookieJar::changed] signal.</doc>
           <instance-parameter name="jar" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="libsoup/cookies/soup-cookie-jar.c"
-                 line="1006">a #SoupCookieJar</doc>
+                 line="1017">a #SoupCookieJar</doc>
             <type name="CookieJar" c:type="SoupCookieJar*"/>
           </instance-parameter>
           <parameter name="cookie" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="libsoup/cookies/soup-cookie-jar.c"
-                 line="1007">a #SoupCookie</doc>
+                 line="1018">a #SoupCookie</doc>
             <type name="Cookie" c:type="SoupCookie*"/>
           </parameter>
         </parameters>
@@ -3894,13 +3894,13 @@ Emits the [signal@CookieJar::changed] signal.</doc>
         <attribute name="org.gtk.Method.get_property" value="accept-policy"/>
         <doc xml:space="preserve"
              filename="libsoup/cookies/soup-cookie-jar.c"
-             line="1083">Gets @jar's [enum@CookieJarAcceptPolicy].</doc>
+             line="1094">Gets @jar's [enum@CookieJarAcceptPolicy].</doc>
         <source-position filename="libsoup/cookies/soup-cookie-jar.h"
                          line="102"/>
         <return-value transfer-ownership="none">
           <doc xml:space="preserve"
                filename="libsoup/cookies/soup-cookie-jar.c"
-               line="1089">the #SoupCookieJarAcceptPolicy set in the @jar</doc>
+               line="1100">the #SoupCookieJarAcceptPolicy set in the @jar</doc>
           <type name="CookieJarAcceptPolicy"
                 c:type="SoupCookieJarAcceptPolicy"/>
         </return-value>
@@ -3908,7 +3908,7 @@ Emits the [signal@CookieJar::changed] signal.</doc>
           <instance-parameter name="jar" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="libsoup/cookies/soup-cookie-jar.c"
-                 line="1085">a #SoupCookieJar</doc>
+                 line="1096">a #SoupCookieJar</doc>
             <type name="CookieJar" c:type="SoupCookieJar*"/>
           </instance-parameter>
         </parameters>
@@ -4082,20 +4082,20 @@ this.</doc>
               c:identifier="soup_cookie_jar_is_persistent">
         <doc xml:space="preserve"
              filename="libsoup/cookies/soup-cookie-jar.c"
-             line="1125">Gets whether @jar stores cookies persistenly.</doc>
+             line="1136">Gets whether @jar stores cookies persistenly.</doc>
         <source-position filename="libsoup/cookies/soup-cookie-jar.h"
                          line="104"/>
         <return-value transfer-ownership="none">
           <doc xml:space="preserve"
                filename="libsoup/cookies/soup-cookie-jar.c"
-               line="1131">%TRUE if @jar storage is persistent or %FALSE otherwise.</doc>
+               line="1142">%TRUE if @jar storage is persistent or %FALSE otherwise.</doc>
           <type name="gboolean" c:type="gboolean"/>
         </return-value>
         <parameters>
           <instance-parameter name="jar" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="libsoup/cookies/soup-cookie-jar.c"
-                 line="1127">a #SoupCookieJar</doc>
+                 line="1138">a #SoupCookieJar</doc>
             <type name="CookieJar" c:type="SoupCookieJar*"/>
           </instance-parameter>
         </parameters>
@@ -4106,7 +4106,7 @@ this.</doc>
         <attribute name="org.gtk.Method.set_property" value="accept-policy"/>
         <doc xml:space="preserve"
              filename="libsoup/cookies/soup-cookie-jar.c"
-             line="1102">Sets @policy as the cookie acceptance policy for @jar.</doc>
+             line="1113">Sets @policy as the cookie acceptance policy for @jar.</doc>
         <source-position filename="libsoup/cookies/soup-cookie-jar.h"
                          line="99"/>
         <return-value transfer-ownership="none">
@@ -4116,13 +4116,13 @@ this.</doc>
           <instance-parameter name="jar" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="libsoup/cookies/soup-cookie-jar.c"
-                 line="1104">a #SoupCookieJar</doc>
+                 line="1115">a #SoupCookieJar</doc>
             <type name="CookieJar" c:type="SoupCookieJar*"/>
           </instance-parameter>
           <parameter name="policy" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="libsoup/cookies/soup-cookie-jar.c"
-                 line="1105">a #SoupCookieJarAcceptPolicy</doc>
+                 line="1116">a #SoupCookieJarAcceptPolicy</doc>
             <type name="CookieJarAcceptPolicy"
                   c:type="SoupCookieJarAcceptPolicy"/>
           </parameter>
@@ -4278,7 +4278,7 @@ new value.</doc>
                  c:type="SoupCookieJarAcceptPolicy">
       <doc xml:space="preserve"
            filename="libsoup/cookies/soup-cookie-jar.c"
-           line="1050">The policy for accepting or rejecting cookies returned in
+           line="1061">The policy for accepting or rejecting cookies returned in
 responses.</doc>
       <member name="always"
               value="0"
@@ -4287,7 +4287,7 @@ responses.</doc>
               glib:name="SOUP_COOKIE_JAR_ACCEPT_ALWAYS">
         <doc xml:space="preserve"
              filename="libsoup/cookies/soup-cookie-jar.c"
-             line="1052">accept all cookies unconditionally.</doc>
+             line="1063">accept all cookies unconditionally.</doc>
       </member>
       <member name="never"
               value="1"
@@ -4296,7 +4296,7 @@ responses.</doc>
               glib:name="SOUP_COOKIE_JAR_ACCEPT_NEVER">
         <doc xml:space="preserve"
              filename="libsoup/cookies/soup-cookie-jar.c"
-             line="1053">reject all cookies unconditionally.</doc>
+             line="1064">reject all cookies unconditionally.</doc>
       </member>
       <member name="no_third_party"
               value="2"
@@ -4305,7 +4305,7 @@ responses.</doc>
               glib:name="SOUP_COOKIE_JAR_ACCEPT_NO_THIRD_PARTY">
         <doc xml:space="preserve"
              filename="libsoup/cookies/soup-cookie-jar.c"
-             line="1054">accept all cookies set by the main
+             line="1065">accept all cookies set by the main
   document loaded in the application using libsoup. An example of the most
   common case, web browsers, would be: If http://www.example.com is the page
   loaded, accept all cookies set by example.com, but if a resource from
@@ -4324,7 +4324,7 @@ responses.</doc>
               glib:name="SOUP_COOKIE_JAR_ACCEPT_GRANDFATHERED_THIRD_PARTY">
         <doc xml:space="preserve"
              filename="libsoup/cookies/soup-cookie-jar.c"
-             line="1065">accept all cookies set by
+             line="1076">accept all cookies set by
   the main document loaded in the application using libsoup, and from domains
   that have previously set at least one cookie when loaded as the main
   document. An example of the most common case, web browsers, would be: if
@@ -4367,14 +4367,14 @@ responses.</doc>
           <return-value transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="libsoup/cookies/soup-cookie-jar.c"
-                 line="1131">%TRUE if @jar storage is persistent or %FALSE otherwise.</doc>
+                 line="1142">%TRUE if @jar storage is persistent or %FALSE otherwise.</doc>
             <type name="gboolean" c:type="gboolean"/>
           </return-value>
           <parameters>
             <parameter name="jar" transfer-ownership="none">
               <doc xml:space="preserve"
                    filename="libsoup/cookies/soup-cookie-jar.c"
-                   line="1127">a #SoupCookieJar</doc>
+                   line="1138">a #SoupCookieJar</doc>
               <type name="CookieJar" c:type="SoupCookieJar*"/>
             </parameter>
           </parameters>
@@ -6324,7 +6324,7 @@ time.</doc>
       <source-position filename="libsoup/soup-version.h" line="14"/>
       <type name="gint" c:type="gint"/>
     </constant>
-    <constant name="MICRO_VERSION" value="0" c:type="SOUP_MICRO_VERSION">
+    <constant name="MICRO_VERSION" value="1" c:type="SOUP_MICRO_VERSION">
       <doc xml:space="preserve"
            filename="libsoup/soup-version.c"
            line="32">Like [func@get_micro_version], but from the headers used at
@@ -13986,14 +13986,14 @@ requests.</doc>
               c:identifier="soup_session_get_async_result_message">
         <doc xml:space="preserve"
              filename="libsoup/soup-session.c"
-             line="3700">Gets the [class@Message] of the @result asynchronous operation This is useful
+             line="3720">Gets the [class@Message] of the @result asynchronous operation This is useful
 to get the [class@Message] of an asynchronous operation started by @session
 from its [callback@Gio.AsyncReadyCallback].</doc>
         <source-position filename="libsoup/soup-session.h" line="193"/>
         <return-value transfer-ownership="none" nullable="1">
           <doc xml:space="preserve"
                filename="libsoup/soup-session.c"
-               line="3709">a #SoupMessage or
+               line="3729">a #SoupMessage or
   %NULL if @result is not a valid @session async operation result.</doc>
           <type name="Message" c:type="SoupMessage*"/>
         </return-value>
@@ -14001,13 +14001,13 @@ from its [callback@Gio.AsyncReadyCallback].</doc>
           <instance-parameter name="session" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="libsoup/soup-session.c"
-                 line="3702">a #SoupSession</doc>
+                 line="3722">a #SoupSession</doc>
             <type name="Session" c:type="SoupSession*"/>
           </instance-parameter>
           <parameter name="result" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="libsoup/soup-session.c"
-                 line="3703">the #GAsyncResult passed to your callback</doc>
+                 line="3723">the #GAsyncResult passed to your callback</doc>
             <type name="Gio.AsyncResult" c:type="GAsyncResult*"/>
           </parameter>
         </parameters>
@@ -14344,7 +14344,7 @@ some class managed by another feature, such as [class@Auth]).</doc>
               glib:finish-func="preconnect_finish">
         <doc xml:space="preserve"
              filename="libsoup/soup-session.c"
-             line="3959">Start a preconnection to @msg.
+             line="3979">Start a preconnection to @msg.
 
 Once the connection is done, it will remain in idle state so that it can be
 reused by future requests. If there's already an idle connection for the
@@ -14363,19 +14363,19 @@ The operation finishes when the connection is done or an error occurred.</doc>
           <instance-parameter name="session" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="libsoup/soup-session.c"
-                 line="3961">a #SoupSession</doc>
+                 line="3981">a #SoupSession</doc>
             <type name="Session" c:type="SoupSession*"/>
           </instance-parameter>
           <parameter name="msg" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="libsoup/soup-session.c"
-                 line="3962">a #SoupMessage</doc>
+                 line="3982">a #SoupMessage</doc>
             <type name="Message" c:type="SoupMessage*"/>
           </parameter>
           <parameter name="io_priority" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="libsoup/soup-session.c"
-                 line="3963">the I/O priority of the request</doc>
+                 line="3983">the I/O priority of the request</doc>
             <type name="gint" c:type="int"/>
           </parameter>
           <parameter name="cancellable"
@@ -14384,7 +14384,7 @@ The operation finishes when the connection is done or an error occurred.</doc>
                      allow-none="1">
             <doc xml:space="preserve"
                  filename="libsoup/soup-session.c"
-                 line="3964">a #GCancellable</doc>
+                 line="3984">a #GCancellable</doc>
             <type name="Gio.Cancellable" c:type="GCancellable*"/>
           </parameter>
           <parameter name="callback"
@@ -14395,7 +14395,7 @@ The operation finishes when the connection is done or an error occurred.</doc>
                      closure="4">
             <doc xml:space="preserve"
                  filename="libsoup/soup-session.c"
-                 line="3965">the callback to invoke when the operation finishes</doc>
+                 line="3985">the callback to invoke when the operation finishes</doc>
             <type name="Gio.AsyncReadyCallback" c:type="GAsyncReadyCallback"/>
           </parameter>
           <parameter name="user_data"
@@ -14404,7 +14404,7 @@ The operation finishes when the connection is done or an error occurred.</doc>
                      allow-none="1">
             <doc xml:space="preserve"
                  filename="libsoup/soup-session.c"
-                 line="3966">data for @progress_callback and @callback</doc>
+                 line="3986">data for @progress_callback and @callback</doc>
             <type name="gpointer" c:type="gpointer"/>
           </parameter>
         </parameters>
@@ -14414,25 +14414,25 @@ The operation finishes when the connection is done or an error occurred.</doc>
               throws="1">
         <doc xml:space="preserve"
              filename="libsoup/soup-session.c"
-             line="4014">Complete a preconnect async operation started with [method@Session.preconnect_async].</doc>
+             line="4034">Complete a preconnect async operation started with [method@Session.preconnect_async].</doc>
         <source-position filename="libsoup/soup-session.h" line="243"/>
         <return-value transfer-ownership="none">
           <doc xml:space="preserve"
                filename="libsoup/soup-session.c"
-               line="4022">%TRUE if the preconnect succeeded, or %FALSE in case of error.</doc>
+               line="4042">%TRUE if the preconnect succeeded, or %FALSE in case of error.</doc>
           <type name="gboolean" c:type="gboolean"/>
         </return-value>
         <parameters>
           <instance-parameter name="session" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="libsoup/soup-session.c"
-                 line="4016">a #SoupSession</doc>
+                 line="4036">a #SoupSession</doc>
             <type name="Session" c:type="SoupSession*"/>
           </instance-parameter>
           <parameter name="result" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="libsoup/soup-session.c"
-                 line="4017">the #GAsyncResult passed to your callback</doc>
+                 line="4037">the #GAsyncResult passed to your callback</doc>
             <type name="Gio.AsyncResult" c:type="GAsyncResult*"/>
           </parameter>
         </parameters>
@@ -14491,7 +14491,7 @@ The operation finishes when the connection is done or an error occurred.</doc>
               glib:async-func="send_async">
         <doc xml:space="preserve"
              filename="libsoup/soup-session.c"
-             line="3250">Synchronously sends @msg and waits for the beginning of a response.
+             line="3270">Synchronously sends @msg and waits for the beginning of a response.
 
 On success, a [class@Gio.InputStream] will be returned which you can use to
 read the response body. ("Success" here means only that an HTTP
@@ -14516,7 +14516,7 @@ and [error@Gio.TlsError] which you may want to specifically handle.</doc>
         <return-value transfer-ownership="full">
           <doc xml:space="preserve"
                filename="libsoup/soup-session.c"
-               line="3279">a #GInputStream for reading the
+               line="3299">a #GInputStream for reading the
   response body, or %NULL on error.</doc>
           <type name="Gio.InputStream" c:type="GInputStream*"/>
         </return-value>
@@ -14524,13 +14524,13 @@ and [error@Gio.TlsError] which you may want to specifically handle.</doc>
           <instance-parameter name="session" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="libsoup/soup-session.c"
-                 line="3252">a #SoupSession</doc>
+                 line="3272">a #SoupSession</doc>
             <type name="Session" c:type="SoupSession*"/>
           </instance-parameter>
           <parameter name="msg" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="libsoup/soup-session.c"
-                 line="3253">a #SoupMessage</doc>
+                 line="3273">a #SoupMessage</doc>
             <type name="Message" c:type="SoupMessage*"/>
           </parameter>
           <parameter name="cancellable"
@@ -14539,7 +14539,7 @@ and [error@Gio.TlsError] which you may want to specifically handle.</doc>
                      allow-none="1">
             <doc xml:space="preserve"
                  filename="libsoup/soup-session.c"
-                 line="3254">a #GCancellable</doc>
+                 line="3274">a #GCancellable</doc>
             <type name="Gio.Cancellable" c:type="GCancellable*"/>
           </parameter>
         </parameters>
@@ -14550,7 +14550,7 @@ and [error@Gio.TlsError] which you may want to specifically handle.</doc>
               glib:async-func="send_and_read_async">
         <doc xml:space="preserve"
              filename="libsoup/soup-session.c"
-             line="3489">Synchronously sends @msg and reads the response body.
+             line="3509">Synchronously sends @msg and reads the response body.
 
 On success, a [struct@GLib.Bytes] will be returned with the response body.
 This function should only be used when the resource to be retrieved
@@ -14561,20 +14561,20 @@ See [method@Session.send] for more details on the general semantics.</doc>
         <return-value transfer-ownership="full">
           <doc xml:space="preserve"
                filename="libsoup/soup-session.c"
-               line="3504">a #GBytes, or %NULL on error.</doc>
+               line="3524">a #GBytes, or %NULL on error.</doc>
           <type name="GLib.Bytes" c:type="GBytes*"/>
         </return-value>
         <parameters>
           <instance-parameter name="session" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="libsoup/soup-session.c"
-                 line="3491">a #SoupSession</doc>
+                 line="3511">a #SoupSession</doc>
             <type name="Session" c:type="SoupSession*"/>
           </instance-parameter>
           <parameter name="msg" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="libsoup/soup-session.c"
-                 line="3492">a #SoupMessage</doc>
+                 line="3512">a #SoupMessage</doc>
             <type name="Message" c:type="SoupMessage*"/>
           </parameter>
           <parameter name="cancellable"
@@ -14583,7 +14583,7 @@ See [method@Session.send] for more details on the general semantics.</doc>
                      allow-none="1">
             <doc xml:space="preserve"
                  filename="libsoup/soup-session.c"
-                 line="3493">a #GCancellable</doc>
+                 line="3513">a #GCancellable</doc>
             <type name="Gio.Cancellable" c:type="GCancellable*"/>
           </parameter>
         </parameters>
@@ -14594,7 +14594,7 @@ See [method@Session.send] for more details on the general semantics.</doc>
               glib:sync-func="send_and_read">
         <doc xml:space="preserve"
              filename="libsoup/soup-session.c"
-             line="3418">Asynchronously sends @msg and reads the response body.
+             line="3438">Asynchronously sends @msg and reads the response body.
 
 When @callback is called, then either @msg has been sent, and its response
 body read, or else an error has occurred. This function should only be used
@@ -14611,19 +14611,19 @@ See [method@Session.send] for more details on the general semantics.</doc>
           <instance-parameter name="session" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="libsoup/soup-session.c"
-                 line="3420">a #SoupSession</doc>
+                 line="3440">a #SoupSession</doc>
             <type name="Session" c:type="SoupSession*"/>
           </instance-parameter>
           <parameter name="msg" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="libsoup/soup-session.c"
-                 line="3421">a #SoupMessage</doc>
+                 line="3441">a #SoupMessage</doc>
             <type name="Message" c:type="SoupMessage*"/>
           </parameter>
           <parameter name="io_priority" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="libsoup/soup-session.c"
-                 line="3422">the I/O priority of the request</doc>
+                 line="3442">the I/O priority of the request</doc>
             <type name="gint" c:type="int"/>
           </parameter>
           <parameter name="cancellable"
@@ -14632,7 +14632,7 @@ See [method@Session.send] for more details on the general semantics.</doc>
                      allow-none="1">
             <doc xml:space="preserve"
                  filename="libsoup/soup-session.c"
-                 line="3423">a #GCancellable</doc>
+                 line="3443">a #GCancellable</doc>
             <type name="Gio.Cancellable" c:type="GCancellable*"/>
           </parameter>
           <parameter name="callback"
@@ -14643,7 +14643,7 @@ See [method@Session.send] for more details on the general semantics.</doc>
                      closure="4">
             <doc xml:space="preserve"
                  filename="libsoup/soup-session.c"
-                 line="3424">the callback to invoke</doc>
+                 line="3444">the callback to invoke</doc>
             <type name="Gio.AsyncReadyCallback" c:type="GAsyncReadyCallback"/>
           </parameter>
           <parameter name="user_data"
@@ -14652,7 +14652,7 @@ See [method@Session.send] for more details on the general semantics.</doc>
                      allow-none="1">
             <doc xml:space="preserve"
                  filename="libsoup/soup-session.c"
-                 line="3425">data for @callback</doc>
+                 line="3445">data for @callback</doc>
             <type name="gpointer" c:type="gpointer"/>
           </parameter>
         </parameters>
@@ -14662,27 +14662,27 @@ See [method@Session.send] for more details on the general semantics.</doc>
               throws="1">
         <doc xml:space="preserve"
              filename="libsoup/soup-session.c"
-             line="3466">Gets the response to a [method@Session.send_and_read_async].
+             line="3486">Gets the response to a [method@Session.send_and_read_async].
 
 If successful, returns a [struct@GLib.Bytes] with the response body.</doc>
         <source-position filename="libsoup/soup-session.h" line="159"/>
         <return-value transfer-ownership="full">
           <doc xml:space="preserve"
                filename="libsoup/soup-session.c"
-               line="3476">a #GBytes, or %NULL on error.</doc>
+               line="3496">a #GBytes, or %NULL on error.</doc>
           <type name="GLib.Bytes" c:type="GBytes*"/>
         </return-value>
         <parameters>
           <instance-parameter name="session" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="libsoup/soup-session.c"
-                 line="3468">a #SoupSession</doc>
+                 line="3488">a #SoupSession</doc>
             <type name="Session" c:type="SoupSession*"/>
           </instance-parameter>
           <parameter name="result" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="libsoup/soup-session.c"
-                 line="3469">the #GAsyncResult passed to your callback</doc>
+                 line="3489">the #GAsyncResult passed to your callback</doc>
             <type name="Gio.AsyncResult" c:type="GAsyncResult*"/>
           </parameter>
         </parameters>
@@ -14694,39 +14694,39 @@ If successful, returns a [struct@GLib.Bytes] with the response body.</doc>
               glib:async-func="send_and_splice_async">
         <doc xml:space="preserve"
              filename="libsoup/soup-session.c"
-             line="3660">Synchronously sends @msg and splices the response body stream into @out_stream.
+             line="3680">Synchronously sends @msg and splices the response body stream into @out_stream.
 
 See [method@Session.send] for more details on the general semantics.</doc>
         <source-position filename="libsoup/soup-session.h" line="185"/>
         <return-value transfer-ownership="none">
           <doc xml:space="preserve"
                filename="libsoup/soup-session.c"
-               line="3673">a #gssize containing the size of the data spliced, or -1 if an error occurred.</doc>
+               line="3693">a #gssize containing the size of the data spliced, or -1 if an error occurred.</doc>
           <type name="gssize" c:type="gssize"/>
         </return-value>
         <parameters>
           <instance-parameter name="session" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="libsoup/soup-session.c"
-                 line="3662">a #SoupSession</doc>
+                 line="3682">a #SoupSession</doc>
             <type name="Session" c:type="SoupSession*"/>
           </instance-parameter>
           <parameter name="msg" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="libsoup/soup-session.c"
-                 line="3663">a #SoupMessage</doc>
+                 line="3683">a #SoupMessage</doc>
             <type name="Message" c:type="SoupMessage*"/>
           </parameter>
           <parameter name="out_stream" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="libsoup/soup-session.c"
-                 line="3664">a #GOutputStream</doc>
+                 line="3684">a #GOutputStream</doc>
             <type name="Gio.OutputStream" c:type="GOutputStream*"/>
           </parameter>
           <parameter name="flags" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="libsoup/soup-session.c"
-                 line="3665">a set of #GOutputStreamSpliceFlags</doc>
+                 line="3685">a set of #GOutputStreamSpliceFlags</doc>
             <type name="Gio.OutputStreamSpliceFlags"
                   c:type="GOutputStreamSpliceFlags"/>
           </parameter>
@@ -14736,7 +14736,7 @@ See [method@Session.send] for more details on the general semantics.</doc>
                      allow-none="1">
             <doc xml:space="preserve"
                  filename="libsoup/soup-session.c"
-                 line="3666">a #GCancellable</doc>
+                 line="3686">a #GCancellable</doc>
             <type name="Gio.Cancellable" c:type="GCancellable*"/>
           </parameter>
         </parameters>
@@ -14748,7 +14748,7 @@ See [method@Session.send] for more details on the general semantics.</doc>
               glib:sync-func="send_and_splice">
         <doc xml:space="preserve"
              filename="libsoup/soup-session.c"
-             line="3588">Asynchronously sends @msg and splices the response body stream into @out_stream.
+             line="3608">Asynchronously sends @msg and splices the response body stream into @out_stream.
 When @callback is called, then either @msg has been sent and its response body
 spliced, or else an error has occurred.
 
@@ -14761,32 +14761,32 @@ See [method@Session.send] for more details on the general semantics.</doc>
           <instance-parameter name="session" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="libsoup/soup-session.c"
-                 line="3590">a #SoupSession</doc>
+                 line="3610">a #SoupSession</doc>
             <type name="Session" c:type="SoupSession*"/>
           </instance-parameter>
           <parameter name="msg" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="libsoup/soup-session.c"
-                 line="3591">a #SoupMessage</doc>
+                 line="3611">a #SoupMessage</doc>
             <type name="Message" c:type="SoupMessage*"/>
           </parameter>
           <parameter name="out_stream" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="libsoup/soup-session.c"
-                 line="3592">a #GOutputStream</doc>
+                 line="3612">a #GOutputStream</doc>
             <type name="Gio.OutputStream" c:type="GOutputStream*"/>
           </parameter>
           <parameter name="flags" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="libsoup/soup-session.c"
-                 line="3593">a set of #GOutputStreamSpliceFlags</doc>
+                 line="3613">a set of #GOutputStreamSpliceFlags</doc>
             <type name="Gio.OutputStreamSpliceFlags"
                   c:type="GOutputStreamSpliceFlags"/>
           </parameter>
           <parameter name="io_priority" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="libsoup/soup-session.c"
-                 line="3594">the I/O priority of the request</doc>
+                 line="3614">the I/O priority of the request</doc>
             <type name="gint" c:type="int"/>
           </parameter>
           <parameter name="cancellable"
@@ -14795,7 +14795,7 @@ See [method@Session.send] for more details on the general semantics.</doc>
                      allow-none="1">
             <doc xml:space="preserve"
                  filename="libsoup/soup-session.c"
-                 line="3595">a #GCancellable</doc>
+                 line="3615">a #GCancellable</doc>
             <type name="Gio.Cancellable" c:type="GCancellable*"/>
           </parameter>
           <parameter name="callback"
@@ -14806,7 +14806,7 @@ See [method@Session.send] for more details on the general semantics.</doc>
                      closure="6">
             <doc xml:space="preserve"
                  filename="libsoup/soup-session.c"
-                 line="3596">the callback to invoke</doc>
+                 line="3616">the callback to invoke</doc>
             <type name="Gio.AsyncReadyCallback" c:type="GAsyncReadyCallback"/>
           </parameter>
           <parameter name="user_data"
@@ -14815,7 +14815,7 @@ See [method@Session.send] for more details on the general semantics.</doc>
                      allow-none="1">
             <doc xml:space="preserve"
                  filename="libsoup/soup-session.c"
-                 line="3597">data for @callback</doc>
+                 line="3617">data for @callback</doc>
             <type name="gpointer" c:type="gpointer"/>
           </parameter>
         </parameters>
@@ -14826,25 +14826,25 @@ See [method@Session.send] for more details on the general semantics.</doc>
               throws="1">
         <doc xml:space="preserve"
              filename="libsoup/soup-session.c"
-             line="3637">Gets the response to a [method@Session.send_and_splice_async].</doc>
+             line="3657">Gets the response to a [method@Session.send_and_splice_async].</doc>
         <source-position filename="libsoup/soup-session.h" line="180"/>
         <return-value transfer-ownership="none">
           <doc xml:space="preserve"
                filename="libsoup/soup-session.c"
-               line="3645">a #gssize containing the size of the data spliced, or -1 if an error occurred.</doc>
+               line="3665">a #gssize containing the size of the data spliced, or -1 if an error occurred.</doc>
           <type name="gssize" c:type="gssize"/>
         </return-value>
         <parameters>
           <instance-parameter name="session" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="libsoup/soup-session.c"
-                 line="3639">a #SoupSession</doc>
+                 line="3659">a #SoupSession</doc>
             <type name="Session" c:type="SoupSession*"/>
           </instance-parameter>
           <parameter name="result" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="libsoup/soup-session.c"
-                 line="3640">the #GAsyncResult passed to your callback</doc>
+                 line="3660">the #GAsyncResult passed to your callback</doc>
             <type name="Gio.AsyncResult" c:type="GAsyncResult*"/>
           </parameter>
         </parameters>
@@ -14855,7 +14855,7 @@ See [method@Session.send] for more details on the general semantics.</doc>
               glib:sync-func="send">
         <doc xml:space="preserve"
              filename="libsoup/soup-session.c"
-             line="3158">Asynchronously sends @msg and waits for the beginning of a response.
+             line="3178">Asynchronously sends @msg and waits for the beginning of a response.
 
 When @callback is called, then either @msg has been sent, and its response
 headers received, or else an error has occurred. Call
@@ -14871,19 +14871,19 @@ See [method@Session.send] for more details on the general semantics.</doc>
           <instance-parameter name="session" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="libsoup/soup-session.c"
-                 line="3160">a #SoupSession</doc>
+                 line="3180">a #SoupSession</doc>
             <type name="Session" c:type="SoupSession*"/>
           </instance-parameter>
           <parameter name="msg" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="libsoup/soup-session.c"
-                 line="3161">a #SoupMessage</doc>
+                 line="3181">a #SoupMessage</doc>
             <type name="Message" c:type="SoupMessage*"/>
           </parameter>
           <parameter name="io_priority" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="libsoup/soup-session.c"
-                 line="3162">the I/O priority of the request</doc>
+                 line="3182">the I/O priority of the request</doc>
             <type name="gint" c:type="int"/>
           </parameter>
           <parameter name="cancellable"
@@ -14892,7 +14892,7 @@ See [method@Session.send] for more details on the general semantics.</doc>
                      allow-none="1">
             <doc xml:space="preserve"
                  filename="libsoup/soup-session.c"
-                 line="3163">a #GCancellable</doc>
+                 line="3183">a #GCancellable</doc>
             <type name="Gio.Cancellable" c:type="GCancellable*"/>
           </parameter>
           <parameter name="callback"
@@ -14903,7 +14903,7 @@ See [method@Session.send] for more details on the general semantics.</doc>
                      closure="4">
             <doc xml:space="preserve"
                  filename="libsoup/soup-session.c"
-                 line="3164">the callback to invoke</doc>
+                 line="3184">the callback to invoke</doc>
             <type name="Gio.AsyncReadyCallback" c:type="GAsyncReadyCallback"/>
           </parameter>
           <parameter name="user_data"
@@ -14912,7 +14912,7 @@ See [method@Session.send] for more details on the general semantics.</doc>
                      allow-none="1">
             <doc xml:space="preserve"
                  filename="libsoup/soup-session.c"
-                 line="3165">data for @callback</doc>
+                 line="3185">data for @callback</doc>
             <type name="gpointer" c:type="gpointer"/>
           </parameter>
         </parameters>
@@ -14922,7 +14922,7 @@ See [method@Session.send] for more details on the general semantics.</doc>
               throws="1">
         <doc xml:space="preserve"
              filename="libsoup/soup-session.c"
-             line="3208">Gets the response to a [method@Session.send_async] call.
+             line="3228">Gets the response to a [method@Session.send_async] call.
 
 If successful returns a [class@Gio.InputStream] that can be used to read the
 response body.</doc>
@@ -14930,7 +14930,7 @@ response body.</doc>
         <return-value transfer-ownership="full">
           <doc xml:space="preserve"
                filename="libsoup/soup-session.c"
-               line="3219">a #GInputStream for reading the
+               line="3239">a #GInputStream for reading the
   response body, or %NULL on error.</doc>
           <type name="Gio.InputStream" c:type="GInputStream*"/>
         </return-value>
@@ -14938,13 +14938,13 @@ response body.</doc>
           <instance-parameter name="session" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="libsoup/soup-session.c"
-                 line="3210">a #SoupSession</doc>
+                 line="3230">a #SoupSession</doc>
             <type name="Session" c:type="SoupSession*"/>
           </instance-parameter>
           <parameter name="result" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="libsoup/soup-session.c"
-                 line="3211">the #GAsyncResult passed to your callback</doc>
+                 line="3231">the #GAsyncResult passed to your callback</doc>
             <type name="Gio.AsyncResult" c:type="GAsyncResult*"/>
           </parameter>
         </parameters>
@@ -15203,7 +15203,7 @@ is %NULL then no "User-Agent" will be included in requests. See
               glib:finish-func="websocket_connect_finish">
         <doc xml:space="preserve"
              filename="libsoup/soup-session.c"
-             line="3822">Asynchronously creates a [class@WebsocketConnection] to communicate with a
+             line="3842">Asynchronously creates a [class@WebsocketConnection] to communicate with a
 remote server.
 
 All necessary WebSocket-related headers will be added to @msg, and
@@ -15228,13 +15228,13 @@ response, and [method@Session.websocket_connect_finish] will return
           <instance-parameter name="session" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="libsoup/soup-session.c"
-                 line="3824">a #SoupSession</doc>
+                 line="3844">a #SoupSession</doc>
             <type name="Session" c:type="SoupSession*"/>
           </instance-parameter>
           <parameter name="msg" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="libsoup/soup-session.c"
-                 line="3825">#SoupMessage indicating the WebSocket server to connect to</doc>
+                 line="3845">#SoupMessage indicating the WebSocket server to connect to</doc>
             <type name="Message" c:type="SoupMessage*"/>
           </parameter>
           <parameter name="origin"
@@ -15243,7 +15243,7 @@ response, and [method@Session.websocket_connect_finish] will return
                      allow-none="1">
             <doc xml:space="preserve"
                  filename="libsoup/soup-session.c"
-                 line="3826">origin of the connection</doc>
+                 line="3846">origin of the connection</doc>
             <type name="utf8" c:type="const char*"/>
           </parameter>
           <parameter name="protocols"
@@ -15252,7 +15252,7 @@ response, and [method@Session.websocket_connect_finish] will return
                      allow-none="1">
             <doc xml:space="preserve"
                  filename="libsoup/soup-session.c"
-                 line="3827">a
+                 line="3847">a
   %NULL-terminated array of protocols supported</doc>
             <array c:type="char**">
               <type name="utf8" c:type="char*"/>
@@ -15261,7 +15261,7 @@ response, and [method@Session.websocket_connect_finish] will return
           <parameter name="io_priority" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="libsoup/soup-session.c"
-                 line="3829">the I/O priority of the request</doc>
+                 line="3849">the I/O priority of the request</doc>
             <type name="gint" c:type="int"/>
           </parameter>
           <parameter name="cancellable"
@@ -15270,7 +15270,7 @@ response, and [method@Session.websocket_connect_finish] will return
                      allow-none="1">
             <doc xml:space="preserve"
                  filename="libsoup/soup-session.c"
-                 line="3830">a #GCancellable</doc>
+                 line="3850">a #GCancellable</doc>
             <type name="Gio.Cancellable" c:type="GCancellable*"/>
           </parameter>
           <parameter name="callback"
@@ -15281,7 +15281,7 @@ response, and [method@Session.websocket_connect_finish] will return
                      closure="6">
             <doc xml:space="preserve"
                  filename="libsoup/soup-session.c"
-                 line="3831">the callback to invoke</doc>
+                 line="3851">the callback to invoke</doc>
             <type name="Gio.AsyncReadyCallback" c:type="GAsyncReadyCallback"/>
           </parameter>
           <parameter name="user_data"
@@ -15290,7 +15290,7 @@ response, and [method@Session.websocket_connect_finish] will return
                      allow-none="1">
             <doc xml:space="preserve"
                  filename="libsoup/soup-session.c"
-                 line="3832">data for @callback</doc>
+                 line="3852">data for @callback</doc>
             <type name="gpointer" c:type="gpointer"/>
           </parameter>
         </parameters>
@@ -15300,7 +15300,7 @@ response, and [method@Session.websocket_connect_finish] will return
               throws="1">
         <doc xml:space="preserve"
              filename="libsoup/soup-session.c"
-             line="3904">Gets the [class@WebsocketConnection] response to a
+             line="3924">Gets the [class@WebsocketConnection] response to a
 [method@Session.websocket_connect_async] call.
 
 If successful, returns a [class@WebsocketConnection] that can be used to
@@ -15309,7 +15309,7 @@ communicate with the server.</doc>
         <return-value transfer-ownership="full">
           <doc xml:space="preserve"
                filename="libsoup/soup-session.c"
-               line="3916">a new #SoupWebsocketConnection, or
+               line="3936">a new #SoupWebsocketConnection, or
   %NULL on error.</doc>
           <type name="WebsocketConnection" c:type="SoupWebsocketConnection*"/>
         </return-value>
@@ -15317,13 +15317,13 @@ communicate with the server.</doc>
           <instance-parameter name="session" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="libsoup/soup-session.c"
-                 line="3906">a #SoupSession</doc>
+                 line="3926">a #SoupSession</doc>
             <type name="Session" c:type="SoupSession*"/>
           </instance-parameter>
           <parameter name="result" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="libsoup/soup-session.c"
-                 line="3907">the #GAsyncResult passed to your callback</doc>
+                 line="3927">the #GAsyncResult passed to your callback</doc>
             <type name="Gio.AsyncResult" c:type="GAsyncResult*"/>
           </parameter>
         </parameters>
@@ -17975,8 +17975,8 @@ Extensions using reserved bits of the header will reset them in @header.</doc>
 
 This behaves like [method@WebsocketExtension.process_incoming_message],
 but extensions that expand their input (such as `permessage-deflate`)
-stop and return an error with [error@WebsocketError.CLOSE_TOO_BIG]
-instead of producing output larger than @max_output_size. Extensions
+stop and return a [error@WebsocketError] error with the code
+[enum@WebsocketCloseCode.TOO_BIG] instead of producing output larger than @max_output_size. Extensions
 that don't implement this fall back to
 [method@WebsocketExtension.process_incoming_message].</doc>
         <source-position filename="libsoup/websocket/soup-websocket-extension.h"
@@ -18208,8 +18208,8 @@ Extensions using reserved bits of the header will reset them in @header.</doc>
 
 This behaves like [method@WebsocketExtension.process_incoming_message],
 but extensions that expand their input (such as `permessage-deflate`)
-stop and return an error with [error@WebsocketError.CLOSE_TOO_BIG]
-instead of producing output larger than @max_output_size. Extensions
+stop and return a [error@WebsocketError] error with the code
+[enum@WebsocketCloseCode.TOO_BIG] instead of producing output larger than @max_output_size. Extensions
 that don't implement this fall back to
 [method@WebsocketExtension.process_incoming_message].</doc>
         <source-position filename="libsoup/websocket/soup-websocket-extension.h"
