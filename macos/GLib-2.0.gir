@@ -23246,7 +23246,7 @@ linked against at application run time.</doc>
       <source-position filename="glib/gtypes.h" line="76"/>
       <type name="guint8" c:type="guint8"/>
     </constant>
-    <constant name="MICRO_VERSION" value="1" c:type="GLIB_MICRO_VERSION">
+    <constant name="MICRO_VERSION" value="2" c:type="GLIB_MICRO_VERSION">
       <doc xml:space="preserve"
            filename="glib/gversion.c"
            line="78">The micro version number of the GLib library.
@@ -25991,7 +25991,7 @@ full XML parser and it must not be used to process untrusted data.</doc>
               throws="1">
         <doc xml:space="preserve"
              filename="glib/gregex.c"
-             line="1429">Returns a new string containing the text in @string_to_expand with
+             line="1430">Returns a new string containing the text in @string_to_expand with
 references and escape sequences expanded. References refer to the last
 match done with @string against @regex and have the same syntax used by
 g_regex_replace().
@@ -26012,7 +26012,7 @@ contains references.</doc>
         <return-value transfer-ownership="full" nullable="1">
           <doc xml:space="preserve"
                filename="glib/gregex.c"
-               line="1453">the expanded string, or %NULL if an error occurred</doc>
+               line="1454">the expanded string, or %NULL if an error occurred</doc>
           <type name="utf8" c:type="gchar*"/>
         </return-value>
         <parameters>
@@ -26022,13 +26022,13 @@ contains references.</doc>
                               allow-none="1">
             <doc xml:space="preserve"
                  filename="glib/gregex.c"
-                 line="1431">a #GMatchInfo or %NULL</doc>
+                 line="1432">a #GMatchInfo or %NULL</doc>
             <type name="MatchInfo" c:type="const GMatchInfo*"/>
           </instance-parameter>
           <parameter name="string_to_expand" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="glib/gregex.c"
-                 line="1432">the string to expand</doc>
+                 line="1433">the string to expand</doc>
             <type name="utf8" c:type="const gchar*"/>
           </parameter>
         </parameters>
@@ -26036,7 +26036,7 @@ contains references.</doc>
       <method name="fetch" c:identifier="g_match_info_fetch" version="2.14">
         <doc xml:space="preserve"
              filename="glib/gregex.c"
-             line="1492">Retrieves the text matching the @match_num'th capturing
+             line="1493">Retrieves the text matching the @match_num'th capturing
 parentheses. 0 is the full text of the match, 1 is the first paren
 set, 2 the second, and so on.
 
@@ -26058,7 +26058,7 @@ so you cannot call this function after freeing the string.</doc>
         <return-value transfer-ownership="full" nullable="1">
           <doc xml:space="preserve"
                filename="glib/gregex.c"
-               line="1516">The matched substring, or %NULL if an error
+               line="1517">The matched substring, or %NULL if an error
     occurred. You have to free the string yourself</doc>
           <type name="utf8" c:type="gchar*"/>
         </return-value>
@@ -26066,13 +26066,13 @@ so you cannot call this function after freeing the string.</doc>
           <instance-parameter name="match_info" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="glib/gregex.c"
-                 line="1494">#GMatchInfo structure</doc>
+                 line="1495">#GMatchInfo structure</doc>
             <type name="MatchInfo" c:type="const GMatchInfo*"/>
           </instance-parameter>
           <parameter name="match_num" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="glib/gregex.c"
-                 line="1495">number of the sub expression</doc>
+                 line="1496">number of the sub expression</doc>
             <type name="gint" c:type="gint"/>
           </parameter>
         </parameters>
@@ -26082,7 +26082,7 @@ so you cannot call this function after freeing the string.</doc>
               version="2.14">
         <doc xml:space="preserve"
              filename="glib/gregex.c"
-             line="1922">Bundles up pointers to each of the matching substrings from a match
+             line="1923">Bundles up pointers to each of the matching substrings from a match
 and stores them in an array of gchar pointers. The first element in
 the returned array is the match number 0, i.e. the entire matched
 text.
@@ -26105,7 +26105,7 @@ so you cannot call this function after freeing the string.</doc>
         <return-value transfer-ownership="full">
           <doc xml:space="preserve"
                filename="glib/gregex.c"
-               line="1946">a %NULL-terminated array of gchar *
+               line="1947">a %NULL-terminated array of gchar *
     pointers.  It must be freed using g_strfreev(). If the previous
     match failed %NULL is returned</doc>
           <array c:type="gchar**">
@@ -26116,7 +26116,7 @@ so you cannot call this function after freeing the string.</doc>
           <instance-parameter name="match_info" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="glib/gregex.c"
-                 line="1924">a #GMatchInfo structure</doc>
+                 line="1925">a #GMatchInfo structure</doc>
             <type name="MatchInfo" c:type="const GMatchInfo*"/>
           </instance-parameter>
         </parameters>
@@ -26126,7 +26126,7 @@ so you cannot call this function after freeing the string.</doc>
               version="2.14">
         <doc xml:space="preserve"
              filename="glib/gregex.c"
-             line="1845">Retrieves the text matching the capturing parentheses named @name.
+             line="1846">Retrieves the text matching the capturing parentheses named @name.
 
 If @name is a valid sub pattern name but it didn't match anything
 (e.g. sub pattern `"X"`, matching `"b"` against `"(?P&lt;X&gt;a)?b"`)
@@ -26138,7 +26138,7 @@ so you cannot call this function after freeing the string.</doc>
         <return-value transfer-ownership="full" nullable="1">
           <doc xml:space="preserve"
                filename="glib/gregex.c"
-               line="1859">The matched substring, or %NULL if an error
+               line="1860">The matched substring, or %NULL if an error
     occurred. You have to free the string yourself</doc>
           <type name="utf8" c:type="gchar*"/>
         </return-value>
@@ -26146,13 +26146,13 @@ so you cannot call this function after freeing the string.</doc>
           <instance-parameter name="match_info" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="glib/gregex.c"
-                 line="1847">#GMatchInfo structure</doc>
+                 line="1848">#GMatchInfo structure</doc>
             <type name="MatchInfo" c:type="const GMatchInfo*"/>
           </instance-parameter>
           <parameter name="name" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="glib/gregex.c"
-                 line="1848">name of the subexpression</doc>
+                 line="1849">name of the subexpression</doc>
             <type name="utf8" c:type="const gchar*"/>
           </parameter>
         </parameters>
@@ -26162,7 +26162,7 @@ so you cannot call this function after freeing the string.</doc>
               version="2.14">
         <doc xml:space="preserve"
              filename="glib/gregex.c"
-             line="1880">Retrieves the position in bytes of the capturing parentheses named @name.
+             line="1881">Retrieves the position in bytes of the capturing parentheses named @name.
 
 If @name is a valid sub pattern name but it didn't match anything
 (e.g. sub pattern `"X"`, matching `"b"` against `"(?P&lt;X&gt;a)?b"`)
@@ -26174,7 +26174,7 @@ the length of the match can be calculated as `end_pos - start_pos`.</doc>
         <return-value transfer-ownership="none">
           <doc xml:space="preserve"
                filename="glib/gregex.c"
-               line="1898">%TRUE if the position was fetched, %FALSE otherwise.
+               line="1899">%TRUE if the position was fetched, %FALSE otherwise.
     If the position cannot be fetched, @start_pos and @end_pos
     are left unchanged.</doc>
           <type name="gboolean" c:type="gboolean"/>
@@ -26183,13 +26183,13 @@ the length of the match can be calculated as `end_pos - start_pos`.</doc>
           <instance-parameter name="match_info" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="glib/gregex.c"
-                 line="1882">#GMatchInfo structure</doc>
+                 line="1883">#GMatchInfo structure</doc>
             <type name="MatchInfo" c:type="const GMatchInfo*"/>
           </instance-parameter>
           <parameter name="name" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="glib/gregex.c"
-                 line="1883">name of the subexpression</doc>
+                 line="1884">name of the subexpression</doc>
             <type name="utf8" c:type="const gchar*"/>
           </parameter>
           <parameter name="start_pos"
@@ -26200,7 +26200,7 @@ the length of the match can be calculated as `end_pos - start_pos`.</doc>
                      allow-none="1">
             <doc xml:space="preserve"
                  filename="glib/gregex.c"
-                 line="1884">pointer to location where to store
+                 line="1885">pointer to location where to store
     the start position, or %NULL</doc>
             <type name="gint" c:type="gint*"/>
           </parameter>
@@ -26212,7 +26212,7 @@ the length of the match can be calculated as `end_pos - start_pos`.</doc>
                      allow-none="1">
             <doc xml:space="preserve"
                  filename="glib/gregex.c"
-                 line="1886">pointer to location where to store
+                 line="1887">pointer to location where to store
     the end position (the byte after the final byte of the match), or %NULL</doc>
             <type name="gint" c:type="gint*"/>
           </parameter>
@@ -26223,7 +26223,7 @@ the length of the match can be calculated as `end_pos - start_pos`.</doc>
               version="2.14">
         <doc xml:space="preserve"
              filename="glib/gregex.c"
-             line="1543">Returns the start and end positions (in bytes) of a successfully matching
+             line="1544">Returns the start and end positions (in bytes) of a successfully matching
 capture parenthesis.
 
 Valid values for @match_num are `0` for the full text of the match,
@@ -26432,7 +26432,7 @@ match_num Contents                  Return value returned start_pos returned end
         <return-value transfer-ownership="none">
           <doc xml:space="preserve"
                filename="glib/gregex.c"
-               line="1758">True if @match_num is within range, false otherwise. If
+               line="1759">True if @match_num is within range, false otherwise. If
   the capture paren has a match, @start_pos and @end_pos contain the
   start and end positions (in bytes) of the matching substring. If the
   capture paren has no match, @start_pos and @end_pos are `-1`. If
@@ -26443,13 +26443,13 @@ match_num Contents                  Return value returned start_pos returned end
           <instance-parameter name="match_info" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="glib/gregex.c"
-                 line="1545">#GMatchInfo structure</doc>
+                 line="1546">#GMatchInfo structure</doc>
             <type name="MatchInfo" c:type="const GMatchInfo*"/>
           </instance-parameter>
           <parameter name="match_num" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="glib/gregex.c"
-                 line="1546">number of the capture parenthesis</doc>
+                 line="1547">number of the capture parenthesis</doc>
             <type name="gint" c:type="gint"/>
           </parameter>
           <parameter name="start_pos"
@@ -26460,7 +26460,7 @@ match_num Contents                  Return value returned start_pos returned end
                      allow-none="1">
             <doc xml:space="preserve"
                  filename="glib/gregex.c"
-                 line="1547">pointer to location where to store
+                 line="1548">pointer to location where to store
     the start position, or %NULL</doc>
             <type name="gint" c:type="gint*"/>
           </parameter>
@@ -26472,7 +26472,7 @@ match_num Contents                  Return value returned start_pos returned end
                      allow-none="1">
             <doc xml:space="preserve"
                  filename="glib/gregex.c"
-                 line="1549">pointer to location where to store
+                 line="1550">pointer to location where to store
     the end position (the byte after the final byte of the match), or %NULL</doc>
             <type name="gint" c:type="gint*"/>
           </parameter>
@@ -26481,7 +26481,7 @@ match_num Contents                  Return value returned start_pos returned end
       <method name="free" c:identifier="g_match_info_free" version="2.14">
         <doc xml:space="preserve"
              filename="glib/gregex.c"
-             line="1135">If @match_info is not %NULL, calls g_match_info_unref(); otherwise does
+             line="1132">If @match_info is not %NULL, calls g_match_info_unref(); otherwise does
 nothing.</doc>
         <source-position filename="glib/gregex.h" line="599"/>
         <return-value transfer-ownership="none">
@@ -26494,7 +26494,7 @@ nothing.</doc>
                               allow-none="1">
             <doc xml:space="preserve"
                  filename="glib/gregex.c"
-                 line="1137">a #GMatchInfo, or %NULL</doc>
+                 line="1134">a #GMatchInfo, or %NULL</doc>
             <type name="MatchInfo" c:type="GMatchInfo*"/>
           </instance-parameter>
         </parameters>
@@ -26504,7 +26504,7 @@ nothing.</doc>
               version="2.14">
         <doc xml:space="preserve"
              filename="glib/gregex.c"
-             line="1342">Retrieves the number of matched substrings (including substring 0,
+             line="1343">Retrieves the number of matched substrings (including substring 0,
 that is the whole matched text), so 1 is returned if the pattern
 has no substrings in it and 0 is returned if the match failed.
 
@@ -26516,14 +26516,14 @@ the number of matched substrings.</doc>
         <return-value transfer-ownership="none">
           <doc xml:space="preserve"
                filename="glib/gregex.c"
-               line="1355">Number of matched substrings, or -1 if an error occurred</doc>
+               line="1356">Number of matched substrings, or -1 if an error occurred</doc>
           <type name="gint" c:type="gint"/>
         </return-value>
         <parameters>
           <instance-parameter name="match_info" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="glib/gregex.c"
-                 line="1344">a #GMatchInfo structure</doc>
+                 line="1345">a #GMatchInfo structure</doc>
             <type name="MatchInfo" c:type="const GMatchInfo*"/>
           </instance-parameter>
         </parameters>
@@ -26533,21 +26533,21 @@ the number of matched substrings.</doc>
               version="2.14">
         <doc xml:space="preserve"
              filename="glib/gregex.c"
-             line="1052">Returns #GRegex object used in @match_info. It belongs to Glib
+             line="1049">Returns #GRegex object used in @match_info. It belongs to Glib
 and must not be freed. Use g_regex_ref() if you need to keep it
 after you free @match_info object.</doc>
         <source-position filename="glib/gregex.h" line="590"/>
         <return-value transfer-ownership="none">
           <doc xml:space="preserve"
                filename="glib/gregex.c"
-               line="1060">#GRegex object used in @match_info</doc>
+               line="1057">#GRegex object used in @match_info</doc>
           <type name="Regex" c:type="GRegex*"/>
         </return-value>
         <parameters>
           <instance-parameter name="match_info" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="glib/gregex.c"
-                 line="1054">a #GMatchInfo</doc>
+                 line="1051">a #GMatchInfo</doc>
             <type name="MatchInfo" c:type="const GMatchInfo*"/>
           </instance-parameter>
         </parameters>
@@ -26557,21 +26557,21 @@ after you free @match_info object.</doc>
               version="2.14">
         <doc xml:space="preserve"
              filename="glib/gregex.c"
-             line="1071">Returns the string searched with @match_info. This is the
+             line="1068">Returns the string searched with @match_info. This is the
 string passed to g_regex_match() or g_regex_replace() so
 you may not free it before calling this function.</doc>
         <source-position filename="glib/gregex.h" line="592"/>
         <return-value transfer-ownership="none">
           <doc xml:space="preserve"
                filename="glib/gregex.c"
-               line="1079">the string searched with @match_info</doc>
+               line="1076">the string searched with @match_info</doc>
           <type name="utf8" c:type="const gchar*"/>
         </return-value>
         <parameters>
           <instance-parameter name="match_info" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="glib/gregex.c"
-                 line="1073">a #GMatchInfo</doc>
+                 line="1070">a #GMatchInfo</doc>
             <type name="MatchInfo" c:type="const GMatchInfo*"/>
           </instance-parameter>
         </parameters>
@@ -26581,7 +26581,7 @@ you may not free it before calling this function.</doc>
               version="2.14">
         <doc xml:space="preserve"
              filename="glib/gregex.c"
-             line="1375">Usually if the string passed to g_regex_match*() matches as far as
+             line="1376">Usually if the string passed to g_regex_match*() matches as far as
 it goes, but is too short to match the entire pattern, %FALSE is
 returned. There are circumstances where it might be helpful to
 distinguish this case from other cases in which there is no match.
@@ -26622,14 +26622,14 @@ See pcrepartial(3) for more information on partial matching.</doc>
         <return-value transfer-ownership="none">
           <doc xml:space="preserve"
                filename="glib/gregex.c"
-               line="1417">%TRUE if the match was partial, %FALSE otherwise</doc>
+               line="1418">%TRUE if the match was partial, %FALSE otherwise</doc>
           <type name="gboolean" c:type="gboolean"/>
         </return-value>
         <parameters>
           <instance-parameter name="match_info" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="glib/gregex.c"
-                 line="1377">a #GMatchInfo structure</doc>
+                 line="1378">a #GMatchInfo structure</doc>
             <type name="MatchInfo" c:type="const GMatchInfo*"/>
           </instance-parameter>
         </parameters>
@@ -26639,12 +26639,12 @@ See pcrepartial(3) for more information on partial matching.</doc>
               version="2.14">
         <doc xml:space="preserve"
              filename="glib/gregex.c"
-             line="1323">Returns whether the previous match operation succeeded.</doc>
+             line="1324">Returns whether the previous match operation succeeded.</doc>
         <source-position filename="glib/gregex.h" line="604"/>
         <return-value transfer-ownership="none">
           <doc xml:space="preserve"
                filename="glib/gregex.c"
-               line="1329">%TRUE if the previous match operation succeeded,
+               line="1330">%TRUE if the previous match operation succeeded,
   %FALSE otherwise</doc>
           <type name="gboolean" c:type="gboolean"/>
         </return-value>
@@ -26652,7 +26652,7 @@ See pcrepartial(3) for more information on partial matching.</doc>
           <instance-parameter name="match_info" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="glib/gregex.c"
-                 line="1325">a #GMatchInfo structure</doc>
+                 line="1326">a #GMatchInfo structure</doc>
             <type name="MatchInfo" c:type="const GMatchInfo*"/>
           </instance-parameter>
         </parameters>
@@ -26663,7 +26663,7 @@ See pcrepartial(3) for more information on partial matching.</doc>
               throws="1">
         <doc xml:space="preserve"
              filename="glib/gregex.c"
-             line="1153">Scans for the next match using the same parameters of the previous
+             line="1150">Scans for the next match using the same parameters of the previous
 call to g_regex_match_full() or g_regex_match() that returned
 @match_info.
 
@@ -26673,14 +26673,14 @@ cannot free it before calling this function.</doc>
         <return-value transfer-ownership="none">
           <doc xml:space="preserve"
                filename="glib/gregex.c"
-               line="1165">%TRUE if the string matched, %FALSE otherwise</doc>
+               line="1162">%TRUE if the string matched, %FALSE otherwise</doc>
           <type name="gboolean" c:type="gboolean"/>
         </return-value>
         <parameters>
           <instance-parameter name="match_info" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="glib/gregex.c"
-                 line="1155">a #GMatchInfo structure</doc>
+                 line="1152">a #GMatchInfo structure</doc>
             <type name="MatchInfo" c:type="GMatchInfo*"/>
           </instance-parameter>
         </parameters>
@@ -26688,19 +26688,19 @@ cannot free it before calling this function.</doc>
       <method name="ref" c:identifier="g_match_info_ref" version="2.30">
         <doc xml:space="preserve"
              filename="glib/gregex.c"
-             line="1090">Increases reference count of @match_info by 1.</doc>
+             line="1087">Increases reference count of @match_info by 1.</doc>
         <source-position filename="glib/gregex.h" line="595"/>
         <return-value transfer-ownership="full">
           <doc xml:space="preserve"
                filename="glib/gregex.c"
-               line="1096">@match_info</doc>
+               line="1093">@match_info</doc>
           <type name="MatchInfo" c:type="GMatchInfo*"/>
         </return-value>
         <parameters>
           <instance-parameter name="match_info" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="glib/gregex.c"
-                 line="1092">a #GMatchInfo</doc>
+                 line="1089">a #GMatchInfo</doc>
             <type name="MatchInfo" c:type="GMatchInfo*"/>
           </instance-parameter>
         </parameters>
@@ -26708,7 +26708,7 @@ cannot free it before calling this function.</doc>
       <method name="unref" c:identifier="g_match_info_unref" version="2.30">
         <doc xml:space="preserve"
              filename="glib/gregex.c"
-             line="1108">Decreases reference count of @match_info by 1. When reference count drops
+             line="1105">Decreases reference count of @match_info by 1. When reference count drops
 to zero, it frees all the memory associated with the match_info structure.</doc>
         <source-position filename="glib/gregex.h" line="597"/>
         <return-value transfer-ownership="none">
@@ -26718,7 +26718,7 @@ to zero, it frees all the memory associated with the match_info structure.</doc>
           <instance-parameter name="match_info" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="glib/gregex.c"
-                 line="1110">a #GMatchInfo</doc>
+                 line="1107">a #GMatchInfo</doc>
             <type name="MatchInfo" c:type="GMatchInfo*"/>
           </instance-parameter>
         </parameters>
@@ -35064,13 +35064,13 @@ the excellent [PCRE](http://www.pcre.org/) library written by Philip Hazel.</doc
                    throws="1">
         <doc xml:space="preserve"
              filename="glib/gregex.c"
-             line="2027">Compiles the regular expression to an internal form, and does
+             line="2028">Compiles the regular expression to an internal form, and does
 the initial setup of the #GRegex structure.</doc>
         <source-position filename="glib/gregex.h" line="472"/>
         <return-value transfer-ownership="full" nullable="1">
           <doc xml:space="preserve"
                filename="glib/gregex.c"
-               line="2037">a #GRegex structure or %NULL if an error occurred. Call
+               line="2038">a #GRegex structure or %NULL if an error occurred. Call
   g_regex_unref() when you are done with it</doc>
           <type name="Regex" c:type="GRegex*"/>
         </return-value>
@@ -35078,19 +35078,19 @@ the initial setup of the #GRegex structure.</doc>
           <parameter name="pattern" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="glib/gregex.c"
-                 line="2029">the regular expression</doc>
+                 line="2030">the regular expression</doc>
             <type name="utf8" c:type="const gchar*"/>
           </parameter>
           <parameter name="compile_options" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="glib/gregex.c"
-                 line="2030">compile options for the regular expression, or 0</doc>
+                 line="2031">compile options for the regular expression, or 0</doc>
             <type name="RegexCompileFlags" c:type="GRegexCompileFlags"/>
           </parameter>
           <parameter name="match_options" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="glib/gregex.c"
-                 line="2031">match options for the regular expression, or 0</doc>
+                 line="2032">match options for the regular expression, or 0</doc>
             <type name="RegexMatchFlags" c:type="GRegexMatchFlags"/>
           </parameter>
         </parameters>
@@ -35100,19 +35100,19 @@ the initial setup of the #GRegex structure.</doc>
               version="2.14">
         <doc xml:space="preserve"
              filename="glib/gregex.c"
-             line="2276">Returns the number of capturing subpatterns in the pattern.</doc>
+             line="2277">Returns the number of capturing subpatterns in the pattern.</doc>
         <source-position filename="glib/gregex.h" line="485"/>
         <return-value transfer-ownership="none">
           <doc xml:space="preserve"
                filename="glib/gregex.c"
-               line="2282">the number of capturing subpatterns</doc>
+               line="2283">the number of capturing subpatterns</doc>
           <type name="gint" c:type="gint"/>
         </return-value>
         <parameters>
           <instance-parameter name="regex" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="glib/gregex.c"
-                 line="2278">a #GRegex</doc>
+                 line="2279">a #GRegex</doc>
             <type name="Regex" c:type="const GRegex*"/>
           </instance-parameter>
         </parameters>
@@ -35122,7 +35122,7 @@ the initial setup of the #GRegex structure.</doc>
               version="2.26">
         <doc xml:space="preserve"
              filename="glib/gregex.c"
-             line="2339">Returns the compile options that @regex was created with.
+             line="2340">Returns the compile options that @regex was created with.
 
 Depending on the version of PCRE that is used, this may or may not
 include flags set by option expressions such as `(?i)` found at the
@@ -35131,14 +35131,14 @@ top-level within the compiled pattern.</doc>
         <return-value transfer-ownership="none">
           <doc xml:space="preserve"
                filename="glib/gregex.c"
-               line="2349">flags from #GRegexCompileFlags</doc>
+               line="2350">flags from #GRegexCompileFlags</doc>
           <type name="RegexCompileFlags" c:type="GRegexCompileFlags"/>
         </return-value>
         <parameters>
           <instance-parameter name="regex" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="glib/gregex.c"
-                 line="2341">a #GRegex</doc>
+                 line="2342">a #GRegex</doc>
             <type name="Regex" c:type="const GRegex*"/>
           </instance-parameter>
         </parameters>
@@ -35148,19 +35148,19 @@ top-level within the compiled pattern.</doc>
               version="2.34">
         <doc xml:space="preserve"
              filename="glib/gregex.c"
-             line="2296">Checks whether the pattern contains explicit CR or LF references.</doc>
+             line="2297">Checks whether the pattern contains explicit CR or LF references.</doc>
         <source-position filename="glib/gregex.h" line="487"/>
         <return-value transfer-ownership="none">
           <doc xml:space="preserve"
                filename="glib/gregex.c"
-               line="2302">%TRUE if the pattern contains explicit CR or LF references</doc>
+               line="2303">%TRUE if the pattern contains explicit CR or LF references</doc>
           <type name="gboolean" c:type="gboolean"/>
         </return-value>
         <parameters>
           <instance-parameter name="regex" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="glib/gregex.c"
-                 line="2298">a #GRegex structure</doc>
+                 line="2299">a #GRegex structure</doc>
             <type name="Regex" c:type="const GRegex*"/>
           </instance-parameter>
         </parameters>
@@ -35170,19 +35170,19 @@ top-level within the compiled pattern.</doc>
               version="2.26">
         <doc xml:space="preserve"
              filename="glib/gregex.c"
-             line="2398">Returns the match options that @regex was created with.</doc>
+             line="2399">Returns the match options that @regex was created with.</doc>
         <source-position filename="glib/gregex.h" line="503"/>
         <return-value transfer-ownership="none">
           <doc xml:space="preserve"
                filename="glib/gregex.c"
-               line="2404">flags from #GRegexMatchFlags</doc>
+               line="2405">flags from #GRegexMatchFlags</doc>
           <type name="RegexMatchFlags" c:type="GRegexMatchFlags"/>
         </return-value>
         <parameters>
           <instance-parameter name="regex" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="glib/gregex.c"
-                 line="2400">a #GRegex</doc>
+                 line="2401">a #GRegex</doc>
             <type name="Regex" c:type="const GRegex*"/>
           </instance-parameter>
         </parameters>
@@ -35192,21 +35192,21 @@ top-level within the compiled pattern.</doc>
               version="2.14">
         <doc xml:space="preserve"
              filename="glib/gregex.c"
-             line="2254">Returns the number of the highest back reference
+             line="2255">Returns the number of the highest back reference
 in the pattern, or 0 if the pattern does not contain
 back references.</doc>
         <source-position filename="glib/gregex.h" line="483"/>
         <return-value transfer-ownership="none">
           <doc xml:space="preserve"
                filename="glib/gregex.c"
-               line="2262">the number of the highest back reference</doc>
+               line="2263">the number of the highest back reference</doc>
           <type name="gint" c:type="gint"/>
         </return-value>
         <parameters>
           <instance-parameter name="regex" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="glib/gregex.c"
-                 line="2256">a #GRegex</doc>
+                 line="2257">a #GRegex</doc>
             <type name="Regex" c:type="const GRegex*"/>
           </instance-parameter>
         </parameters>
@@ -35216,21 +35216,21 @@ back references.</doc>
               version="2.38">
         <doc xml:space="preserve"
              filename="glib/gregex.c"
-             line="2316">Gets the number of characters in the longest lookbehind assertion in the
+             line="2317">Gets the number of characters in the longest lookbehind assertion in the
 pattern. This information is useful when doing multi-segment matching using
 the partial matching facilities.</doc>
         <source-position filename="glib/gregex.h" line="489"/>
         <return-value transfer-ownership="none">
           <doc xml:space="preserve"
                filename="glib/gregex.c"
-               line="2324">the number of characters in the longest lookbehind assertion.</doc>
+               line="2325">the number of characters in the longest lookbehind assertion.</doc>
           <type name="gint" c:type="gint"/>
         </return-value>
         <parameters>
           <instance-parameter name="regex" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="glib/gregex.c"
-                 line="2318">a #GRegex structure</doc>
+                 line="2319">a #GRegex structure</doc>
             <type name="Regex" c:type="const GRegex*"/>
           </instance-parameter>
         </parameters>
@@ -35240,20 +35240,20 @@ the partial matching facilities.</doc>
               version="2.14">
         <doc xml:space="preserve"
              filename="glib/gregex.c"
-             line="2235">Gets the pattern string associated with @regex, i.e. a copy of
+             line="2236">Gets the pattern string associated with @regex, i.e. a copy of
 the string passed to g_regex_new().</doc>
         <source-position filename="glib/gregex.h" line="481"/>
         <return-value transfer-ownership="none">
           <doc xml:space="preserve"
                filename="glib/gregex.c"
-               line="2242">the pattern of @regex</doc>
+               line="2243">the pattern of @regex</doc>
           <type name="utf8" c:type="const gchar*"/>
         </return-value>
         <parameters>
           <instance-parameter name="regex" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="glib/gregex.c"
-                 line="2237">a #GRegex structure</doc>
+                 line="2238">a #GRegex structure</doc>
             <type name="Regex" c:type="const GRegex*"/>
           </instance-parameter>
         </parameters>
@@ -35263,12 +35263,12 @@ the string passed to g_regex_new().</doc>
               version="2.14">
         <doc xml:space="preserve"
              filename="glib/gregex.c"
-             line="2830">Retrieves the number of the subexpression named @name.</doc>
+             line="2831">Retrieves the number of the subexpression named @name.</doc>
         <source-position filename="glib/gregex.h" line="491"/>
         <return-value transfer-ownership="none">
           <doc xml:space="preserve"
                filename="glib/gregex.c"
-               line="2837">The number of the subexpression or -1 if @name
+               line="2838">The number of the subexpression or -1 if @name
   does not exists</doc>
           <type name="gint" c:type="gint"/>
         </return-value>
@@ -35276,13 +35276,13 @@ the string passed to g_regex_new().</doc>
           <instance-parameter name="regex" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="glib/gregex.c"
-                 line="2832">#GRegex structure</doc>
+                 line="2833">#GRegex structure</doc>
             <type name="Regex" c:type="const GRegex*"/>
           </instance-parameter>
           <parameter name="name" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="glib/gregex.c"
-                 line="2833">name of the subexpression</doc>
+                 line="2834">name of the subexpression</doc>
             <type name="utf8" c:type="const gchar*"/>
           </parameter>
         </parameters>
@@ -35290,7 +35290,7 @@ the string passed to g_regex_new().</doc>
       <method name="match" c:identifier="g_regex_match" version="2.14">
         <doc xml:space="preserve"
              filename="glib/gregex.c"
-             line="2461">Scans for a match in @string for the pattern in @regex.
+             line="2462">Scans for a match in @string for the pattern in @regex.
 The @match_options are combined with the match options specified
 when the @regex structure was created, letting you have more
 flexibility in reusing #GRegex structures.
@@ -35334,26 +35334,26 @@ freeing or modifying @string then the behaviour is undefined.</doc>
         <return-value transfer-ownership="none">
           <doc xml:space="preserve"
                filename="glib/gregex.c"
-               line="2510">%TRUE if the string matched, %FALSE otherwise</doc>
+               line="2511">%TRUE if the string matched, %FALSE otherwise</doc>
           <type name="gboolean" c:type="gboolean"/>
         </return-value>
         <parameters>
           <instance-parameter name="regex" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="glib/gregex.c"
-                 line="2463">a #GRegex structure from g_regex_new()</doc>
+                 line="2464">a #GRegex structure from g_regex_new()</doc>
             <type name="Regex" c:type="const GRegex*"/>
           </instance-parameter>
           <parameter name="string" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="glib/gregex.c"
-                 line="2464">the string to scan for matches</doc>
+                 line="2465">the string to scan for matches</doc>
             <type name="utf8" c:type="const gchar*"/>
           </parameter>
           <parameter name="match_options" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="glib/gregex.c"
-                 line="2465">match options</doc>
+                 line="2466">match options</doc>
             <type name="RegexMatchFlags" c:type="GRegexMatchFlags"/>
           </parameter>
           <parameter name="match_info"
@@ -35364,7 +35364,7 @@ freeing or modifying @string then the behaviour is undefined.</doc>
                      allow-none="1">
             <doc xml:space="preserve"
                  filename="glib/gregex.c"
-                 line="2466">pointer to location where to store
+                 line="2467">pointer to location where to store
     the #GMatchInfo, or %NULL if you do not need it</doc>
             <type name="MatchInfo" c:type="GMatchInfo**"/>
           </parameter>
@@ -35373,7 +35373,7 @@ freeing or modifying @string then the behaviour is undefined.</doc>
       <method name="match_all" c:identifier="g_regex_match_all" version="2.14">
         <doc xml:space="preserve"
              filename="glib/gregex.c"
-             line="2623">Using the standard algorithm for regular expression matching only
+             line="2624">Using the standard algorithm for regular expression matching only
 the longest match in the string is retrieved. This function uses
 a different algorithm so it can retrieve all the possible matches.
 For more documentation see g_regex_match_all_full().
@@ -35391,26 +35391,26 @@ freeing or modifying @string then the behaviour is undefined.</doc>
         <return-value transfer-ownership="none">
           <doc xml:space="preserve"
                filename="glib/gregex.c"
-               line="2646">%TRUE if the string matched, %FALSE otherwise</doc>
+               line="2647">%TRUE if the string matched, %FALSE otherwise</doc>
           <type name="gboolean" c:type="gboolean"/>
         </return-value>
         <parameters>
           <instance-parameter name="regex" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="glib/gregex.c"
-                 line="2625">a #GRegex structure from g_regex_new()</doc>
+                 line="2626">a #GRegex structure from g_regex_new()</doc>
             <type name="Regex" c:type="const GRegex*"/>
           </instance-parameter>
           <parameter name="string" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="glib/gregex.c"
-                 line="2626">the string to scan for matches</doc>
+                 line="2627">the string to scan for matches</doc>
             <type name="utf8" c:type="const gchar*"/>
           </parameter>
           <parameter name="match_options" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="glib/gregex.c"
-                 line="2627">match options</doc>
+                 line="2628">match options</doc>
             <type name="RegexMatchFlags" c:type="GRegexMatchFlags"/>
           </parameter>
           <parameter name="match_info"
@@ -35421,7 +35421,7 @@ freeing or modifying @string then the behaviour is undefined.</doc>
                      allow-none="1">
             <doc xml:space="preserve"
                  filename="glib/gregex.c"
-                 line="2628">pointer to location where to store
+                 line="2629">pointer to location where to store
     the #GMatchInfo, or %NULL if you do not need it</doc>
             <type name="MatchInfo" c:type="GMatchInfo**"/>
           </parameter>
@@ -35433,7 +35433,7 @@ freeing or modifying @string then the behaviour is undefined.</doc>
               throws="1">
         <doc xml:space="preserve"
              filename="glib/gregex.c"
-             line="2660">Using the standard algorithm for regular expression matching only
+             line="2661">Using the standard algorithm for regular expression matching only
 the longest match in the @string is retrieved, it is not possible
 to obtain all the available matches. For instance matching
 `"&lt;a&gt; &lt;b&gt; &lt;c&gt;"` against the pattern `"&lt;.*&gt;"`
@@ -35475,38 +35475,38 @@ freeing or modifying @string then the behaviour is undefined.</doc>
         <return-value transfer-ownership="none">
           <doc xml:space="preserve"
                filename="glib/gregex.c"
-               line="2710">%TRUE if the string matched, %FALSE otherwise</doc>
+               line="2711">%TRUE if the string matched, %FALSE otherwise</doc>
           <type name="gboolean" c:type="gboolean"/>
         </return-value>
         <parameters>
           <instance-parameter name="regex" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="glib/gregex.c"
-                 line="2662">a #GRegex structure from g_regex_new()</doc>
+                 line="2663">a #GRegex structure from g_regex_new()</doc>
             <type name="Regex" c:type="const GRegex*"/>
           </instance-parameter>
           <parameter name="string" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="glib/gregex.c"
-                 line="2663">the string to scan for matches</doc>
+                 line="2664">the string to scan for matches</doc>
             <type name="utf8" c:type="const gchar*"/>
           </parameter>
           <parameter name="string_len" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="glib/gregex.c"
-                 line="2664">the length of @string, in bytes, or -1 if @string is nul-terminated</doc>
+                 line="2665">the length of @string, in bytes, or -1 if @string is nul-terminated</doc>
             <type name="gssize" c:type="gssize"/>
           </parameter>
           <parameter name="start_position" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="glib/gregex.c"
-                 line="2665">starting index of the string to match, in bytes</doc>
+                 line="2666">starting index of the string to match, in bytes</doc>
             <type name="gint" c:type="gint"/>
           </parameter>
           <parameter name="match_options" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="glib/gregex.c"
-                 line="2666">match options</doc>
+                 line="2667">match options</doc>
             <type name="RegexMatchFlags" c:type="GRegexMatchFlags"/>
           </parameter>
           <parameter name="match_info"
@@ -35517,7 +35517,7 @@ freeing or modifying @string then the behaviour is undefined.</doc>
                      allow-none="1">
             <doc xml:space="preserve"
                  filename="glib/gregex.c"
-                 line="2667">pointer to location where to store
+                 line="2668">pointer to location where to store
     the #GMatchInfo, or %NULL if you do not need it</doc>
             <type name="MatchInfo" c:type="GMatchInfo**"/>
           </parameter>
@@ -35529,7 +35529,7 @@ freeing or modifying @string then the behaviour is undefined.</doc>
               throws="1">
         <doc xml:space="preserve"
              filename="glib/gregex.c"
-             line="2524">Scans for a match in @string for the pattern in @regex.
+             line="2525">Scans for a match in @string for the pattern in @regex.
 The @match_options are combined with the match options specified
 when the @regex structure was created, letting you have more
 flexibility in reusing #GRegex structures.
@@ -35584,38 +35584,38 @@ print_uppercase_words (const gchar *string)
         <return-value transfer-ownership="none">
           <doc xml:space="preserve"
                filename="glib/gregex.c"
-               line="2587">%TRUE if the string matched, %FALSE otherwise</doc>
+               line="2588">%TRUE if the string matched, %FALSE otherwise</doc>
           <type name="gboolean" c:type="gboolean"/>
         </return-value>
         <parameters>
           <instance-parameter name="regex" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="glib/gregex.c"
-                 line="2526">a #GRegex structure from g_regex_new()</doc>
+                 line="2527">a #GRegex structure from g_regex_new()</doc>
             <type name="Regex" c:type="const GRegex*"/>
           </instance-parameter>
           <parameter name="string" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="glib/gregex.c"
-                 line="2527">the string to scan for matches</doc>
+                 line="2528">the string to scan for matches</doc>
             <type name="utf8" c:type="const gchar*"/>
           </parameter>
           <parameter name="string_len" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="glib/gregex.c"
-                 line="2528">the length of @string, in bytes, or -1 if @string is nul-terminated</doc>
+                 line="2529">the length of @string, in bytes, or -1 if @string is nul-terminated</doc>
             <type name="gssize" c:type="gssize"/>
           </parameter>
           <parameter name="start_position" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="glib/gregex.c"
-                 line="2529">starting index of the string to match, in bytes</doc>
+                 line="2530">starting index of the string to match, in bytes</doc>
             <type name="gint" c:type="gint"/>
           </parameter>
           <parameter name="match_options" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="glib/gregex.c"
-                 line="2530">match options</doc>
+                 line="2531">match options</doc>
             <type name="RegexMatchFlags" c:type="GRegexMatchFlags"/>
           </parameter>
           <parameter name="match_info"
@@ -35626,7 +35626,7 @@ print_uppercase_words (const gchar *string)
                      allow-none="1">
             <doc xml:space="preserve"
                  filename="glib/gregex.c"
-                 line="2531">pointer to location where to store
+                 line="2532">pointer to location where to store
     the #GMatchInfo, or %NULL if you do not need it</doc>
             <type name="MatchInfo" c:type="GMatchInfo**"/>
           </parameter>
@@ -35635,19 +35635,19 @@ print_uppercase_words (const gchar *string)
       <method name="ref" c:identifier="g_regex_ref" version="2.14">
         <doc xml:space="preserve"
              filename="glib/gregex.c"
-             line="1977">Increases reference count of @regex by 1.</doc>
+             line="1978">Increases reference count of @regex by 1.</doc>
         <source-position filename="glib/gregex.h" line="477"/>
         <return-value transfer-ownership="full">
           <doc xml:space="preserve"
                filename="glib/gregex.c"
-               line="1983">@regex</doc>
+               line="1984">@regex</doc>
           <type name="Regex" c:type="GRegex*"/>
         </return-value>
         <parameters>
           <instance-parameter name="regex" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="glib/gregex.c"
-                 line="1979">a #GRegex</doc>
+                 line="1980">a #GRegex</doc>
             <type name="Regex" c:type="GRegex*"/>
           </instance-parameter>
         </parameters>
@@ -35658,7 +35658,7 @@ print_uppercase_words (const gchar *string)
               throws="1">
         <doc xml:space="preserve"
              filename="glib/gregex.c"
-             line="3621">Replaces all occurrences of the pattern in @regex with the
+             line="3601">Replaces all occurrences of the pattern in @regex with the
 replacement text. Backreferences of the form `\number` or
 `\g&lt;number&gt;` in the replacement text are interpolated by the
 number-th captured subexpression of the match, `\g&lt;name&gt;` refers
@@ -35688,44 +35688,44 @@ begins with any kind of lookbehind assertion, such as `"\b"`.</doc>
         <return-value transfer-ownership="full">
           <doc xml:space="preserve"
                filename="glib/gregex.c"
-               line="3658">a newly allocated string containing the replacements</doc>
+               line="3638">a newly allocated string containing the replacements</doc>
           <type name="utf8" c:type="gchar*"/>
         </return-value>
         <parameters>
           <instance-parameter name="regex" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="glib/gregex.c"
-                 line="3623">a #GRegex structure</doc>
+                 line="3603">a #GRegex structure</doc>
             <type name="Regex" c:type="const GRegex*"/>
           </instance-parameter>
           <parameter name="string" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="glib/gregex.c"
-                 line="3624">the string to perform matches against</doc>
+                 line="3604">the string to perform matches against</doc>
             <type name="utf8" c:type="const gchar*"/>
           </parameter>
           <parameter name="string_len" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="glib/gregex.c"
-                 line="3625">the length of @string, in bytes, or -1 if @string is nul-terminated</doc>
+                 line="3605">the length of @string, in bytes, or -1 if @string is nul-terminated</doc>
             <type name="gssize" c:type="gssize"/>
           </parameter>
           <parameter name="start_position" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="glib/gregex.c"
-                 line="3626">starting index of the string to match, in bytes</doc>
+                 line="3606">starting index of the string to match, in bytes</doc>
             <type name="gint" c:type="gint"/>
           </parameter>
           <parameter name="replacement" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="glib/gregex.c"
-                 line="3627">text to replace each match with</doc>
+                 line="3607">text to replace each match with</doc>
             <type name="utf8" c:type="const gchar*"/>
           </parameter>
           <parameter name="match_options" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="glib/gregex.c"
-                 line="3628">options for the match</doc>
+                 line="3608">options for the match</doc>
             <type name="RegexMatchFlags" c:type="GRegexMatchFlags"/>
           </parameter>
         </parameters>
@@ -35736,7 +35736,7 @@ begins with any kind of lookbehind assertion, such as `"\b"`.</doc>
               throws="1">
         <doc xml:space="preserve"
              filename="glib/gregex.c"
-             line="3755">Replaces occurrences of the pattern in regex with the output of
+             line="3735">Replaces occurrences of the pattern in regex with the output of
 @eval for that occurrence.
 
 Setting @start_position differs from just passing over a shortened
@@ -35785,38 +35785,38 @@ g_hash_table_destroy (h);
         <return-value transfer-ownership="full">
           <doc xml:space="preserve"
                filename="glib/gregex.c"
-               line="3812">a newly allocated string containing the replacements</doc>
+               line="3792">a newly allocated string containing the replacements</doc>
           <type name="utf8" c:type="gchar*"/>
         </return-value>
         <parameters>
           <instance-parameter name="regex" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="glib/gregex.c"
-                 line="3757">a #GRegex structure from g_regex_new()</doc>
+                 line="3737">a #GRegex structure from g_regex_new()</doc>
             <type name="Regex" c:type="const GRegex*"/>
           </instance-parameter>
           <parameter name="string" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="glib/gregex.c"
-                 line="3758">string to perform matches against</doc>
+                 line="3738">string to perform matches against</doc>
             <type name="utf8" c:type="const gchar*"/>
           </parameter>
           <parameter name="string_len" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="glib/gregex.c"
-                 line="3759">the length of @string, in bytes, or -1 if @string is nul-terminated</doc>
+                 line="3739">the length of @string, in bytes, or -1 if @string is nul-terminated</doc>
             <type name="gssize" c:type="gssize"/>
           </parameter>
           <parameter name="start_position" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="glib/gregex.c"
-                 line="3760">starting index of the string to match, in bytes</doc>
+                 line="3740">starting index of the string to match, in bytes</doc>
             <type name="gint" c:type="gint"/>
           </parameter>
           <parameter name="match_options" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="glib/gregex.c"
-                 line="3761">options for the match</doc>
+                 line="3741">options for the match</doc>
             <type name="RegexMatchFlags" c:type="GRegexMatchFlags"/>
           </parameter>
           <parameter name="eval"
@@ -35825,7 +35825,7 @@ g_hash_table_destroy (h);
                      closure="5">
             <doc xml:space="preserve"
                  filename="glib/gregex.c"
-                 line="3762">a function to call for each match</doc>
+                 line="3742">a function to call for each match</doc>
             <type name="RegexEvalCallback" c:type="GRegexEvalCallback"/>
           </parameter>
           <parameter name="user_data"
@@ -35834,7 +35834,7 @@ g_hash_table_destroy (h);
                      allow-none="1">
             <doc xml:space="preserve"
                  filename="glib/gregex.c"
-                 line="3763">user data to pass to the function</doc>
+                 line="3743">user data to pass to the function</doc>
             <type name="gpointer" c:type="gpointer"/>
           </parameter>
         </parameters>
@@ -35845,7 +35845,7 @@ g_hash_table_destroy (h);
               throws="1">
         <doc xml:space="preserve"
              filename="glib/gregex.c"
-             line="3712">Replaces all occurrences of the pattern in @regex with the
+             line="3692">Replaces all occurrences of the pattern in @regex with the
 replacement text. @replacement is replaced literally, to
 include backreferences use g_regex_replace().
 
@@ -35857,44 +35857,44 @@ assertion, such as "\b".</doc>
         <return-value transfer-ownership="full">
           <doc xml:space="preserve"
                filename="glib/gregex.c"
-               line="3731">a newly allocated string containing the replacements</doc>
+               line="3711">a newly allocated string containing the replacements</doc>
           <type name="utf8" c:type="gchar*"/>
         </return-value>
         <parameters>
           <instance-parameter name="regex" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="glib/gregex.c"
-                 line="3714">a #GRegex structure</doc>
+                 line="3694">a #GRegex structure</doc>
             <type name="Regex" c:type="const GRegex*"/>
           </instance-parameter>
           <parameter name="string" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="glib/gregex.c"
-                 line="3715">the string to perform matches against</doc>
+                 line="3695">the string to perform matches against</doc>
             <type name="utf8" c:type="const gchar*"/>
           </parameter>
           <parameter name="string_len" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="glib/gregex.c"
-                 line="3716">the length of @string, in bytes, or -1 if @string is nul-terminated</doc>
+                 line="3696">the length of @string, in bytes, or -1 if @string is nul-terminated</doc>
             <type name="gssize" c:type="gssize"/>
           </parameter>
           <parameter name="start_position" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="glib/gregex.c"
-                 line="3717">starting index of the string to match, in bytes</doc>
+                 line="3697">starting index of the string to match, in bytes</doc>
             <type name="gint" c:type="gint"/>
           </parameter>
           <parameter name="replacement" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="glib/gregex.c"
-                 line="3718">text to replace each match with</doc>
+                 line="3698">text to replace each match with</doc>
             <type name="utf8" c:type="const gchar*"/>
           </parameter>
           <parameter name="match_options" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="glib/gregex.c"
-                 line="3719">options for the match</doc>
+                 line="3699">options for the match</doc>
             <type name="RegexMatchFlags" c:type="GRegexMatchFlags"/>
           </parameter>
         </parameters>
@@ -35902,7 +35902,7 @@ assertion, such as "\b".</doc>
       <method name="split" c:identifier="g_regex_split" version="2.14">
         <doc xml:space="preserve"
              filename="glib/gregex.c"
-             line="2916">Breaks the string on the pattern, and returns an array of the tokens.
+             line="2917">Breaks the string on the pattern, and returns an array of the tokens.
 If the pattern contains capturing parentheses, then the text for each
 of the substrings will also be returned. If the pattern does not match
 anywhere in the string, then the whole string is returned as the first
@@ -35923,7 +35923,7 @@ For example splitting "ab c" using as a separator "\s*", you will get
         <return-value transfer-ownership="full">
           <doc xml:space="preserve"
                filename="glib/gregex.c"
-               line="2940">a %NULL-terminated gchar ** array. Free
+               line="2941">a %NULL-terminated gchar ** array. Free
 it using g_strfreev()</doc>
           <array c:type="gchar**">
             <type name="utf8"/>
@@ -35933,19 +35933,19 @@ it using g_strfreev()</doc>
           <instance-parameter name="regex" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="glib/gregex.c"
-                 line="2918">a #GRegex structure</doc>
+                 line="2919">a #GRegex structure</doc>
             <type name="Regex" c:type="const GRegex*"/>
           </instance-parameter>
           <parameter name="string" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="glib/gregex.c"
-                 line="2919">the string to split with the pattern</doc>
+                 line="2920">the string to split with the pattern</doc>
             <type name="utf8" c:type="const gchar*"/>
           </parameter>
           <parameter name="match_options" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="glib/gregex.c"
-                 line="2920">match time option flags</doc>
+                 line="2921">match time option flags</doc>
             <type name="RegexMatchFlags" c:type="GRegexMatchFlags"/>
           </parameter>
         </parameters>
@@ -35956,7 +35956,7 @@ it using g_strfreev()</doc>
               throws="1">
         <doc xml:space="preserve"
              filename="glib/gregex.c"
-             line="2954">Breaks the string on the pattern, and returns an array of the tokens.
+             line="2955">Breaks the string on the pattern, and returns an array of the tokens.
 If the pattern contains capturing parentheses, then the text for each
 of the substrings will also be returned. If the pattern does not match
 anywhere in the string, then the whole string is returned as the first
@@ -35981,7 +35981,7 @@ that begins with any kind of lookbehind assertion, such as "\b".</doc>
         <return-value transfer-ownership="full">
           <doc xml:space="preserve"
                filename="glib/gregex.c"
-               line="2987">a %NULL-terminated gchar ** array. Free
+               line="2988">a %NULL-terminated gchar ** array. Free
 it using g_strfreev()</doc>
           <array c:type="gchar**">
             <type name="utf8"/>
@@ -35991,37 +35991,37 @@ it using g_strfreev()</doc>
           <instance-parameter name="regex" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="glib/gregex.c"
-                 line="2956">a #GRegex structure</doc>
+                 line="2957">a #GRegex structure</doc>
             <type name="Regex" c:type="const GRegex*"/>
           </instance-parameter>
           <parameter name="string" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="glib/gregex.c"
-                 line="2957">the string to split with the pattern</doc>
+                 line="2958">the string to split with the pattern</doc>
             <type name="utf8" c:type="const gchar*"/>
           </parameter>
           <parameter name="string_len" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="glib/gregex.c"
-                 line="2958">the length of @string, in bytes, or -1 if @string is nul-terminated</doc>
+                 line="2959">the length of @string, in bytes, or -1 if @string is nul-terminated</doc>
             <type name="gssize" c:type="gssize"/>
           </parameter>
           <parameter name="start_position" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="glib/gregex.c"
-                 line="2959">starting index of the string to match, in bytes</doc>
+                 line="2960">starting index of the string to match, in bytes</doc>
             <type name="gint" c:type="gint"/>
           </parameter>
           <parameter name="match_options" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="glib/gregex.c"
-                 line="2960">match time option flags</doc>
+                 line="2961">match time option flags</doc>
             <type name="RegexMatchFlags" c:type="GRegexMatchFlags"/>
           </parameter>
           <parameter name="max_tokens" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="glib/gregex.c"
-                 line="2961">the maximum number of tokens to split @string into.
+                 line="2962">the maximum number of tokens to split @string into.
   If this is less than 1, the string is split completely</doc>
             <type name="gint" c:type="gint"/>
           </parameter>
@@ -36030,7 +36030,7 @@ it using g_strfreev()</doc>
       <method name="unref" c:identifier="g_regex_unref" version="2.14">
         <doc xml:space="preserve"
              filename="glib/gregex.c"
-             line="1995">Decreases reference count of @regex by 1. When reference count drops
+             line="1996">Decreases reference count of @regex by 1. When reference count drops
 to zero, it frees all the memory associated with the regex structure.</doc>
         <source-position filename="glib/gregex.h" line="479"/>
         <return-value transfer-ownership="none">
@@ -36040,7 +36040,7 @@ to zero, it frees all the memory associated with the regex structure.</doc>
           <instance-parameter name="regex" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="glib/gregex.c"
-                 line="1997">a #GRegex</doc>
+                 line="1998">a #GRegex</doc>
             <type name="Regex" c:type="GRegex*"/>
           </instance-parameter>
         </parameters>
@@ -36051,7 +36051,7 @@ to zero, it frees all the memory associated with the regex structure.</doc>
                 throws="1">
         <doc xml:space="preserve"
              filename="glib/gregex.c"
-             line="3867">Checks whether @replacement is a valid replacement string
+             line="3847">Checks whether @replacement is a valid replacement string
 (see g_regex_replace()), i.e. that all escape sequences in
 it are valid.
 
@@ -36064,14 +36064,14 @@ subpattern) requires valid #GMatchInfo object.</doc>
         <return-value transfer-ownership="none">
           <doc xml:space="preserve"
                filename="glib/gregex.c"
-               line="3884">whether @replacement is a valid replacement string</doc>
+               line="3864">whether @replacement is a valid replacement string</doc>
           <type name="gboolean" c:type="gboolean"/>
         </return-value>
         <parameters>
           <parameter name="replacement" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="glib/gregex.c"
-                 line="3869">the replacement string</doc>
+                 line="3849">the replacement string</doc>
             <type name="utf8" c:type="const gchar*"/>
           </parameter>
           <parameter name="has_references"
@@ -36082,7 +36082,7 @@ subpattern) requires valid #GMatchInfo object.</doc>
                      allow-none="1">
             <doc xml:space="preserve"
                  filename="glib/gregex.c"
-                 line="3870">location to store information about
+                 line="3850">location to store information about
   references in @replacement or %NULL</doc>
             <type name="gboolean" c:type="gboolean*"/>
           </parameter>
@@ -36098,7 +36098,7 @@ subpattern) requires valid #GMatchInfo object.</doc>
                 version="2.30">
         <doc xml:space="preserve"
              filename="glib/gregex.c"
-             line="3912">Escapes the nul characters in @string to "\x00".  It can be used
+             line="3892">Escapes the nul characters in @string to "\x00".  It can be used
 to compile a regex with embedded nul characters.
 
 For completeness, @length can be -1 for a nul-terminated string.
@@ -36107,20 +36107,20 @@ In this case the output string will be of course equal to @string.</doc>
         <return-value transfer-ownership="full">
           <doc xml:space="preserve"
                filename="glib/gregex.c"
-               line="3923">a newly-allocated escaped string</doc>
+               line="3903">a newly-allocated escaped string</doc>
           <type name="utf8" c:type="gchar*"/>
         </return-value>
         <parameters>
           <parameter name="string" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="glib/gregex.c"
-                 line="3914">the string to escape</doc>
+                 line="3894">the string to escape</doc>
             <type name="utf8" c:type="const gchar*"/>
           </parameter>
           <parameter name="length" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="glib/gregex.c"
-                 line="3915">the length of @string</doc>
+                 line="3895">the length of @string</doc>
             <type name="gint" c:type="gint"/>
           </parameter>
         </parameters>
@@ -36130,7 +36130,7 @@ In this case the output string will be of course equal to @string.</doc>
                 version="2.14">
         <doc xml:space="preserve"
              filename="glib/gregex.c"
-             line="3980">Escapes the special characters used for regular expressions
+             line="3960">Escapes the special characters used for regular expressions
 in @string, for instance "a.b*c" becomes "a\.b\*c". This
 function is useful to dynamically generate regular expressions.
 
@@ -36141,20 +36141,20 @@ in @length.</doc>
         <return-value transfer-ownership="full">
           <doc xml:space="preserve"
                filename="glib/gregex.c"
-               line="3993">a newly-allocated escaped string</doc>
+               line="3973">a newly-allocated escaped string</doc>
           <type name="utf8" c:type="gchar*"/>
         </return-value>
         <parameters>
           <parameter name="string" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="glib/gregex.c"
-                 line="3982">the string to escape</doc>
+                 line="3962">the string to escape</doc>
             <type name="utf8" c:type="const gchar*"/>
           </parameter>
           <parameter name="length" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="glib/gregex.c"
-                 line="3983">the length of @string, in bytes, or -1 if @string is nul-terminated</doc>
+                 line="3963">the length of @string, in bytes, or -1 if @string is nul-terminated</doc>
             <type name="gint" c:type="gint"/>
           </parameter>
         </parameters>
@@ -36164,7 +36164,7 @@ in @length.</doc>
                 version="2.14">
         <doc xml:space="preserve"
              filename="glib/gregex.c"
-             line="2422">Scans for a match in @string for @pattern.
+             line="2423">Scans for a match in @string for @pattern.
 
 This function is equivalent to g_regex_match() but it does not
 require to compile the pattern with g_regex_new(), avoiding some
@@ -36178,32 +36178,32 @@ g_regex_new() and then use g_regex_match().</doc>
         <return-value transfer-ownership="none">
           <doc xml:space="preserve"
                filename="glib/gregex.c"
-               line="2440">%TRUE if the string matched, %FALSE otherwise</doc>
+               line="2441">%TRUE if the string matched, %FALSE otherwise</doc>
           <type name="gboolean" c:type="gboolean"/>
         </return-value>
         <parameters>
           <parameter name="pattern" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="glib/gregex.c"
-                 line="2424">the regular expression</doc>
+                 line="2425">the regular expression</doc>
             <type name="utf8" c:type="const gchar*"/>
           </parameter>
           <parameter name="string" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="glib/gregex.c"
-                 line="2425">the string to scan for matches</doc>
+                 line="2426">the string to scan for matches</doc>
             <type name="utf8" c:type="const gchar*"/>
           </parameter>
           <parameter name="compile_options" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="glib/gregex.c"
-                 line="2426">compile options for the regular expression, or 0</doc>
+                 line="2427">compile options for the regular expression, or 0</doc>
             <type name="RegexCompileFlags" c:type="GRegexCompileFlags"/>
           </parameter>
           <parameter name="match_options" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="glib/gregex.c"
-                 line="2427">match options, or 0</doc>
+                 line="2428">match options, or 0</doc>
             <type name="RegexMatchFlags" c:type="GRegexMatchFlags"/>
           </parameter>
         </parameters>
@@ -36213,7 +36213,7 @@ g_regex_new() and then use g_regex_match().</doc>
                 version="2.14">
         <doc xml:space="preserve"
              filename="glib/gregex.c"
-             line="2858">Breaks the string on the pattern, and returns an array of
+             line="2859">Breaks the string on the pattern, and returns an array of
 the tokens. If the pattern contains capturing parentheses,
 then the text for each of the substrings will also be returned.
 If the pattern does not match anywhere in the string, then the
@@ -36244,7 +36244,7 @@ characters. For example splitting "ab c" using as a separator
         <return-value transfer-ownership="full">
           <doc xml:space="preserve"
                filename="glib/gregex.c"
-               line="2893">a %NULL-terminated array of strings. Free
+               line="2894">a %NULL-terminated array of strings. Free
 it using g_strfreev()</doc>
           <array c:type="gchar**">
             <type name="utf8"/>
@@ -36254,25 +36254,25 @@ it using g_strfreev()</doc>
           <parameter name="pattern" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="glib/gregex.c"
-                 line="2860">the regular expression</doc>
+                 line="2861">the regular expression</doc>
             <type name="utf8" c:type="const gchar*"/>
           </parameter>
           <parameter name="string" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="glib/gregex.c"
-                 line="2861">the string to scan for matches</doc>
+                 line="2862">the string to scan for matches</doc>
             <type name="utf8" c:type="const gchar*"/>
           </parameter>
           <parameter name="compile_options" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="glib/gregex.c"
-                 line="2862">compile options for the regular expression, or 0</doc>
+                 line="2863">compile options for the regular expression, or 0</doc>
             <type name="RegexCompileFlags" c:type="GRegexCompileFlags"/>
           </parameter>
           <parameter name="match_options" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="glib/gregex.c"
-                 line="2863">match options, or 0</doc>
+                 line="2864">match options, or 0</doc>
             <type name="RegexMatchFlags" c:type="GRegexMatchFlags"/>
           </parameter>
         </parameters>
@@ -48436,7 +48436,7 @@ without other properties changing.</doc>
                    deprecated-version="2.68">
         <doc xml:space="preserve"
              filename="glib/gtimezone.c"
-             line="1727">A version of g_time_zone_new_identifier() which returns the UTC time zone
+             line="1724">A version of g_time_zone_new_identifier() which returns the UTC time zone
 if @identifier could not be parsed or loaded.
 
 If you need to check whether @identifier was loaded successfully, use
@@ -48448,7 +48448,7 @@ g_time_zone_new_identifier().</doc>
         <return-value transfer-ownership="full">
           <doc xml:space="preserve"
                filename="glib/gtimezone.c"
-               line="1737">the requested timezone</doc>
+               line="1734">the requested timezone</doc>
           <type name="TimeZone" c:type="GTimeZone*"/>
         </return-value>
         <parameters>
@@ -48458,7 +48458,7 @@ g_time_zone_new_identifier().</doc>
                      allow-none="1">
             <doc xml:space="preserve"
                  filename="glib/gtimezone.c"
-                 line="1729">a timezone identifier</doc>
+                 line="1726">a timezone identifier</doc>
             <type name="utf8" c:type="const gchar*"/>
           </parameter>
         </parameters>
@@ -48468,7 +48468,7 @@ g_time_zone_new_identifier().</doc>
                    version="2.68">
         <doc xml:space="preserve"
              filename="glib/gtimezone.c"
-             line="1758">Creates a #GTimeZone corresponding to @identifier. If @identifier cannot be
+             line="1755">Creates a #GTimeZone corresponding to @identifier. If @identifier cannot be
 parsed or loaded, %NULL is returned.
 
 @identifier can either be an RFC3339/ISO 8601 time offset or
@@ -48537,7 +48537,7 @@ when you are done with it.</doc>
         <return-value transfer-ownership="full" nullable="1">
           <doc xml:space="preserve"
                filename="glib/gtimezone.c"
-               line="1828">the requested timezone, or %NULL on
+               line="1825">the requested timezone, or %NULL on
     failure</doc>
           <type name="TimeZone" c:type="GTimeZone*"/>
         </return-value>
@@ -48548,7 +48548,7 @@ when you are done with it.</doc>
                      allow-none="1">
             <doc xml:space="preserve"
                  filename="glib/gtimezone.c"
-                 line="1760">a timezone identifier</doc>
+                 line="1757">a timezone identifier</doc>
             <type name="utf8" c:type="const gchar*"/>
           </parameter>
         </parameters>
@@ -48558,7 +48558,7 @@ when you are done with it.</doc>
                    version="2.26">
         <doc xml:space="preserve"
              filename="glib/gtimezone.c"
-             line="2013">Creates a #GTimeZone corresponding to local time.  The local time
+             line="2010">Creates a #GTimeZone corresponding to local time.  The local time
 zone may change between invocations to this function; for example,
 if the system administrator changes it.
 
@@ -48571,7 +48571,7 @@ when you are done with it.</doc>
         <return-value transfer-ownership="full">
           <doc xml:space="preserve"
                filename="glib/gtimezone.c"
-               line="2026">the local timezone</doc>
+               line="2023">the local timezone</doc>
           <type name="TimeZone" c:type="GTimeZone*"/>
         </return-value>
       </constructor>
@@ -48580,7 +48580,7 @@ when you are done with it.</doc>
                    version="2.58">
         <doc xml:space="preserve"
              filename="glib/gtimezone.c"
-             line="2054">Creates a #GTimeZone corresponding to the given constant offset from UTC,
+             line="2051">Creates a #GTimeZone corresponding to the given constant offset from UTC,
 in seconds.
 
 This is equivalent to calling g_time_zone_new() with a string in the form
@@ -48594,7 +48594,7 @@ g_time_zone_new_identifier() directly.</doc>
         <return-value transfer-ownership="full">
           <doc xml:space="preserve"
                filename="glib/gtimezone.c"
-               line="2069">a timezone at the given offset from UTC, or UTC on
+               line="2066">a timezone at the given offset from UTC, or UTC on
   failure</doc>
           <type name="TimeZone" c:type="GTimeZone*"/>
         </return-value>
@@ -48602,7 +48602,7 @@ g_time_zone_new_identifier() directly.</doc>
           <parameter name="seconds" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="glib/gtimezone.c"
-                 line="2056">offset to UTC, in seconds</doc>
+                 line="2053">offset to UTC, in seconds</doc>
             <type name="gint32" c:type="gint32"/>
           </parameter>
         </parameters>
@@ -48612,7 +48612,7 @@ g_time_zone_new_identifier() directly.</doc>
                    version="2.26">
         <doc xml:space="preserve"
              filename="glib/gtimezone.c"
-             line="1982">Creates a #GTimeZone corresponding to UTC.
+             line="1979">Creates a #GTimeZone corresponding to UTC.
 
 This is equivalent to calling g_time_zone_new() with a value like
 "Z", "UTC", "+00", etc.
@@ -48623,7 +48623,7 @@ when you are done with it.</doc>
         <return-value transfer-ownership="full">
           <doc xml:space="preserve"
                filename="glib/gtimezone.c"
-               line="1993">the universal timezone</doc>
+               line="1990">the universal timezone</doc>
           <type name="TimeZone" c:type="GTimeZone*"/>
         </return-value>
       </constructor>
@@ -48632,7 +48632,7 @@ when you are done with it.</doc>
               version="2.26">
         <doc xml:space="preserve"
              filename="glib/gtimezone.c"
-             line="2215">Finds an interval within @tz that corresponds to the given @time_,
+             line="2212">Finds an interval within @tz that corresponds to the given @time_,
 possibly adjusting @time_ if required to fit into an interval.
 The meaning of @time_ depends on @type.
 
@@ -48652,20 +48652,20 @@ adjusted time.</doc>
         <return-value transfer-ownership="none">
           <doc xml:space="preserve"
                filename="glib/gtimezone.c"
-               line="2238">the interval containing @time_, never -1</doc>
+               line="2235">the interval containing @time_, never -1</doc>
           <type name="gint" c:type="gint"/>
         </return-value>
         <parameters>
           <instance-parameter name="tz" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="glib/gtimezone.c"
-                 line="2217">a #GTimeZone</doc>
+                 line="2214">a #GTimeZone</doc>
             <type name="TimeZone" c:type="GTimeZone*"/>
           </instance-parameter>
           <parameter name="type" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="glib/gtimezone.c"
-                 line="2218">the #GTimeType of @time_</doc>
+                 line="2215">the #GTimeType of @time_</doc>
             <type name="TimeType" c:type="GTimeType"/>
           </parameter>
           <parameter name="time_"
@@ -48674,7 +48674,7 @@ adjusted time.</doc>
                      transfer-ownership="full">
             <doc xml:space="preserve"
                  filename="glib/gtimezone.c"
-                 line="2219">a pointer to a number of seconds since January 1, 1970</doc>
+                 line="2216">a pointer to a number of seconds since January 1, 1970</doc>
             <type name="gint64" c:type="gint64*"/>
           </parameter>
         </parameters>
@@ -48684,7 +48684,7 @@ adjusted time.</doc>
               version="2.26">
         <doc xml:space="preserve"
              filename="glib/gtimezone.c"
-             line="2311">Finds an interval within @tz that corresponds to the given @time_.
+             line="2308">Finds an interval within @tz that corresponds to the given @time_.
 The meaning of @time_ depends on @type.
 
 If @type is %G_TIME_TYPE_UNIVERSAL then this function will always
@@ -48706,26 +48706,26 @@ case.</doc>
         <return-value transfer-ownership="none">
           <doc xml:space="preserve"
                filename="glib/gtimezone.c"
-               line="2336">the interval containing @time_, or -1 in case of failure</doc>
+               line="2333">the interval containing @time_, or -1 in case of failure</doc>
           <type name="gint" c:type="gint"/>
         </return-value>
         <parameters>
           <instance-parameter name="tz" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="glib/gtimezone.c"
-                 line="2313">a #GTimeZone</doc>
+                 line="2310">a #GTimeZone</doc>
             <type name="TimeZone" c:type="GTimeZone*"/>
           </instance-parameter>
           <parameter name="type" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="glib/gtimezone.c"
-                 line="2314">the #GTimeType of @time_</doc>
+                 line="2311">the #GTimeType of @time_</doc>
             <type name="TimeType" c:type="GTimeType"/>
           </parameter>
           <parameter name="time_" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="glib/gtimezone.c"
-                 line="2315">a number of seconds since January 1, 1970</doc>
+                 line="2312">a number of seconds since January 1, 1970</doc>
             <type name="gint64" c:type="gint64"/>
           </parameter>
         </parameters>
@@ -48735,7 +48735,7 @@ case.</doc>
               version="2.26">
         <doc xml:space="preserve"
              filename="glib/gtimezone.c"
-             line="2389">Determines the time zone abbreviation to be used during a particular
+             line="2386">Determines the time zone abbreviation to be used during a particular
 @interval of time in the time zone @tz.
 
 For example, in Toronto this is currently "EST" during the winter
@@ -48745,20 +48745,20 @@ is in effect.</doc>
         <return-value transfer-ownership="none">
           <doc xml:space="preserve"
                filename="glib/gtimezone.c"
-               line="2401">the time zone abbreviation, which belongs to @tz</doc>
+               line="2398">the time zone abbreviation, which belongs to @tz</doc>
           <type name="utf8" c:type="const gchar*"/>
         </return-value>
         <parameters>
           <instance-parameter name="tz" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="glib/gtimezone.c"
-                 line="2391">a #GTimeZone</doc>
+                 line="2388">a #GTimeZone</doc>
             <type name="TimeZone" c:type="GTimeZone*"/>
           </instance-parameter>
           <parameter name="interval" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="glib/gtimezone.c"
-                 line="2392">an interval within the timezone</doc>
+                 line="2389">an interval within the timezone</doc>
             <type name="gint" c:type="gint"/>
           </parameter>
         </parameters>
@@ -48768,7 +48768,7 @@ is in effect.</doc>
               version="2.58">
         <doc xml:space="preserve"
              filename="glib/gtimezone.c"
-             line="2464">Get the identifier of this #GTimeZone, as passed to g_time_zone_new().
+             line="2461">Get the identifier of this #GTimeZone, as passed to g_time_zone_new().
 If the identifier passed at construction time was not recognised, `UTC` will
 be returned. If it was %NULL, the identifier of the local timezone at
 construction time will be returned.
@@ -48780,14 +48780,14 @@ this function.</doc>
         <return-value transfer-ownership="none">
           <doc xml:space="preserve"
                filename="glib/gtimezone.c"
-               line="2477">identifier for this timezone</doc>
+               line="2474">identifier for this timezone</doc>
           <type name="utf8" c:type="const gchar*"/>
         </return-value>
         <parameters>
           <instance-parameter name="tz" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="glib/gtimezone.c"
-                 line="2466">a #GTimeZone</doc>
+                 line="2463">a #GTimeZone</doc>
             <type name="TimeZone" c:type="GTimeZone*"/>
           </instance-parameter>
         </parameters>
@@ -48797,7 +48797,7 @@ this function.</doc>
               version="2.26">
         <doc xml:space="preserve"
              filename="glib/gtimezone.c"
-             line="2414">Determines the offset to UTC in effect during a particular @interval
+             line="2411">Determines the offset to UTC in effect during a particular @interval
 of time in the time zone @tz.
 
 The offset is the number of seconds that you add to UTC time to
@@ -48807,7 +48807,7 @@ west of GMT, positive numbers for east).</doc>
         <return-value transfer-ownership="none">
           <doc xml:space="preserve"
                filename="glib/gtimezone.c"
-               line="2426">the number of seconds that should be added to UTC to get the
+               line="2423">the number of seconds that should be added to UTC to get the
          local time in @tz</doc>
           <type name="gint32" c:type="gint32"/>
         </return-value>
@@ -48815,13 +48815,13 @@ west of GMT, positive numbers for east).</doc>
           <instance-parameter name="tz" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="glib/gtimezone.c"
-                 line="2416">a #GTimeZone</doc>
+                 line="2413">a #GTimeZone</doc>
             <type name="TimeZone" c:type="GTimeZone*"/>
           </instance-parameter>
           <parameter name="interval" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="glib/gtimezone.c"
-                 line="2417">an interval within the timezone</doc>
+                 line="2414">an interval within the timezone</doc>
             <type name="gint" c:type="gint"/>
           </parameter>
         </parameters>
@@ -48829,26 +48829,26 @@ west of GMT, positive numbers for east).</doc>
       <method name="is_dst" c:identifier="g_time_zone_is_dst" version="2.26">
         <doc xml:space="preserve"
              filename="glib/gtimezone.c"
-             line="2440">Determines if daylight savings time is in effect during a particular
+             line="2437">Determines if daylight savings time is in effect during a particular
 @interval of time in the time zone @tz.</doc>
         <source-position filename="glib/gtimezone.h" line="91"/>
         <return-value transfer-ownership="none">
           <doc xml:space="preserve"
                filename="glib/gtimezone.c"
-               line="2448">%TRUE if daylight savings time is in effect</doc>
+               line="2445">%TRUE if daylight savings time is in effect</doc>
           <type name="gboolean" c:type="gboolean"/>
         </return-value>
         <parameters>
           <instance-parameter name="tz" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="glib/gtimezone.c"
-                 line="2442">a #GTimeZone</doc>
+                 line="2439">a #GTimeZone</doc>
             <type name="TimeZone" c:type="GTimeZone*"/>
           </instance-parameter>
           <parameter name="interval" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="glib/gtimezone.c"
-                 line="2443">an interval within the timezone</doc>
+                 line="2440">an interval within the timezone</doc>
             <type name="gint" c:type="gint"/>
           </parameter>
         </parameters>
@@ -74707,7 +74707,7 @@ output via the structured log writer function (see [func@GLib.log_set_writer_fun
     <function name="log_default_handler" c:identifier="g_log_default_handler">
       <doc xml:space="preserve"
            filename="glib/gmessages.c"
-           line="3491">The default log handler set up by GLib; [func@GLib.log_set_default_handler]
+           line="3494">The default log handler set up by GLib; [func@GLib.log_set_default_handler]
 allows to install an alternate default log handler.
 
 This is used if no log handler has been set for the particular log
@@ -74749,14 +74749,14 @@ This has no effect if structured logging is enabled; see
                    allow-none="1">
           <doc xml:space="preserve"
                filename="glib/gmessages.c"
-               line="3493">the log domain of the message, or `NULL` for the
+               line="3496">the log domain of the message, or `NULL` for the
   default `""` application domain</doc>
           <type name="utf8" c:type="const gchar*"/>
         </parameter>
         <parameter name="log_level" transfer-ownership="none">
           <doc xml:space="preserve"
                filename="glib/gmessages.c"
-               line="3495">the level of the message</doc>
+               line="3498">the level of the message</doc>
           <type name="LogLevelFlags" c:type="GLogLevelFlags"/>
         </parameter>
         <parameter name="message"
@@ -74765,7 +74765,7 @@ This has no effect if structured logging is enabled; see
                    allow-none="1">
           <doc xml:space="preserve"
                filename="glib/gmessages.c"
-               line="3496">the message</doc>
+               line="3499">the message</doc>
           <type name="utf8" c:type="const gchar*"/>
         </parameter>
         <parameter name="unused_data"
@@ -74774,7 +74774,7 @@ This has no effect if structured logging is enabled; see
                    allow-none="1">
           <doc xml:space="preserve"
                filename="glib/gmessages.c"
-               line="3497">data passed from [func@GLib.log] which is unused</doc>
+               line="3500">data passed from [func@GLib.log] which is unused</doc>
           <type name="gpointer" c:type="gpointer"/>
         </parameter>
       </parameters>
@@ -74825,7 +74825,7 @@ my_custom_log_writer_fn (GLogLevelFlags log_level,
               version="2.72">
       <doc xml:space="preserve"
            filename="glib/gmessages.c"
-           line="3153">Return whether debug output from the GLib logging system is enabled.
+           line="3156">Return whether debug output from the GLib logging system is enabled.
 
 Note that this should not be used to conditionalise calls to [func@GLib.debug] or
 other logging functions; it should only be used from [type@GLib.LogWriterFunc]
@@ -74838,7 +74838,7 @@ the docs for [func@GLib.log_set_debug_enabled].</doc>
       <return-value transfer-ownership="none">
         <doc xml:space="preserve"
              filename="glib/gmessages.c"
-             line="3166">`TRUE` if debug output is enabled, `FALSE` otherwise</doc>
+             line="3169">`TRUE` if debug output is enabled, `FALSE` otherwise</doc>
         <type name="gboolean" c:type="gboolean"/>
       </return-value>
     </function>
@@ -74912,7 +74912,7 @@ are fatal. See [Using Structured Logging](logging.html#using-structured-logging)
               version="2.72">
       <doc xml:space="preserve"
            filename="glib/gmessages.c"
-           line="3176">Enable or disable debug output from the GLib logging system for all domains.
+           line="3179">Enable or disable debug output from the GLib logging system for all domains.
 
 This value interacts disjunctively with `G_MESSAGES_DEBUG`, `DEBUG_INVOCATION` and
 [func@GLib.log_writer_default_set_debug_domains] — if any of them would allow
@@ -74928,7 +74928,7 @@ output — it is intended for external use.</doc>
         <parameter name="enabled" transfer-ownership="none">
           <doc xml:space="preserve"
                filename="glib/gmessages.c"
-               line="3178">`TRUE` to enable debug output, `FALSE` otherwise</doc>
+               line="3181">`TRUE` to enable debug output, `FALSE` otherwise</doc>
           <type name="gboolean" c:type="gboolean"/>
         </parameter>
       </parameters>
@@ -75468,7 +75468,7 @@ containing the key-value pairs of message data.</doc>
               version="2.50">
       <doc xml:space="preserve"
            filename="glib/gmessages.c"
-           line="2994">Format a structured log message and output it to the default log destination
+           line="2997">Format a structured log message and output it to the default log destination
 for the platform.
 
 On Linux, this is typically the systemd journal, falling
@@ -75494,7 +75494,7 @@ up to the writer function to determine which log messages are fatal.</doc>
       <return-value transfer-ownership="none">
         <doc xml:space="preserve"
              filename="glib/gmessages.c"
-             line="3026">[enum@GLib.LogWriterOutput.HANDLED] on success,
+             line="3029">[enum@GLib.LogWriterOutput.HANDLED] on success,
   [enum@GLib.LogWriterOutput.UNHANDLED] otherwise</doc>
         <type name="LogWriterOutput" c:type="GLogWriterOutput"/>
       </return-value>
@@ -75502,14 +75502,14 @@ up to the writer function to determine which log messages are fatal.</doc>
         <parameter name="log_level" transfer-ownership="none">
           <doc xml:space="preserve"
                filename="glib/gmessages.c"
-               line="2996">log level, either from [type@GLib.LogLevelFlags], or a user-defined
+               line="2999">log level, either from [type@GLib.LogLevelFlags], or a user-defined
    level</doc>
           <type name="LogLevelFlags" c:type="GLogLevelFlags"/>
         </parameter>
         <parameter name="fields" transfer-ownership="none">
           <doc xml:space="preserve"
                filename="glib/gmessages.c"
-               line="2998">key–value pairs of structured data forming
+               line="3001">key–value pairs of structured data forming
    the log message</doc>
           <array length="2" zero-terminated="0" c:type="const GLogField*">
             <type name="LogField" c:type="GLogField"/>
@@ -75518,7 +75518,7 @@ up to the writer function to determine which log messages are fatal.</doc>
         <parameter name="n_fields" transfer-ownership="none">
           <doc xml:space="preserve"
                filename="glib/gmessages.c"
-               line="3000">number of elements in the @fields array</doc>
+               line="3003">number of elements in the @fields array</doc>
           <type name="gsize" c:type="gsize"/>
         </parameter>
         <parameter name="user_data"
@@ -75527,7 +75527,7 @@ up to the writer function to determine which log messages are fatal.</doc>
                    allow-none="1">
           <doc xml:space="preserve"
                filename="glib/gmessages.c"
-               line="3001">user data passed to [func@GLib.log_set_writer_func]</doc>
+               line="3004">user data passed to [func@GLib.log_set_writer_func]</doc>
           <type name="gpointer" c:type="gpointer"/>
         </parameter>
       </parameters>
@@ -75537,7 +75537,7 @@ up to the writer function to determine which log messages are fatal.</doc>
               version="2.80">
       <doc xml:space="preserve"
            filename="glib/gmessages.c"
-           line="2851">Reset the list of domains to be logged, that might be initially set by the
+           line="2854">Reset the list of domains to be logged, that might be initially set by the
 `G_MESSAGES_DEBUG` or `DEBUG_INVOCATION` environment variables.
 
 This function is thread-safe.</doc>
@@ -75552,7 +75552,7 @@ This function is thread-safe.</doc>
                    allow-none="1">
           <doc xml:space="preserve"
                filename="glib/gmessages.c"
-               line="2853">`NULL`-terminated array with domains to be printed.
+               line="2856">`NULL`-terminated array with domains to be printed.
   `NULL` or an array with no values means none. Array with a single value `"all"` means all.</doc>
           <type name="utf8" c:type="const gchar* const*"/>
         </parameter>
@@ -75597,7 +75597,7 @@ or creating objects that could create worker threads of their own.</doc>
               version="2.68">
       <doc xml:space="preserve"
            filename="glib/gmessages.c"
-           line="2949">Check whether [func@GLib.log_writer_default] and [func@GLib.log_default_handler] would
+           line="2952">Check whether [func@GLib.log_writer_default] and [func@GLib.log_default_handler] would
 ignore a message with the given domain and level.
 
 As with [func@GLib.log_default_handler], this function drops debug and informational
@@ -75628,7 +75628,7 @@ if (!g_log_writer_default_would_drop (G_LOG_LEVEL_DEBUG, G_LOG_DOMAIN))
       <return-value transfer-ownership="none">
         <doc xml:space="preserve"
              filename="glib/gmessages.c"
-             line="2983">`TRUE` if the log message would be dropped by GLib’s
+             line="2986">`TRUE` if the log message would be dropped by GLib’s
   default log handlers</doc>
         <type name="gboolean" c:type="gboolean"/>
       </return-value>
@@ -75636,7 +75636,7 @@ if (!g_log_writer_default_would_drop (G_LOG_LEVEL_DEBUG, G_LOG_DOMAIN))
         <parameter name="log_level" transfer-ownership="none">
           <doc xml:space="preserve"
                filename="glib/gmessages.c"
-               line="2952">log level, either from [type@GLib.LogLevelFlags], or a user-defined
+               line="2955">log level, either from [type@GLib.LogLevelFlags], or a user-defined
    level</doc>
           <type name="LogLevelFlags" c:type="GLogLevelFlags"/>
         </parameter>
@@ -75646,7 +75646,7 @@ if (!g_log_writer_default_would_drop (G_LOG_LEVEL_DEBUG, G_LOG_DOMAIN))
                    allow-none="1">
           <doc xml:space="preserve"
                filename="glib/gmessages.c"
-               line="2951">log domain</doc>
+               line="2954">log domain</doc>
           <type name="utf8" c:type="const char*"/>
         </parameter>
       </parameters>
@@ -75656,7 +75656,7 @@ if (!g_log_writer_default_would_drop (G_LOG_LEVEL_DEBUG, G_LOG_DOMAIN))
               version="2.50">
       <doc xml:space="preserve"
            filename="glib/gmessages.c"
-           line="2296">Format a structured log message as a string suitable for outputting to the
+           line="2299">Format a structured log message as a string suitable for outputting to the
 terminal (or elsewhere).
 
 This will include the values of all fields it knows
@@ -75671,7 +75671,7 @@ UTF-8.</doc>
       <return-value transfer-ownership="full">
         <doc xml:space="preserve"
              filename="glib/gmessages.c"
-             line="2319">string containing the formatted log message, in
+             line="2322">string containing the formatted log message, in
    the character set of the current locale</doc>
         <type name="utf8" c:type="gchar*"/>
       </return-value>
@@ -75679,14 +75679,14 @@ UTF-8.</doc>
         <parameter name="log_level" transfer-ownership="none">
           <doc xml:space="preserve"
                filename="glib/gmessages.c"
-               line="2298">log level, either from [type@GLib.LogLevelFlags], or a user-defined
+               line="2301">log level, either from [type@GLib.LogLevelFlags], or a user-defined
    level</doc>
           <type name="LogLevelFlags" c:type="GLogLevelFlags"/>
         </parameter>
         <parameter name="fields" transfer-ownership="none">
           <doc xml:space="preserve"
                filename="glib/gmessages.c"
-               line="2300">key–value pairs of structured data forming
+               line="2303">key–value pairs of structured data forming
    the log message</doc>
           <array length="2" zero-terminated="0" c:type="const GLogField*">
             <type name="LogField" c:type="GLogField"/>
@@ -75695,13 +75695,13 @@ UTF-8.</doc>
         <parameter name="n_fields" transfer-ownership="none">
           <doc xml:space="preserve"
                filename="glib/gmessages.c"
-               line="2302">number of elements in the @fields array</doc>
+               line="2305">number of elements in the @fields array</doc>
           <type name="gsize" c:type="gsize"/>
         </parameter>
         <parameter name="use_color" transfer-ownership="none">
           <doc xml:space="preserve"
                filename="glib/gmessages.c"
-               line="2303">`TRUE` to use
+               line="2306">`TRUE` to use
   [ANSI color escape sequences](https://en.wikipedia.org/wiki/ANSI_escape_code)
   when formatting the message, `FALSE` to not</doc>
           <type name="gboolean" c:type="gboolean"/>
@@ -75713,7 +75713,7 @@ UTF-8.</doc>
               version="2.50">
       <doc xml:space="preserve"
            filename="glib/gmessages.c"
-           line="2140">Check whether the given @output_fd file descriptor is a connection to the
+           line="2143">Check whether the given @output_fd file descriptor is a connection to the
 systemd journal, or something else (like a log file or `stdout` or
 `stderr`).
 
@@ -75726,14 +75726,14 @@ is_journald = g_log_writer_is_journald (fileno (stderr));
       <return-value transfer-ownership="none">
         <doc xml:space="preserve"
              filename="glib/gmessages.c"
-             line="2154">`TRUE` if @output_fd points to the journal, `FALSE` otherwise</doc>
+             line="2157">`TRUE` if @output_fd points to the journal, `FALSE` otherwise</doc>
         <type name="gboolean" c:type="gboolean"/>
       </return-value>
       <parameters>
         <parameter name="output_fd" transfer-ownership="none">
           <doc xml:space="preserve"
                filename="glib/gmessages.c"
-               line="2142">output file descriptor to check</doc>
+               line="2145">output file descriptor to check</doc>
           <type name="gint" c:type="gint"/>
         </parameter>
       </parameters>
@@ -75743,7 +75743,7 @@ is_journald = g_log_writer_is_journald (fileno (stderr));
               version="2.50">
       <doc xml:space="preserve"
            filename="glib/gmessages.c"
-           line="2565">Format a structured log message and send it to the systemd journal as a set
+           line="2568">Format a structured log message and send it to the systemd journal as a set
 of key–value pairs.
 
 All fields are sent to the journal, but if a field has
@@ -75758,21 +75758,21 @@ defined, but will always return [enum@GLib.LogWriterOutput.UNHANDLED].</doc>
       <return-value transfer-ownership="none">
         <doc xml:space="preserve"
              filename="glib/gmessages.c"
-             line="2586">[enum@GLib.LogWriterOutput.HANDLED] on success, [enum@GLib.LogWriterOutput.UNHANDLED] otherwise</doc>
+             line="2589">[enum@GLib.LogWriterOutput.HANDLED] on success, [enum@GLib.LogWriterOutput.UNHANDLED] otherwise</doc>
         <type name="LogWriterOutput" c:type="GLogWriterOutput"/>
       </return-value>
       <parameters>
         <parameter name="log_level" transfer-ownership="none">
           <doc xml:space="preserve"
                filename="glib/gmessages.c"
-               line="2567">log level, either from [type@GLib.LogLevelFlags], or a user-defined
+               line="2570">log level, either from [type@GLib.LogLevelFlags], or a user-defined
    level</doc>
           <type name="LogLevelFlags" c:type="GLogLevelFlags"/>
         </parameter>
         <parameter name="fields" transfer-ownership="none">
           <doc xml:space="preserve"
                filename="glib/gmessages.c"
-               line="2569">key–value pairs of structured data forming
+               line="2572">key–value pairs of structured data forming
    the log message</doc>
           <array length="2" zero-terminated="0" c:type="const GLogField*">
             <type name="LogField" c:type="GLogField"/>
@@ -75781,7 +75781,7 @@ defined, but will always return [enum@GLib.LogWriterOutput.UNHANDLED].</doc>
         <parameter name="n_fields" transfer-ownership="none">
           <doc xml:space="preserve"
                filename="glib/gmessages.c"
-               line="2571">number of elements in the @fields array</doc>
+               line="2574">number of elements in the @fields array</doc>
           <type name="gsize" c:type="gsize"/>
         </parameter>
         <parameter name="user_data"
@@ -75790,7 +75790,7 @@ defined, but will always return [enum@GLib.LogWriterOutput.UNHANDLED].</doc>
                    allow-none="1">
           <doc xml:space="preserve"
                filename="glib/gmessages.c"
-               line="2572">user data passed to [func@GLib.log_set_writer_func]</doc>
+               line="2575">user data passed to [func@GLib.log_set_writer_func]</doc>
           <type name="gpointer" c:type="gpointer"/>
         </parameter>
       </parameters>
@@ -75800,7 +75800,7 @@ defined, but will always return [enum@GLib.LogWriterOutput.UNHANDLED].</doc>
               version="2.50">
       <doc xml:space="preserve"
            filename="glib/gmessages.c"
-           line="2692">Format a structured log message and print it to either `stdout` or `stderr`,
+           line="2695">Format a structured log message and print it to either `stdout` or `stderr`,
 depending on its log level.
 
 [flags@GLib.LogLevelFlags.LEVEL_INFO] and [flags@GLib.LogLevelFlags.LEVEL_DEBUG] messages
@@ -75821,7 +75821,7 @@ This is suitable for use as a [type@GLib.LogWriterFunc].</doc>
       <return-value transfer-ownership="none">
         <doc xml:space="preserve"
              filename="glib/gmessages.c"
-             line="2719">[enum@GLib.LogWriterOutput.HANDLED] on success,
+             line="2722">[enum@GLib.LogWriterOutput.HANDLED] on success,
   [enum@GLib.LogWriterOutput.UNHANDLED] otherwise</doc>
         <type name="LogWriterOutput" c:type="GLogWriterOutput"/>
       </return-value>
@@ -75829,14 +75829,14 @@ This is suitable for use as a [type@GLib.LogWriterFunc].</doc>
         <parameter name="log_level" transfer-ownership="none">
           <doc xml:space="preserve"
                filename="glib/gmessages.c"
-               line="2694">log level, either from [type@GLib.LogLevelFlags], or a user-defined
+               line="2697">log level, either from [type@GLib.LogLevelFlags], or a user-defined
    level</doc>
           <type name="LogLevelFlags" c:type="GLogLevelFlags"/>
         </parameter>
         <parameter name="fields" transfer-ownership="none">
           <doc xml:space="preserve"
                filename="glib/gmessages.c"
-               line="2696">key–value pairs of structured data forming
+               line="2699">key–value pairs of structured data forming
    the log message</doc>
           <array length="2" zero-terminated="0" c:type="const GLogField*">
             <type name="LogField" c:type="GLogField"/>
@@ -75845,7 +75845,7 @@ This is suitable for use as a [type@GLib.LogWriterFunc].</doc>
         <parameter name="n_fields" transfer-ownership="none">
           <doc xml:space="preserve"
                filename="glib/gmessages.c"
-               line="2698">number of elements in the @fields array</doc>
+               line="2701">number of elements in the @fields array</doc>
           <type name="gsize" c:type="gsize"/>
         </parameter>
         <parameter name="user_data"
@@ -75854,7 +75854,7 @@ This is suitable for use as a [type@GLib.LogWriterFunc].</doc>
                    allow-none="1">
           <doc xml:space="preserve"
                filename="glib/gmessages.c"
-               line="2699">user data passed to [func@GLib.log_set_writer_func]</doc>
+               line="2702">user data passed to [func@GLib.log_set_writer_func]</doc>
           <type name="gpointer" c:type="gpointer"/>
         </parameter>
       </parameters>
@@ -75864,7 +75864,7 @@ This is suitable for use as a [type@GLib.LogWriterFunc].</doc>
               version="2.50">
       <doc xml:space="preserve"
            filename="glib/gmessages.c"
-           line="2024">Check whether the given @output_fd file descriptor supports
+           line="2027">Check whether the given @output_fd file descriptor supports
 [ANSI color escape sequences](https://en.wikipedia.org/wiki/ANSI_escape_code).
 
 If so, they can safely be used when formatting log messages.</doc>
@@ -75872,14 +75872,14 @@ If so, they can safely be used when formatting log messages.</doc>
       <return-value transfer-ownership="none">
         <doc xml:space="preserve"
              filename="glib/gmessages.c"
-             line="2033">`TRUE` if ANSI color escapes are supported, `FALSE` otherwise</doc>
+             line="2036">`TRUE` if ANSI color escapes are supported, `FALSE` otherwise</doc>
         <type name="gboolean" c:type="gboolean"/>
       </return-value>
       <parameters>
         <parameter name="output_fd" transfer-ownership="none">
           <doc xml:space="preserve"
                filename="glib/gmessages.c"
-               line="2026">output file descriptor to check</doc>
+               line="2029">output file descriptor to check</doc>
           <type name="gint" c:type="gint"/>
         </parameter>
       </parameters>
@@ -75889,7 +75889,7 @@ If so, they can safely be used when formatting log messages.</doc>
               version="2.80">
       <doc xml:space="preserve"
            filename="glib/gmessages.c"
-           line="2367">Format a structured log message and send it to the syslog daemon. Only fields
+           line="2370">Format a structured log message and send it to the syslog daemon. Only fields
 which are understood by this function are included in the formatted string
 which is printed.
 
@@ -75905,21 +75905,21 @@ return [enum@GLib.LogWriterOutput.UNHANDLED].</doc>
       <return-value transfer-ownership="none">
         <doc xml:space="preserve"
              filename="glib/gmessages.c"
-             line="2389">[enum@GLib.LogWriterOutput.HANDLED] on success, [enum@GLib.LogWriterOutput.UNHANDLED] otherwise</doc>
+             line="2392">[enum@GLib.LogWriterOutput.HANDLED] on success, [enum@GLib.LogWriterOutput.UNHANDLED] otherwise</doc>
         <type name="LogWriterOutput" c:type="GLogWriterOutput"/>
       </return-value>
       <parameters>
         <parameter name="log_level" transfer-ownership="none">
           <doc xml:space="preserve"
                filename="glib/gmessages.c"
-               line="2369">log level, either from [type@GLib.LogLevelFlags], or a user-defined
+               line="2372">log level, either from [type@GLib.LogLevelFlags], or a user-defined
    level</doc>
           <type name="LogLevelFlags" c:type="GLogLevelFlags"/>
         </parameter>
         <parameter name="fields" transfer-ownership="none">
           <doc xml:space="preserve"
                filename="glib/gmessages.c"
-               line="2371">key–value pairs of structured data forming
+               line="2374">key–value pairs of structured data forming
    the log message</doc>
           <array length="2" zero-terminated="0" c:type="const GLogField*">
             <type name="LogField" c:type="GLogField"/>
@@ -75928,7 +75928,7 @@ return [enum@GLib.LogWriterOutput.UNHANDLED].</doc>
         <parameter name="n_fields" transfer-ownership="none">
           <doc xml:space="preserve"
                filename="glib/gmessages.c"
-               line="2373">number of elements in the @fields array</doc>
+               line="2376">number of elements in the @fields array</doc>
           <type name="gsize" c:type="gsize"/>
         </parameter>
         <parameter name="user_data"
@@ -75937,7 +75937,7 @@ return [enum@GLib.LogWriterOutput.UNHANDLED].</doc>
                    allow-none="1">
           <doc xml:space="preserve"
                filename="glib/gmessages.c"
-               line="2374">user data passed to [func@GLib.log_set_writer_func]</doc>
+               line="2377">user data passed to [func@GLib.log_set_writer_func]</doc>
           <type name="gpointer" c:type="gpointer"/>
         </parameter>
       </parameters>
@@ -78658,7 +78658,7 @@ error condition) then also do nothing.</doc>
     <function name="print" c:identifier="g_print" introspectable="0">
       <doc xml:space="preserve"
            filename="glib/gmessages.c"
-           line="3667">Outputs a formatted message via the print handler.
+           line="3670">Outputs a formatted message via the print handler.
 
 The default print handler outputs the encoded message to `stdout`, without
 appending a trailing new-line character. Typically, @format should end with
@@ -78677,13 +78677,13 @@ use [func@GLib.log], [func@GLib.log_structured], or the convenience macros
         <parameter name="format" transfer-ownership="none">
           <doc xml:space="preserve"
                filename="glib/gmessages.c"
-               line="3669">the message format. See the `printf()` documentation</doc>
+               line="3672">the message format. See the `printf()` documentation</doc>
           <type name="utf8" c:type="const gchar*"/>
         </parameter>
         <parameter name="..." transfer-ownership="none">
           <doc xml:space="preserve"
                filename="glib/gmessages.c"
-               line="3670">the parameters to insert into the format string</doc>
+               line="3673">the parameters to insert into the format string</doc>
           <varargs/>
         </parameter>
       </parameters>
@@ -78691,7 +78691,7 @@ use [func@GLib.log], [func@GLib.log_structured], or the convenience macros
     <function name="printerr" c:identifier="g_printerr" introspectable="0">
       <doc xml:space="preserve"
            filename="glib/gmessages.c"
-           line="3734">Outputs a formatted message via the error message handler.
+           line="3737">Outputs a formatted message via the error message handler.
 
 The default handler outputs the encoded message to `stderr`, without appending
 a trailing new-line character. Typically, @format should end with its own
@@ -78708,13 +78708,13 @@ macros [func@GLib.message], [func@GLib.warning] and [func@GLib.error].</doc>
         <parameter name="format" transfer-ownership="none">
           <doc xml:space="preserve"
                filename="glib/gmessages.c"
-               line="3736">the message format. See the `printf()` documentation</doc>
+               line="3739">the message format. See the `printf()` documentation</doc>
           <type name="utf8" c:type="const gchar*"/>
         </parameter>
         <parameter name="..." transfer-ownership="none">
           <doc xml:space="preserve"
                filename="glib/gmessages.c"
-               line="3737">the parameters to insert into the format string</doc>
+               line="3740">the parameters to insert into the format string</doc>
           <varargs/>
         </parameter>
       </parameters>
@@ -78761,7 +78761,7 @@ own new-line character.
               introspectable="0">
       <doc xml:space="preserve"
            filename="glib/gmessages.c"
-           line="3769">Calculates the maximum space needed to store the output
+           line="3772">Calculates the maximum space needed to store the output
 of the `sprintf()` function.
 
 If @format or @args are invalid, `0` is returned. This could happen if, for
@@ -78775,20 +78775,20 @@ placeholders in any case, as their behaviour is locale-dependent.</doc>
       <return-value transfer-ownership="none">
         <doc xml:space="preserve"
              filename="glib/gmessages.c"
-             line="3785">the maximum space needed to store the formatted string, or `0` on error</doc>
+             line="3788">the maximum space needed to store the formatted string, or `0` on error</doc>
         <type name="gsize" c:type="gsize"/>
       </return-value>
       <parameters>
         <parameter name="format" transfer-ownership="none">
           <doc xml:space="preserve"
                filename="glib/gmessages.c"
-               line="3771">the format string. See the `printf()` documentation</doc>
+               line="3774">the format string. See the `printf()` documentation</doc>
           <type name="utf8" c:type="const gchar*"/>
         </parameter>
         <parameter name="args" transfer-ownership="none">
           <doc xml:space="preserve"
                filename="glib/gmessages.c"
-               line="3772">the parameters to be inserted into the format string</doc>
+               line="3775">the parameters to be inserted into the format string</doc>
           <type name="va_list" c:type="va_list"/>
         </parameter>
       </parameters>
@@ -80218,7 +80218,7 @@ resources allocated by the string are freed as well.</doc>
               throws="1">
       <doc xml:space="preserve"
            filename="glib/gregex.c"
-           line="3867">Checks whether @replacement is a valid replacement string
+           line="3847">Checks whether @replacement is a valid replacement string
 (see g_regex_replace()), i.e. that all escape sequences in
 it are valid.
 
@@ -80231,14 +80231,14 @@ subpattern) requires valid #GMatchInfo object.</doc>
       <return-value transfer-ownership="none">
         <doc xml:space="preserve"
              filename="glib/gregex.c"
-             line="3884">whether @replacement is a valid replacement string</doc>
+             line="3864">whether @replacement is a valid replacement string</doc>
         <type name="gboolean" c:type="gboolean"/>
       </return-value>
       <parameters>
         <parameter name="replacement" transfer-ownership="none">
           <doc xml:space="preserve"
                filename="glib/gregex.c"
-               line="3869">the replacement string</doc>
+               line="3849">the replacement string</doc>
           <type name="utf8" c:type="const gchar*"/>
         </parameter>
         <parameter name="has_references"
@@ -80249,7 +80249,7 @@ subpattern) requires valid #GMatchInfo object.</doc>
                    allow-none="1">
           <doc xml:space="preserve"
                filename="glib/gregex.c"
-               line="3870">location to store information about
+               line="3850">location to store information about
   references in @replacement or %NULL</doc>
           <type name="gboolean" c:type="gboolean*"/>
         </parameter>
@@ -80268,7 +80268,7 @@ subpattern) requires valid #GMatchInfo object.</doc>
               version="2.30">
       <doc xml:space="preserve"
            filename="glib/gregex.c"
-           line="3912">Escapes the nul characters in @string to "\x00".  It can be used
+           line="3892">Escapes the nul characters in @string to "\x00".  It can be used
 to compile a regex with embedded nul characters.
 
 For completeness, @length can be -1 for a nul-terminated string.
@@ -80277,20 +80277,20 @@ In this case the output string will be of course equal to @string.</doc>
       <return-value transfer-ownership="full">
         <doc xml:space="preserve"
              filename="glib/gregex.c"
-             line="3923">a newly-allocated escaped string</doc>
+             line="3903">a newly-allocated escaped string</doc>
         <type name="utf8" c:type="gchar*"/>
       </return-value>
       <parameters>
         <parameter name="string" transfer-ownership="none">
           <doc xml:space="preserve"
                filename="glib/gregex.c"
-               line="3914">the string to escape</doc>
+               line="3894">the string to escape</doc>
           <type name="utf8" c:type="const gchar*"/>
         </parameter>
         <parameter name="length" transfer-ownership="none">
           <doc xml:space="preserve"
                filename="glib/gregex.c"
-               line="3915">the length of @string</doc>
+               line="3895">the length of @string</doc>
           <type name="gint" c:type="gint"/>
         </parameter>
       </parameters>
@@ -80301,7 +80301,7 @@ In this case the output string will be of course equal to @string.</doc>
               version="2.14">
       <doc xml:space="preserve"
            filename="glib/gregex.c"
-           line="3980">Escapes the special characters used for regular expressions
+           line="3960">Escapes the special characters used for regular expressions
 in @string, for instance "a.b*c" becomes "a\.b\*c". This
 function is useful to dynamically generate regular expressions.
 
@@ -80312,20 +80312,20 @@ in @length.</doc>
       <return-value transfer-ownership="full">
         <doc xml:space="preserve"
              filename="glib/gregex.c"
-             line="3993">a newly-allocated escaped string</doc>
+             line="3973">a newly-allocated escaped string</doc>
         <type name="utf8" c:type="gchar*"/>
       </return-value>
       <parameters>
         <parameter name="string" transfer-ownership="none">
           <doc xml:space="preserve"
                filename="glib/gregex.c"
-               line="3982">the string to escape</doc>
+               line="3962">the string to escape</doc>
           <type name="utf8" c:type="const gchar*"/>
         </parameter>
         <parameter name="length" transfer-ownership="none">
           <doc xml:space="preserve"
                filename="glib/gregex.c"
-               line="3983">the length of @string, in bytes, or -1 if @string is nul-terminated</doc>
+               line="3963">the length of @string, in bytes, or -1 if @string is nul-terminated</doc>
           <type name="gint" c:type="gint"/>
         </parameter>
       </parameters>
@@ -80336,7 +80336,7 @@ in @length.</doc>
               version="2.14">
       <doc xml:space="preserve"
            filename="glib/gregex.c"
-           line="2422">Scans for a match in @string for @pattern.
+           line="2423">Scans for a match in @string for @pattern.
 
 This function is equivalent to g_regex_match() but it does not
 require to compile the pattern with g_regex_new(), avoiding some
@@ -80350,32 +80350,32 @@ g_regex_new() and then use g_regex_match().</doc>
       <return-value transfer-ownership="none">
         <doc xml:space="preserve"
              filename="glib/gregex.c"
-             line="2440">%TRUE if the string matched, %FALSE otherwise</doc>
+             line="2441">%TRUE if the string matched, %FALSE otherwise</doc>
         <type name="gboolean" c:type="gboolean"/>
       </return-value>
       <parameters>
         <parameter name="pattern" transfer-ownership="none">
           <doc xml:space="preserve"
                filename="glib/gregex.c"
-               line="2424">the regular expression</doc>
+               line="2425">the regular expression</doc>
           <type name="utf8" c:type="const gchar*"/>
         </parameter>
         <parameter name="string" transfer-ownership="none">
           <doc xml:space="preserve"
                filename="glib/gregex.c"
-               line="2425">the string to scan for matches</doc>
+               line="2426">the string to scan for matches</doc>
           <type name="utf8" c:type="const gchar*"/>
         </parameter>
         <parameter name="compile_options" transfer-ownership="none">
           <doc xml:space="preserve"
                filename="glib/gregex.c"
-               line="2426">compile options for the regular expression, or 0</doc>
+               line="2427">compile options for the regular expression, or 0</doc>
           <type name="RegexCompileFlags" c:type="GRegexCompileFlags"/>
         </parameter>
         <parameter name="match_options" transfer-ownership="none">
           <doc xml:space="preserve"
                filename="glib/gregex.c"
-               line="2427">match options, or 0</doc>
+               line="2428">match options, or 0</doc>
           <type name="RegexMatchFlags" c:type="GRegexMatchFlags"/>
         </parameter>
       </parameters>
@@ -80386,7 +80386,7 @@ g_regex_new() and then use g_regex_match().</doc>
               version="2.14">
       <doc xml:space="preserve"
            filename="glib/gregex.c"
-           line="2858">Breaks the string on the pattern, and returns an array of
+           line="2859">Breaks the string on the pattern, and returns an array of
 the tokens. If the pattern contains capturing parentheses,
 then the text for each of the substrings will also be returned.
 If the pattern does not match anywhere in the string, then the
@@ -80417,7 +80417,7 @@ characters. For example splitting "ab c" using as a separator
       <return-value transfer-ownership="full">
         <doc xml:space="preserve"
              filename="glib/gregex.c"
-             line="2893">a %NULL-terminated array of strings. Free
+             line="2894">a %NULL-terminated array of strings. Free
 it using g_strfreev()</doc>
         <array c:type="gchar**">
           <type name="utf8"/>
@@ -80427,25 +80427,25 @@ it using g_strfreev()</doc>
         <parameter name="pattern" transfer-ownership="none">
           <doc xml:space="preserve"
                filename="glib/gregex.c"
-               line="2860">the regular expression</doc>
+               line="2861">the regular expression</doc>
           <type name="utf8" c:type="const gchar*"/>
         </parameter>
         <parameter name="string" transfer-ownership="none">
           <doc xml:space="preserve"
                filename="glib/gregex.c"
-               line="2861">the string to scan for matches</doc>
+               line="2862">the string to scan for matches</doc>
           <type name="utf8" c:type="const gchar*"/>
         </parameter>
         <parameter name="compile_options" transfer-ownership="none">
           <doc xml:space="preserve"
                filename="glib/gregex.c"
-               line="2862">compile options for the regular expression, or 0</doc>
+               line="2863">compile options for the regular expression, or 0</doc>
           <type name="RegexCompileFlags" c:type="GRegexCompileFlags"/>
         </parameter>
         <parameter name="match_options" transfer-ownership="none">
           <doc xml:space="preserve"
                filename="glib/gregex.c"
-               line="2863">match options, or 0</doc>
+               line="2864">match options, or 0</doc>
           <type name="RegexMatchFlags" c:type="GRegexMatchFlags"/>
         </parameter>
       </parameters>
@@ -80577,7 +80577,7 @@ Care is taken to avoid overflow when calculating the size of the allocated block
               introspectable="0">
       <doc xml:space="preserve"
            filename="glib/gmessages.c"
-           line="3197">Internal function used to print messages from the public [func@GLib.return_if_fail]
+           line="3200">Internal function used to print messages from the public [func@GLib.return_if_fail]
 and [func@GLib.return_val_if_fail] macros.</doc>
       <source-position filename="glib/gmessages.h" line="297"/>
       <return-value transfer-ownership="none">
@@ -80590,13 +80590,13 @@ and [func@GLib.return_val_if_fail] macros.</doc>
                    allow-none="1">
           <doc xml:space="preserve"
                filename="glib/gmessages.c"
-               line="3199">log domain</doc>
+               line="3202">log domain</doc>
           <type name="utf8" c:type="const char*"/>
         </parameter>
         <parameter name="pretty_function" transfer-ownership="none">
           <doc xml:space="preserve"
                filename="glib/gmessages.c"
-               line="3200">function containing the assertion</doc>
+               line="3203">function containing the assertion</doc>
           <type name="utf8" c:type="const char*"/>
         </parameter>
         <parameter name="expression"
@@ -80605,7 +80605,7 @@ and [func@GLib.return_val_if_fail] macros.</doc>
                    allow-none="1">
           <doc xml:space="preserve"
                filename="glib/gmessages.c"
-               line="3201">expression which failed</doc>
+               line="3204">expression which failed</doc>
           <type name="utf8" c:type="const char*"/>
         </parameter>
       </parameters>
@@ -81392,7 +81392,7 @@ for requirements on integrating g_set_prgname() with GTK applications.</doc>
               introspectable="0">
       <doc xml:space="preserve"
            filename="glib/gmessages.c"
-           line="3588">Sets the print handler to @func, or resets it to the
+           line="3591">Sets the print handler to @func, or resets it to the
 default GLib handler if `NULL`.
 
 Any messages passed to [func@GLib.print] will be output via
@@ -81411,7 +81411,7 @@ in all platforms. Before GLib 2.76, this was `NULL`.</doc>
       <return-value>
         <doc xml:space="preserve"
              filename="glib/gmessages.c"
-             line="3609">the old print handler</doc>
+             line="3612">the old print handler</doc>
         <type name="PrintFunc" c:type="GPrintFunc"/>
       </return-value>
       <parameters>
@@ -81421,7 +81421,7 @@ in all platforms. Before GLib 2.76, this was `NULL`.</doc>
                    allow-none="1">
           <doc xml:space="preserve"
                filename="glib/gmessages.c"
-               line="3590">the new print handler or `NULL` to
+               line="3593">the new print handler or `NULL` to
   reset to the default</doc>
           <type name="PrintFunc" c:type="GPrintFunc"/>
         </parameter>
@@ -81432,7 +81432,7 @@ in all platforms. Before GLib 2.76, this was `NULL`.</doc>
               introspectable="0">
       <doc xml:space="preserve"
            filename="glib/gmessages.c"
-           line="3704">Sets the handler for printing error messages to @func,
+           line="3707">Sets the handler for printing error messages to @func,
 or resets it to the default GLib handler if `NULL`.
 
 Any messages passed to [func@GLib.printerr] will be output via
@@ -81451,7 +81451,7 @@ Before GLib 2.76, this was `NULL`.</doc>
       <return-value>
         <doc xml:space="preserve"
              filename="glib/gmessages.c"
-             line="3725">the old error message handler</doc>
+             line="3728">the old error message handler</doc>
         <type name="PrintFunc" c:type="GPrintFunc"/>
       </return-value>
       <parameters>
@@ -81461,7 +81461,7 @@ Before GLib 2.76, this was `NULL`.</doc>
                    allow-none="1">
           <doc xml:space="preserve"
                filename="glib/gmessages.c"
-               line="3706">he new error message handler or `NULL`
+               line="3709">he new error message handler or `NULL`
   to reset to the default</doc>
           <type name="PrintFunc" c:type="GPrintFunc"/>
         </parameter>
@@ -81762,7 +81762,7 @@ array directly to execvpe(), g_spawn_async(), or the like.</doc>
               throws="1">
       <doc xml:space="preserve"
            filename="glib/gshell.c"
-           line="625">Parses a command line into an argument vector, in much the same way
+           line="627">Parses a command line into an argument vector, in much the same way
 the shell would, but without many of the expansions the shell would
 perform (variable expansion, globs, operators, filename expansion,
 etc. are not supported).
@@ -81787,14 +81787,14 @@ Free the returned vector with g_strfreev().</doc>
       <return-value transfer-ownership="none">
         <doc xml:space="preserve"
              filename="glib/gshell.c"
-             line="655">%TRUE on success, %FALSE if error set</doc>
+             line="657">%TRUE on success, %FALSE if error set</doc>
         <type name="gboolean" c:type="gboolean"/>
       </return-value>
       <parameters>
         <parameter name="command_line" transfer-ownership="none">
           <doc xml:space="preserve"
                filename="glib/gshell.c"
-               line="627">command line to parse</doc>
+               line="629">command line to parse</doc>
           <type name="filename" c:type="const gchar*"/>
         </parameter>
         <parameter name="argcp"
@@ -81805,7 +81805,7 @@ Free the returned vector with g_strfreev().</doc>
                    allow-none="1">
           <doc xml:space="preserve"
                filename="glib/gshell.c"
-               line="628">return location for number of args</doc>
+               line="630">return location for number of args</doc>
           <type name="gint" c:type="gint*"/>
         </parameter>
         <parameter name="argvp"
@@ -81816,7 +81816,7 @@ Free the returned vector with g_strfreev().</doc>
                    allow-none="1">
           <doc xml:space="preserve"
                filename="glib/gshell.c"
-               line="629">
+               line="631">
   return location for array of args</doc>
           <array length="1" zero-terminated="1" c:type="gchar***">
             <type name="filename"/>
@@ -85920,7 +85920,7 @@ it is recommended to do so even if it isn’t.</doc>
                     introspectable="0">
       <doc xml:space="preserve"
            filename="glib/gmessages.c"
-           line="3362">Asserts that all messages previously indicated via
+           line="3365">Asserts that all messages previously indicated via
 [func@GLib.test_expect_message] have been seen and suppressed.
 
 This API may only be used with the old logging API ([func@GLib.log] without
@@ -86184,7 +86184,7 @@ crash collection infrastructure such as systemd-coredump or abrt.</doc>
               version="2.34">
       <doc xml:space="preserve"
            filename="glib/gmessages.c"
-           line="3276">Indicates that a message with the given @log_domain and @log_level,
+           line="3279">Indicates that a message with the given @log_domain and @log_level,
 with text matching @pattern, is expected to be logged.
 
 When this message is logged, it will not be printed, and the test case will
@@ -86230,19 +86230,19 @@ expected via [func@GLib.test_expect_message] then they will be ignored.</doc>
                    allow-none="1">
           <doc xml:space="preserve"
                filename="glib/gmessages.c"
-               line="3278">the log domain of the message</doc>
+               line="3281">the log domain of the message</doc>
           <type name="utf8" c:type="const gchar*"/>
         </parameter>
         <parameter name="log_level" transfer-ownership="none">
           <doc xml:space="preserve"
                filename="glib/gmessages.c"
-               line="3279">the log level of the message</doc>
+               line="3282">the log level of the message</doc>
           <type name="LogLevelFlags" c:type="GLogLevelFlags"/>
         </parameter>
         <parameter name="pattern" transfer-ownership="none">
           <doc xml:space="preserve"
                filename="glib/gmessages.c"
-               line="3280">a glob-style pattern (see [type@GLib.PatternSpec])</doc>
+               line="3283">a glob-style pattern (see [type@GLib.PatternSpec])</doc>
           <type name="utf8" c:type="const gchar*"/>
         </parameter>
       </parameters>
@@ -93567,7 +93567,7 @@ checks and assertions are disabled.</doc>
               introspectable="0">
       <doc xml:space="preserve"
            filename="glib/gmessages.c"
-           line="3218">Internal function used to print messages from the public [func@GLib.warn_if_reached]
+           line="3221">Internal function used to print messages from the public [func@GLib.warn_if_reached]
 and [func@GLib.warn_if_fail] macros.</doc>
       <source-position filename="glib/gmessages.h" line="301"/>
       <return-value transfer-ownership="none">
@@ -93580,25 +93580,25 @@ and [func@GLib.warn_if_fail] macros.</doc>
                    allow-none="1">
           <doc xml:space="preserve"
                filename="glib/gmessages.c"
-               line="3220">log domain</doc>
+               line="3223">log domain</doc>
           <type name="utf8" c:type="const char*"/>
         </parameter>
         <parameter name="file" transfer-ownership="none">
           <doc xml:space="preserve"
                filename="glib/gmessages.c"
-               line="3221">file containing the warning</doc>
+               line="3224">file containing the warning</doc>
           <type name="utf8" c:type="const char*"/>
         </parameter>
         <parameter name="line" transfer-ownership="none">
           <doc xml:space="preserve"
                filename="glib/gmessages.c"
-               line="3222">line number of the warning</doc>
+               line="3225">line number of the warning</doc>
           <type name="gint" c:type="int"/>
         </parameter>
         <parameter name="func" transfer-ownership="none">
           <doc xml:space="preserve"
                filename="glib/gmessages.c"
-               line="3223">function containing the warning</doc>
+               line="3226">function containing the warning</doc>
           <type name="utf8" c:type="const char*"/>
         </parameter>
         <parameter name="warnexpr"
@@ -93607,7 +93607,7 @@ and [func@GLib.warn_if_fail] macros.</doc>
                    allow-none="1">
           <doc xml:space="preserve"
                filename="glib/gmessages.c"
-               line="3224">expression which failed</doc>
+               line="3227">expression which failed</doc>
           <type name="utf8" c:type="const char*"/>
         </parameter>
       </parameters>
