@@ -4996,7 +4996,7 @@ parameters for details about the options and values.</doc>
               version="1.14">
         <doc xml:space="preserve"
              filename="gst-libs/gst/audio/audio-converter.c"
-             line="1630">Convenience wrapper around gst_audio_converter_samples(), which will
+             line="1631">Convenience wrapper around gst_audio_converter_samples(), which will
 perform allocation of the output buffer based on the result from
 gst_audio_converter_get_out_frames().</doc>
         <source-position filename="gst-libs/gst/audio/audio-converter.h"
@@ -5004,26 +5004,26 @@ gst_audio_converter_get_out_frames().</doc>
         <return-value transfer-ownership="none">
           <doc xml:space="preserve"
                filename="gst-libs/gst/audio/audio-converter.c"
-               line="1644">%TRUE is the conversion could be performed.</doc>
+               line="1645">%TRUE is the conversion could be performed.</doc>
           <type name="gboolean" c:type="gboolean"/>
         </return-value>
         <parameters>
           <instance-parameter name="convert" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="gst-libs/gst/audio/audio-converter.c"
-                 line="1632">a #GstAudioConverter</doc>
+                 line="1633">a #GstAudioConverter</doc>
             <type name="AudioConverter" c:type="GstAudioConverter*"/>
           </instance-parameter>
           <parameter name="flags" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="gst-libs/gst/audio/audio-converter.c"
-                 line="1633">extra #GstAudioConverterFlags</doc>
+                 line="1634">extra #GstAudioConverterFlags</doc>
             <type name="AudioConverterFlags" c:type="GstAudioConverterFlags"/>
           </parameter>
           <parameter name="in" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="gst-libs/gst/audio/audio-converter.c"
-                 line="1634">input data</doc>
+                 line="1635">input data</doc>
             <array length="2" zero-terminated="0" c:type="gpointer">
               <type name="guint8"/>
             </array>
@@ -5031,7 +5031,7 @@ gst_audio_converter_get_out_frames().</doc>
           <parameter name="in_size" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="gst-libs/gst/audio/audio-converter.c"
-                 line="1635">size of @in</doc>
+                 line="1636">size of @in</doc>
             <type name="gsize" c:type="gsize"/>
           </parameter>
           <parameter name="out"
@@ -5040,7 +5040,7 @@ gst_audio_converter_get_out_frames().</doc>
                      transfer-ownership="full">
             <doc xml:space="preserve"
                  filename="gst-libs/gst/audio/audio-converter.c"
-                 line="1636">a pointer where
+                 line="1637">a pointer where
  the output data will be written</doc>
             <array length="4" zero-terminated="0" c:type="gpointer*">
               <type name="guint8"/>
@@ -5052,7 +5052,7 @@ gst_audio_converter_get_out_frames().</doc>
                      transfer-ownership="full">
             <doc xml:space="preserve"
                  filename="gst-libs/gst/audio/audio-converter.c"
-                 line="1638">a pointer where the size of @out will be written</doc>
+                 line="1639">a pointer where the size of @out will be written</doc>
             <type name="gsize" c:type="gsize*"/>
           </parameter>
         </parameters>
@@ -5060,7 +5060,7 @@ gst_audio_converter_get_out_frames().</doc>
       <method name="free" c:identifier="gst_audio_converter_free">
         <doc xml:space="preserve"
              filename="gst-libs/gst/audio/audio-converter.c"
-             line="1478">Free a previously allocated @convert instance.</doc>
+             line="1479">Free a previously allocated @convert instance.</doc>
         <source-position filename="gst-libs/gst/audio/audio-converter.h"
                          line="146"/>
         <return-value transfer-ownership="none">
@@ -5070,7 +5070,7 @@ gst_audio_converter_get_out_frames().</doc>
           <instance-parameter name="convert" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="gst-libs/gst/audio/audio-converter.c"
-                 line="1480">a #GstAudioConverter</doc>
+                 line="1481">a #GstAudioConverter</doc>
             <type name="AudioConverter" c:type="GstAudioConverter*"/>
           </instance-parameter>
         </parameters>
@@ -5124,27 +5124,27 @@ gst_audio_converter_get_out_frames().</doc>
               c:identifier="gst_audio_converter_get_in_frames">
         <doc xml:space="preserve"
              filename="gst-libs/gst/audio/audio-converter.c"
-             line="1532">Calculate how many input frames are currently needed by @convert to produce
+             line="1533">Calculate how many input frames are currently needed by @convert to produce
 @out_frames of output frames.</doc>
         <source-position filename="gst-libs/gst/audio/audio-converter.h"
                          line="165"/>
         <return-value transfer-ownership="none">
           <doc xml:space="preserve"
                filename="gst-libs/gst/audio/audio-converter.c"
-               line="1540">the number of input frames</doc>
+               line="1541">the number of input frames</doc>
           <type name="gsize" c:type="gsize"/>
         </return-value>
         <parameters>
           <instance-parameter name="convert" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="gst-libs/gst/audio/audio-converter.c"
-                 line="1534">a #GstAudioConverter</doc>
+                 line="1535">a #GstAudioConverter</doc>
             <type name="AudioConverter" c:type="GstAudioConverter*"/>
           </instance-parameter>
           <parameter name="out_frames" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="gst-libs/gst/audio/audio-converter.c"
-                 line="1535">number of output frames</doc>
+                 line="1536">number of output frames</doc>
             <type name="gsize" c:type="gsize"/>
           </parameter>
         </parameters>
@@ -5153,14 +5153,14 @@ gst_audio_converter_get_out_frames().</doc>
               c:identifier="gst_audio_converter_get_max_latency">
         <doc xml:space="preserve"
              filename="gst-libs/gst/audio/audio-converter.c"
-             line="1552">Get the maximum number of input frames that the converter would
+             line="1553">Get the maximum number of input frames that the converter would
 need before producing output.</doc>
         <source-position filename="gst-libs/gst/audio/audio-converter.h"
                          line="169"/>
         <return-value transfer-ownership="none">
           <doc xml:space="preserve"
                filename="gst-libs/gst/audio/audio-converter.c"
-               line="1559">the latency of @convert as expressed in the number of
+               line="1560">the latency of @convert as expressed in the number of
 frames.</doc>
           <type name="gsize" c:type="gsize"/>
         </return-value>
@@ -5168,7 +5168,7 @@ frames.</doc>
           <instance-parameter name="convert" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="gst-libs/gst/audio/audio-converter.c"
-                 line="1554">a #GstAudioConverter</doc>
+                 line="1555">a #GstAudioConverter</doc>
             <type name="AudioConverter" c:type="GstAudioConverter*"/>
           </instance-parameter>
         </parameters>
@@ -5177,27 +5177,27 @@ frames.</doc>
               c:identifier="gst_audio_converter_get_out_frames">
         <doc xml:space="preserve"
              filename="gst-libs/gst/audio/audio-converter.c"
-             line="1512">Calculate how many output frames can be produced when @in_frames input
+             line="1513">Calculate how many output frames can be produced when @in_frames input
 frames are given to @convert.</doc>
         <source-position filename="gst-libs/gst/audio/audio-converter.h"
                          line="161"/>
         <return-value transfer-ownership="none">
           <doc xml:space="preserve"
                filename="gst-libs/gst/audio/audio-converter.c"
-               line="1520">the number of output frames</doc>
+               line="1521">the number of output frames</doc>
           <type name="gsize" c:type="gsize"/>
         </return-value>
         <parameters>
           <instance-parameter name="convert" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="gst-libs/gst/audio/audio-converter.c"
-                 line="1514">a #GstAudioConverter</doc>
+                 line="1515">a #GstAudioConverter</doc>
             <type name="AudioConverter" c:type="GstAudioConverter*"/>
           </instance-parameter>
           <parameter name="in_frames" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="gst-libs/gst/audio/audio-converter.c"
-                 line="1515">number of input frames</doc>
+                 line="1516">number of input frames</doc>
             <type name="gsize" c:type="gsize"/>
           </parameter>
         </parameters>
@@ -5207,14 +5207,14 @@ frames are given to @convert.</doc>
               version="1.16">
         <doc xml:space="preserve"
              filename="gst-libs/gst/audio/audio-converter.c"
-             line="1686">Returns whether the audio converter will operate in passthrough mode.
+             line="1687">Returns whether the audio converter will operate in passthrough mode.
 The return value would be typically input to gst_base_transform_set_passthrough()</doc>
         <source-position filename="gst-libs/gst/audio/audio-converter.h"
                          line="181"/>
         <return-value transfer-ownership="none">
           <doc xml:space="preserve"
                filename="gst-libs/gst/audio/audio-converter.c"
-               line="1692">%TRUE when no conversion will actually occur.</doc>
+               line="1693">%TRUE when no conversion will actually occur.</doc>
           <type name="gboolean" c:type="gboolean"/>
         </return-value>
         <parameters>
@@ -5226,7 +5226,7 @@ The return value would be typically input to gst_base_transform_set_passthrough(
       <method name="reset" c:identifier="gst_audio_converter_reset">
         <doc xml:space="preserve"
              filename="gst-libs/gst/audio/audio-converter.c"
-             line="1571">Reset @convert to the state it was when it was first created, clearing
+             line="1572">Reset @convert to the state it was when it was first created, clearing
 any history it might currently have.</doc>
         <source-position filename="gst-libs/gst/audio/audio-converter.h"
                          line="149"/>
@@ -5237,7 +5237,7 @@ any history it might currently have.</doc>
           <instance-parameter name="convert" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="gst-libs/gst/audio/audio-converter.c"
-                 line="1573">a #GstAudioConverter</doc>
+                 line="1574">a #GstAudioConverter</doc>
             <type name="AudioConverter" c:type="GstAudioConverter*"/>
           </instance-parameter>
         </parameters>
@@ -5247,7 +5247,7 @@ any history it might currently have.</doc>
               introspectable="0">
         <doc xml:space="preserve"
              filename="gst-libs/gst/audio/audio-converter.c"
-             line="1587">Perform the conversion with @in_frames in @in to @out_frames in @out
+             line="1588">Perform the conversion with @in_frames in @in to @out_frames in @out
 using @convert.
 
 In case the samples are interleaved, @in and @out must point to an
@@ -5268,26 +5268,26 @@ are matching and @in and @out point to enough memory.</doc>
         <return-value transfer-ownership="none">
           <doc xml:space="preserve"
                filename="gst-libs/gst/audio/audio-converter.c"
-               line="1613">%TRUE is the conversion could be performed.</doc>
+               line="1614">%TRUE is the conversion could be performed.</doc>
           <type name="gboolean" c:type="gboolean"/>
         </return-value>
         <parameters>
           <instance-parameter name="convert" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="gst-libs/gst/audio/audio-converter.c"
-                 line="1589">a #GstAudioConverter</doc>
+                 line="1590">a #GstAudioConverter</doc>
             <type name="AudioConverter" c:type="GstAudioConverter*"/>
           </instance-parameter>
           <parameter name="flags" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="gst-libs/gst/audio/audio-converter.c"
-                 line="1590">extra #GstAudioConverterFlags</doc>
+                 line="1591">extra #GstAudioConverterFlags</doc>
             <type name="AudioConverterFlags" c:type="GstAudioConverterFlags"/>
           </parameter>
           <parameter name="in" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="gst-libs/gst/audio/audio-converter.c"
-                 line="1591">input frames</doc>
+                 line="1592">input frames</doc>
             <array zero-terminated="0" c:type="gpointer*">
               <type name="gpointer"/>
             </array>
@@ -5295,13 +5295,13 @@ are matching and @in and @out point to enough memory.</doc>
           <parameter name="in_frames" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="gst-libs/gst/audio/audio-converter.c"
-                 line="1592">number of input frames</doc>
+                 line="1593">number of input frames</doc>
             <type name="gsize" c:type="gsize"/>
           </parameter>
           <parameter name="out" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="gst-libs/gst/audio/audio-converter.c"
-                 line="1593">output frames</doc>
+                 line="1594">output frames</doc>
             <array zero-terminated="0" c:type="gpointer*">
               <type name="gpointer"/>
             </array>
@@ -5309,7 +5309,7 @@ are matching and @in and @out point to enough memory.</doc>
           <parameter name="out_frames" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="gst-libs/gst/audio/audio-converter.c"
-                 line="1594">number of output frames</doc>
+                 line="1595">number of output frames</doc>
             <type name="gsize" c:type="gsize"/>
           </parameter>
         </parameters>
@@ -5319,21 +5319,21 @@ are matching and @in and @out point to enough memory.</doc>
               version="1.12">
         <doc xml:space="preserve"
              filename="gst-libs/gst/audio/audio-converter.c"
-             line="1669">Returns whether the audio converter can perform the conversion in-place.
+             line="1670">Returns whether the audio converter can perform the conversion in-place.
 The return value would be typically input to gst_base_transform_set_in_place()</doc>
         <source-position filename="gst-libs/gst/audio/audio-converter.h"
                          line="178"/>
         <return-value transfer-ownership="none">
           <doc xml:space="preserve"
                filename="gst-libs/gst/audio/audio-converter.c"
-               line="1676">%TRUE when the conversion can be done in place.</doc>
+               line="1677">%TRUE when the conversion can be done in place.</doc>
           <type name="gboolean" c:type="gboolean"/>
         </return-value>
         <parameters>
           <instance-parameter name="convert" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="gst-libs/gst/audio/audio-converter.c"
-                 line="1671">a #GstAudioConverter</doc>
+                 line="1672">a #GstAudioConverter</doc>
             <type name="AudioConverter" c:type="GstAudioConverter*"/>
           </instance-parameter>
         </parameters>

@@ -23375,7 +23375,7 @@ linked against at application run time.</doc>
       <source-position filename="glib/gtypes.h" line="76"/>
       <type name="guint8" c:type="guint8"/>
     </constant>
-    <constant name="MICRO_VERSION" value="2" c:type="GLIB_MICRO_VERSION">
+    <constant name="MICRO_VERSION" value="3" c:type="GLIB_MICRO_VERSION">
       <doc xml:space="preserve"
            filename="glib/gversion.c"
            line="78">The micro version number of the GLib library.
@@ -48407,7 +48407,7 @@ without other properties changing.</doc>
                    deprecated-version="2.68">
         <doc xml:space="preserve"
              filename="glib/gtimezone.c"
-             line="1724">A version of g_time_zone_new_identifier() which returns the UTC time zone
+             line="1725">A version of g_time_zone_new_identifier() which returns the UTC time zone
 if @identifier could not be parsed or loaded.
 
 If you need to check whether @identifier was loaded successfully, use
@@ -48419,7 +48419,7 @@ g_time_zone_new_identifier().</doc>
         <return-value transfer-ownership="full">
           <doc xml:space="preserve"
                filename="glib/gtimezone.c"
-               line="1734">the requested timezone</doc>
+               line="1735">the requested timezone</doc>
           <type name="TimeZone" c:type="GTimeZone*"/>
         </return-value>
         <parameters>
@@ -48429,7 +48429,7 @@ g_time_zone_new_identifier().</doc>
                      allow-none="1">
             <doc xml:space="preserve"
                  filename="glib/gtimezone.c"
-                 line="1726">a timezone identifier</doc>
+                 line="1727">a timezone identifier</doc>
             <type name="utf8" c:type="const gchar*"/>
           </parameter>
         </parameters>
@@ -48439,7 +48439,7 @@ g_time_zone_new_identifier().</doc>
                    version="2.68">
         <doc xml:space="preserve"
              filename="glib/gtimezone.c"
-             line="1755">Creates a #GTimeZone corresponding to @identifier. If @identifier cannot be
+             line="1756">Creates a #GTimeZone corresponding to @identifier. If @identifier cannot be
 parsed or loaded, %NULL is returned.
 
 @identifier can either be an RFC3339/ISO 8601 time offset or
@@ -48508,7 +48508,7 @@ when you are done with it.</doc>
         <return-value transfer-ownership="full" nullable="1">
           <doc xml:space="preserve"
                filename="glib/gtimezone.c"
-               line="1825">the requested timezone, or %NULL on
+               line="1826">the requested timezone, or %NULL on
     failure</doc>
           <type name="TimeZone" c:type="GTimeZone*"/>
         </return-value>
@@ -48519,7 +48519,7 @@ when you are done with it.</doc>
                      allow-none="1">
             <doc xml:space="preserve"
                  filename="glib/gtimezone.c"
-                 line="1757">a timezone identifier</doc>
+                 line="1758">a timezone identifier</doc>
             <type name="utf8" c:type="const gchar*"/>
           </parameter>
         </parameters>
@@ -48529,7 +48529,7 @@ when you are done with it.</doc>
                    version="2.26">
         <doc xml:space="preserve"
              filename="glib/gtimezone.c"
-             line="2010">Creates a #GTimeZone corresponding to local time.  The local time
+             line="2011">Creates a #GTimeZone corresponding to local time.  The local time
 zone may change between invocations to this function; for example,
 if the system administrator changes it.
 
@@ -48542,7 +48542,7 @@ when you are done with it.</doc>
         <return-value transfer-ownership="full">
           <doc xml:space="preserve"
                filename="glib/gtimezone.c"
-               line="2023">the local timezone</doc>
+               line="2024">the local timezone</doc>
           <type name="TimeZone" c:type="GTimeZone*"/>
         </return-value>
       </constructor>
@@ -48551,7 +48551,7 @@ when you are done with it.</doc>
                    version="2.58">
         <doc xml:space="preserve"
              filename="glib/gtimezone.c"
-             line="2051">Creates a #GTimeZone corresponding to the given constant offset from UTC,
+             line="2052">Creates a #GTimeZone corresponding to the given constant offset from UTC,
 in seconds.
 
 This is equivalent to calling g_time_zone_new() with a string in the form
@@ -48565,7 +48565,7 @@ g_time_zone_new_identifier() directly.</doc>
         <return-value transfer-ownership="full">
           <doc xml:space="preserve"
                filename="glib/gtimezone.c"
-               line="2066">a timezone at the given offset from UTC, or UTC on
+               line="2067">a timezone at the given offset from UTC, or UTC on
   failure</doc>
           <type name="TimeZone" c:type="GTimeZone*"/>
         </return-value>
@@ -48573,7 +48573,7 @@ g_time_zone_new_identifier() directly.</doc>
           <parameter name="seconds" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="glib/gtimezone.c"
-                 line="2053">offset to UTC, in seconds</doc>
+                 line="2054">offset to UTC, in seconds</doc>
             <type name="gint32" c:type="gint32"/>
           </parameter>
         </parameters>
@@ -48583,7 +48583,7 @@ g_time_zone_new_identifier() directly.</doc>
                    version="2.26">
         <doc xml:space="preserve"
              filename="glib/gtimezone.c"
-             line="1979">Creates a #GTimeZone corresponding to UTC.
+             line="1980">Creates a #GTimeZone corresponding to UTC.
 
 This is equivalent to calling g_time_zone_new() with a value like
 "Z", "UTC", "+00", etc.
@@ -48594,7 +48594,7 @@ when you are done with it.</doc>
         <return-value transfer-ownership="full">
           <doc xml:space="preserve"
                filename="glib/gtimezone.c"
-               line="1990">the universal timezone</doc>
+               line="1991">the universal timezone</doc>
           <type name="TimeZone" c:type="GTimeZone*"/>
         </return-value>
       </constructor>
@@ -48603,7 +48603,7 @@ when you are done with it.</doc>
               version="2.26">
         <doc xml:space="preserve"
              filename="glib/gtimezone.c"
-             line="2212">Finds an interval within @tz that corresponds to the given @time_,
+             line="2213">Finds an interval within @tz that corresponds to the given @time_,
 possibly adjusting @time_ if required to fit into an interval.
 The meaning of @time_ depends on @type.
 
@@ -48623,20 +48623,20 @@ adjusted time.</doc>
         <return-value transfer-ownership="none">
           <doc xml:space="preserve"
                filename="glib/gtimezone.c"
-               line="2235">the interval containing @time_, never -1</doc>
+               line="2236">the interval containing @time_, never -1</doc>
           <type name="gint" c:type="gint"/>
         </return-value>
         <parameters>
           <instance-parameter name="tz" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="glib/gtimezone.c"
-                 line="2214">a #GTimeZone</doc>
+                 line="2215">a #GTimeZone</doc>
             <type name="TimeZone" c:type="GTimeZone*"/>
           </instance-parameter>
           <parameter name="type" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="glib/gtimezone.c"
-                 line="2215">the #GTimeType of @time_</doc>
+                 line="2216">the #GTimeType of @time_</doc>
             <type name="TimeType" c:type="GTimeType"/>
           </parameter>
           <parameter name="time_"
@@ -48645,7 +48645,7 @@ adjusted time.</doc>
                      transfer-ownership="full">
             <doc xml:space="preserve"
                  filename="glib/gtimezone.c"
-                 line="2216">a pointer to a number of seconds since January 1, 1970</doc>
+                 line="2217">a pointer to a number of seconds since January 1, 1970</doc>
             <type name="gint64" c:type="gint64*"/>
           </parameter>
         </parameters>
@@ -48655,7 +48655,7 @@ adjusted time.</doc>
               version="2.26">
         <doc xml:space="preserve"
              filename="glib/gtimezone.c"
-             line="2308">Finds an interval within @tz that corresponds to the given @time_.
+             line="2309">Finds an interval within @tz that corresponds to the given @time_.
 The meaning of @time_ depends on @type.
 
 If @type is %G_TIME_TYPE_UNIVERSAL then this function will always
@@ -48677,26 +48677,26 @@ case.</doc>
         <return-value transfer-ownership="none">
           <doc xml:space="preserve"
                filename="glib/gtimezone.c"
-               line="2333">the interval containing @time_, or -1 in case of failure</doc>
+               line="2334">the interval containing @time_, or -1 in case of failure</doc>
           <type name="gint" c:type="gint"/>
         </return-value>
         <parameters>
           <instance-parameter name="tz" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="glib/gtimezone.c"
-                 line="2310">a #GTimeZone</doc>
+                 line="2311">a #GTimeZone</doc>
             <type name="TimeZone" c:type="GTimeZone*"/>
           </instance-parameter>
           <parameter name="type" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="glib/gtimezone.c"
-                 line="2311">the #GTimeType of @time_</doc>
+                 line="2312">the #GTimeType of @time_</doc>
             <type name="TimeType" c:type="GTimeType"/>
           </parameter>
           <parameter name="time_" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="glib/gtimezone.c"
-                 line="2312">a number of seconds since January 1, 1970</doc>
+                 line="2313">a number of seconds since January 1, 1970</doc>
             <type name="gint64" c:type="gint64"/>
           </parameter>
         </parameters>
@@ -48706,7 +48706,7 @@ case.</doc>
               version="2.26">
         <doc xml:space="preserve"
              filename="glib/gtimezone.c"
-             line="2386">Determines the time zone abbreviation to be used during a particular
+             line="2387">Determines the time zone abbreviation to be used during a particular
 @interval of time in the time zone @tz.
 
 For example, in Toronto this is currently "EST" during the winter
@@ -48716,20 +48716,20 @@ is in effect.</doc>
         <return-value transfer-ownership="none">
           <doc xml:space="preserve"
                filename="glib/gtimezone.c"
-               line="2398">the time zone abbreviation, which belongs to @tz</doc>
+               line="2399">the time zone abbreviation, which belongs to @tz</doc>
           <type name="utf8" c:type="const gchar*"/>
         </return-value>
         <parameters>
           <instance-parameter name="tz" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="glib/gtimezone.c"
-                 line="2388">a #GTimeZone</doc>
+                 line="2389">a #GTimeZone</doc>
             <type name="TimeZone" c:type="GTimeZone*"/>
           </instance-parameter>
           <parameter name="interval" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="glib/gtimezone.c"
-                 line="2389">an interval within the timezone</doc>
+                 line="2390">an interval within the timezone</doc>
             <type name="gint" c:type="gint"/>
           </parameter>
         </parameters>
@@ -48739,7 +48739,7 @@ is in effect.</doc>
               version="2.58">
         <doc xml:space="preserve"
              filename="glib/gtimezone.c"
-             line="2461">Get the identifier of this #GTimeZone, as passed to g_time_zone_new().
+             line="2462">Get the identifier of this #GTimeZone, as passed to g_time_zone_new().
 If the identifier passed at construction time was not recognised, `UTC` will
 be returned. If it was %NULL, the identifier of the local timezone at
 construction time will be returned.
@@ -48751,14 +48751,14 @@ this function.</doc>
         <return-value transfer-ownership="none">
           <doc xml:space="preserve"
                filename="glib/gtimezone.c"
-               line="2474">identifier for this timezone</doc>
+               line="2475">identifier for this timezone</doc>
           <type name="utf8" c:type="const gchar*"/>
         </return-value>
         <parameters>
           <instance-parameter name="tz" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="glib/gtimezone.c"
-                 line="2463">a #GTimeZone</doc>
+                 line="2464">a #GTimeZone</doc>
             <type name="TimeZone" c:type="GTimeZone*"/>
           </instance-parameter>
         </parameters>
@@ -48768,7 +48768,7 @@ this function.</doc>
               version="2.26">
         <doc xml:space="preserve"
              filename="glib/gtimezone.c"
-             line="2411">Determines the offset to UTC in effect during a particular @interval
+             line="2412">Determines the offset to UTC in effect during a particular @interval
 of time in the time zone @tz.
 
 The offset is the number of seconds that you add to UTC time to
@@ -48778,7 +48778,7 @@ west of GMT, positive numbers for east).</doc>
         <return-value transfer-ownership="none">
           <doc xml:space="preserve"
                filename="glib/gtimezone.c"
-               line="2423">the number of seconds that should be added to UTC to get the
+               line="2424">the number of seconds that should be added to UTC to get the
          local time in @tz</doc>
           <type name="gint32" c:type="gint32"/>
         </return-value>
@@ -48786,13 +48786,13 @@ west of GMT, positive numbers for east).</doc>
           <instance-parameter name="tz" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="glib/gtimezone.c"
-                 line="2413">a #GTimeZone</doc>
+                 line="2414">a #GTimeZone</doc>
             <type name="TimeZone" c:type="GTimeZone*"/>
           </instance-parameter>
           <parameter name="interval" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="glib/gtimezone.c"
-                 line="2414">an interval within the timezone</doc>
+                 line="2415">an interval within the timezone</doc>
             <type name="gint" c:type="gint"/>
           </parameter>
         </parameters>
@@ -48800,26 +48800,26 @@ west of GMT, positive numbers for east).</doc>
       <method name="is_dst" c:identifier="g_time_zone_is_dst" version="2.26">
         <doc xml:space="preserve"
              filename="glib/gtimezone.c"
-             line="2437">Determines if daylight savings time is in effect during a particular
+             line="2438">Determines if daylight savings time is in effect during a particular
 @interval of time in the time zone @tz.</doc>
         <source-position filename="glib/gtimezone.h" line="91"/>
         <return-value transfer-ownership="none">
           <doc xml:space="preserve"
                filename="glib/gtimezone.c"
-               line="2445">%TRUE if daylight savings time is in effect</doc>
+               line="2446">%TRUE if daylight savings time is in effect</doc>
           <type name="gboolean" c:type="gboolean"/>
         </return-value>
         <parameters>
           <instance-parameter name="tz" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="glib/gtimezone.c"
-                 line="2439">a #GTimeZone</doc>
+                 line="2440">a #GTimeZone</doc>
             <type name="TimeZone" c:type="GTimeZone*"/>
           </instance-parameter>
           <parameter name="interval" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="glib/gtimezone.c"
-                 line="2440">an interval within the timezone</doc>
+                 line="2441">an interval within the timezone</doc>
             <type name="gint" c:type="gint"/>
           </parameter>
         </parameters>
@@ -56386,7 +56386,7 @@ expectation.
                    version="2.36">
         <doc xml:space="preserve"
              filename="glib/gvariant-core.c"
-             line="600">Constructs a new serialized-mode #GVariant instance.  This is the
+             line="604">Constructs a new serialized-mode #GVariant instance.  This is the
 inner interface for creation of new serialized values that gets
 called from various functions in gvariant.c.
 
@@ -56399,26 +56399,26 @@ GLib 2.60) or (in older versions) fail and exit the process.</doc>
         <return-value transfer-ownership="none">
           <doc xml:space="preserve"
                filename="glib/gvariant-core.c"
-               line="616">a new #GVariant with a floating reference</doc>
+               line="620">a new #GVariant with a floating reference</doc>
           <type name="Variant" c:type="GVariant*"/>
         </return-value>
         <parameters>
           <parameter name="type" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="glib/gvariant-core.c"
-                 line="602">a #GVariantType</doc>
+                 line="606">a #GVariantType</doc>
             <type name="VariantType" c:type="const GVariantType*"/>
           </parameter>
           <parameter name="bytes" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="glib/gvariant-core.c"
-                 line="603">a #GBytes</doc>
+                 line="607">a #GBytes</doc>
             <type name="Bytes" c:type="GBytes*"/>
           </parameter>
           <parameter name="trusted" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="glib/gvariant-core.c"
-                 line="604">if the contents of @bytes are trusted</doc>
+                 line="608">if the contents of @bytes are trusted</doc>
             <type name="gboolean" c:type="gboolean"/>
           </parameter>
         </parameters>
@@ -57779,7 +57779,7 @@ see the section on
               version="2.24">
         <doc xml:space="preserve"
              filename="glib/gvariant-core.c"
-             line="1239">Reads a child item out of a container #GVariant instance.  This
+             line="1243">Reads a child item out of a container #GVariant instance.  This
 includes variants, maybes, arrays, tuples and dictionary
 entries.  It is an error to call this function on any other type of
 #GVariant.
@@ -57806,20 +57806,20 @@ This function is O(1).</doc>
         <return-value transfer-ownership="full">
           <doc xml:space="preserve"
                filename="glib/gvariant-core.c"
-               line="1268">the child at the specified index</doc>
+               line="1272">the child at the specified index</doc>
           <type name="Variant" c:type="GVariant*"/>
         </return-value>
         <parameters>
           <instance-parameter name="value" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="glib/gvariant-core.c"
-                 line="1241">a container #GVariant</doc>
+                 line="1245">a container #GVariant</doc>
             <type name="Variant" c:type="GVariant*"/>
           </instance-parameter>
           <parameter name="index_" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="glib/gvariant-core.c"
-                 line="1242">the index of the child to fetch</doc>
+                 line="1246">the index of the child to fetch</doc>
             <type name="gsize" c:type="gsize"/>
           </parameter>
         </parameters>
@@ -57827,7 +57827,7 @@ This function is O(1).</doc>
       <method name="get_data" c:identifier="g_variant_get_data" version="2.24">
         <doc xml:space="preserve"
              filename="glib/gvariant-core.c"
-             line="1094">Returns a pointer to the serialized form of a #GVariant instance.
+             line="1098">Returns a pointer to the serialized form of a #GVariant instance.
 The returned data may not be in fully-normalised form if read from an
 untrusted source.  The returned data must not be freed; it remains
 valid for as long as @value exists.
@@ -57856,14 +57856,14 @@ serialized data).</doc>
         <return-value transfer-ownership="none" nullable="1">
           <doc xml:space="preserve"
                filename="glib/gvariant-core.c"
-               line="1124">the serialized form of @value, or %NULL</doc>
+               line="1128">the serialized form of @value, or %NULL</doc>
           <type name="gpointer" c:type="gconstpointer"/>
         </return-value>
         <parameters>
           <instance-parameter name="value" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="glib/gvariant-core.c"
-                 line="1096">a #GVariant instance</doc>
+                 line="1100">a #GVariant instance</doc>
             <type name="Variant" c:type="GVariant*"/>
           </instance-parameter>
         </parameters>
@@ -57873,7 +57873,7 @@ serialized data).</doc>
               version="2.36">
         <doc xml:space="preserve"
              filename="glib/gvariant-core.c"
-             line="1141">Returns a pointer to the serialized form of a #GVariant instance.
+             line="1145">Returns a pointer to the serialized form of a #GVariant instance.
 The semantics of this function are exactly the same as
 g_variant_get_data(), except that the returned #GBytes holds
 a reference to the variant data.
@@ -57884,14 +57884,14 @@ it will return a #GBytes filled with nul bytes.</doc>
         <return-value transfer-ownership="full">
           <doc xml:space="preserve"
                filename="glib/gvariant-core.c"
-               line="1153">A new #GBytes representing the variant data</doc>
+               line="1157">A new #GBytes representing the variant data</doc>
           <type name="Bytes" c:type="GBytes*"/>
         </return-value>
         <parameters>
           <instance-parameter name="value" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="glib/gvariant-core.c"
-                 line="1143">a #GVariant</doc>
+                 line="1147">a #GVariant</doc>
             <type name="Variant" c:type="GVariant*"/>
           </instance-parameter>
         </parameters>
@@ -58206,7 +58206,7 @@ For an empty array, @length will be set to 0 and a pointer to a
       <method name="get_size" c:identifier="g_variant_get_size" version="2.24">
         <doc xml:space="preserve"
              filename="glib/gvariant-core.c"
-             line="1061">Determines the number of bytes that would be required to store @value
+             line="1065">Determines the number of bytes that would be required to store @value
 with g_variant_store().
 
 If @value has a fixed-sized type then this function always returned
@@ -58221,14 +58221,14 @@ involved.</doc>
         <return-value transfer-ownership="none">
           <doc xml:space="preserve"
                filename="glib/gvariant-core.c"
-               line="1077">the serialized size of @value</doc>
+               line="1081">the serialized size of @value</doc>
           <type name="gsize" c:type="gsize"/>
         </return-value>
         <parameters>
           <instance-parameter name="value" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="glib/gvariant-core.c"
-                 line="1063">a #GVariant instance</doc>
+                 line="1067">a #GVariant instance</doc>
             <type name="Variant" c:type="GVariant*"/>
           </instance-parameter>
         </parameters>
@@ -58591,7 +58591,7 @@ function with #GHashTable.  @value must be a #GVariant.</doc>
               version="2.26">
         <doc xml:space="preserve"
              filename="glib/gvariant-core.c"
-             line="1035">Checks whether @value has a floating reference count.
+             line="1039">Checks whether @value has a floating reference count.
 
 This function should only ever be used to assert that a given variant
 is or is not floating, or for debug purposes. To acquire a reference
@@ -58604,14 +58604,14 @@ counts.</doc>
         <return-value transfer-ownership="none">
           <doc xml:space="preserve"
                filename="glib/gvariant-core.c"
-               line="1049">whether @value is floating</doc>
+               line="1053">whether @value is floating</doc>
           <type name="gboolean" c:type="gboolean"/>
         </return-value>
         <parameters>
           <instance-parameter name="value" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="glib/gvariant-core.c"
-                 line="1037">a #GVariant</doc>
+                 line="1041">a #GVariant</doc>
             <type name="Variant" c:type="GVariant*"/>
           </instance-parameter>
         </parameters>
@@ -58621,7 +58621,7 @@ counts.</doc>
               version="2.24">
         <doc xml:space="preserve"
              filename="glib/gvariant-core.c"
-             line="1471">Checks if @value is in normal form.
+             line="1475">Checks if @value is in normal form.
 
 The main reason to do this is to detect if a given chunk of
 serialized data is in normal form: load the data into a #GVariant
@@ -58638,14 +58638,14 @@ GVariant is guaranteed to handle nesting up to at least 64 levels.</doc>
         <return-value transfer-ownership="none">
           <doc xml:space="preserve"
                filename="glib/gvariant-core.c"
-               line="1489">%TRUE if @value is in normal form</doc>
+               line="1493">%TRUE if @value is in normal form</doc>
           <type name="gboolean" c:type="gboolean"/>
         </return-value>
         <parameters>
           <instance-parameter name="value" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="glib/gvariant-core.c"
-                 line="1473">a #GVariant instance</doc>
+                 line="1477">a #GVariant instance</doc>
             <type name="Variant" c:type="GVariant*"/>
           </instance-parameter>
         </parameters>
@@ -58824,7 +58824,7 @@ plan to do many lookups then [struct@VariantDict] may be more efficient.</doc>
               version="2.24">
         <doc xml:space="preserve"
              filename="glib/gvariant-core.c"
-             line="1198">Determines the number of children in a container #GVariant instance.
+             line="1202">Determines the number of children in a container #GVariant instance.
 This includes variants, maybes, arrays, tuples and dictionary
 entries.  It is an error to call this function on any other type of
 #GVariant.
@@ -58839,14 +58839,14 @@ This function is O(1).</doc>
         <return-value transfer-ownership="none">
           <doc xml:space="preserve"
                filename="glib/gvariant-core.c"
-               line="1214">the number of children in the container</doc>
+               line="1218">the number of children in the container</doc>
           <type name="gsize" c:type="gsize"/>
         </return-value>
         <parameters>
           <instance-parameter name="value" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="glib/gvariant-core.c"
-                 line="1200">a container #GVariant</doc>
+                 line="1204">a container #GVariant</doc>
             <type name="Variant" c:type="GVariant*"/>
           </instance-parameter>
         </parameters>
@@ -58928,19 +58928,19 @@ a new empty #GString is allocated and it is returned.</doc>
       <method name="ref" c:identifier="g_variant_ref" version="2.24">
         <doc xml:space="preserve"
              filename="glib/gvariant-core.c"
-             line="906">Increases the reference count of @value.</doc>
+             line="910">Increases the reference count of @value.</doc>
         <source-position filename="glib/gvariant.h" line="63"/>
         <return-value transfer-ownership="full">
           <doc xml:space="preserve"
                filename="glib/gvariant-core.c"
-               line="912">the same @value</doc>
+               line="916">the same @value</doc>
           <type name="Variant" c:type="GVariant*"/>
         </return-value>
         <parameters>
           <instance-parameter name="value" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="glib/gvariant-core.c"
-                 line="908">a #GVariant</doc>
+                 line="912">a #GVariant</doc>
             <type name="Variant" c:type="GVariant*"/>
           </instance-parameter>
         </parameters>
@@ -58948,7 +58948,7 @@ a new empty #GString is allocated and it is returned.</doc>
       <method name="ref_sink" c:identifier="g_variant_ref_sink" version="2.24">
         <doc xml:space="preserve"
              filename="glib/gvariant-core.c"
-             line="928">#GVariant uses a floating reference count system.  All functions with
+             line="932">#GVariant uses a floating reference count system.  All functions with
 names starting with `g_variant_new_` return floating
 references.
 
@@ -58974,14 +58974,14 @@ are not floating.</doc>
         <return-value transfer-ownership="full">
           <doc xml:space="preserve"
                filename="glib/gvariant-core.c"
-               line="955">the same @value</doc>
+               line="959">the same @value</doc>
           <type name="Variant" c:type="GVariant*"/>
         </return-value>
         <parameters>
           <instance-parameter name="value" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="glib/gvariant-core.c"
-                 line="930">a #GVariant</doc>
+                 line="934">a #GVariant</doc>
             <type name="Variant" c:type="GVariant*"/>
           </instance-parameter>
         </parameters>
@@ -58989,7 +58989,7 @@ are not floating.</doc>
       <method name="store" c:identifier="g_variant_store" version="2.24">
         <doc xml:space="preserve"
              filename="glib/gvariant-core.c"
-             line="1420">Stores the serialized form of @value at @data.  @data should be
+             line="1424">Stores the serialized form of @value at @data.  @data should be
 large enough.  See g_variant_get_size().
 
 The stored data is in machine native byte order but may not be in
@@ -59009,13 +59009,13 @@ This function is approximately O(n) in the size of @data.</doc>
           <instance-parameter name="value" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="glib/gvariant-core.c"
-                 line="1422">the #GVariant to store</doc>
+                 line="1426">the #GVariant to store</doc>
             <type name="Variant" c:type="GVariant*"/>
           </instance-parameter>
           <parameter name="data" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="glib/gvariant-core.c"
-                 line="1423">the location to store the serialized data at</doc>
+                 line="1427">the location to store the serialized data at</doc>
             <type name="gpointer" c:type="gpointer"/>
           </parameter>
         </parameters>
@@ -59023,7 +59023,7 @@ This function is approximately O(n) in the size of @data.</doc>
       <method name="take_ref" c:identifier="g_variant_take_ref">
         <doc xml:space="preserve"
              filename="glib/gvariant-core.c"
-             line="984">If @value is floating, sink it.  Otherwise, do nothing.
+             line="988">If @value is floating, sink it.  Otherwise, do nothing.
 
 Typically you want to use g_variant_ref_sink() in order to
 automatically do the correct thing with respect to floating or
@@ -59059,14 +59059,14 @@ avoid this situation.</doc>
         <return-value transfer-ownership="full">
           <doc xml:space="preserve"
                filename="glib/gvariant-core.c"
-               line="1021">the same @value</doc>
+               line="1025">the same @value</doc>
           <type name="Variant" c:type="GVariant*"/>
         </return-value>
         <parameters>
           <instance-parameter name="value" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="glib/gvariant-core.c"
-                 line="986">a #GVariant</doc>
+                 line="990">a #GVariant</doc>
             <type name="Variant" c:type="GVariant*"/>
           </instance-parameter>
         </parameters>
@@ -59074,7 +59074,7 @@ avoid this situation.</doc>
       <method name="unref" c:identifier="g_variant_unref" version="2.24">
         <doc xml:space="preserve"
              filename="glib/gvariant-core.c"
-             line="870">Decreases the reference count of @value.  When its reference count
+             line="874">Decreases the reference count of @value.  When its reference count
 drops to 0, the memory used by the variant is freed.</doc>
         <source-position filename="glib/gvariant.h" line="61"/>
         <return-value transfer-ownership="none">
@@ -59084,7 +59084,7 @@ drops to 0, the memory used by the variant is freed.</doc>
           <instance-parameter name="value" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="glib/gvariant-core.c"
-                 line="872">a #GVariant</doc>
+                 line="876">a #GVariant</doc>
             <type name="Variant" c:type="GVariant*"/>
           </instance-parameter>
         </parameters>
