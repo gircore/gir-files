@@ -2202,27 +2202,27 @@ A same [iface@CompletionProvider] object can be used for several
                 c:identifier="gtk_source_completion_fuzzy_highlight">
         <doc xml:space="preserve"
              filename="gtksourceview/gtksourcecompletion.c"
-             line="1610">This will add `&lt;b&gt;` tags around matched characters in @haystack
+             line="1615">This will add `&lt;b&gt;` tags around matched characters in @haystack
 based on @casefold_query.</doc>
         <source-position filename="gtksourceview/gtksourcecompletion.h"
                          line="63"/>
         <return-value transfer-ownership="full" nullable="1">
           <doc xml:space="preserve"
                filename="gtksourceview/gtksourcecompletion.c"
-               line="1618">a #PangoAttrList or %NULL</doc>
+               line="1623">a #PangoAttrList or %NULL</doc>
           <type name="Pango.AttrList" c:type="PangoAttrList*"/>
         </return-value>
         <parameters>
           <parameter name="haystack" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="gtksourceview/gtksourcecompletion.c"
-                 line="1612">the string to be highlighted</doc>
+                 line="1617">the string to be highlighted</doc>
             <type name="utf8" c:type="const char*"/>
           </parameter>
           <parameter name="casefold_query" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="gtksourceview/gtksourcecompletion.c"
-                 line="1613">the typed-text used to highlight @haystack</doc>
+                 line="1618">the typed-text used to highlight @haystack</doc>
             <type name="utf8" c:type="const char*"/>
           </parameter>
         </parameters>
@@ -2231,7 +2231,7 @@ based on @casefold_query.</doc>
                 c:identifier="gtk_source_completion_fuzzy_match">
         <doc xml:space="preserve"
              filename="gtksourceview/gtksourcecompletion.c"
-             line="1502">This helper function can do a fuzzy match for you giving a haystack and
+             line="1507">This helper function can do a fuzzy match for you giving a haystack and
 casefolded needle.
 
 Casefold your needle using [func@GLib.utf8_casefold] before
@@ -2244,7 +2244,7 @@ it will be set to zero.</doc>
         <return-value transfer-ownership="none">
           <doc xml:space="preserve"
                filename="gtksourceview/gtksourcecompletion.c"
-               line="1517">%TRUE if @haystack matched @casefold_needle, otherwise %FALSE.</doc>
+               line="1522">%TRUE if @haystack matched @casefold_needle, otherwise %FALSE.</doc>
           <type name="gboolean" c:type="gboolean"/>
         </return-value>
         <parameters>
@@ -2254,13 +2254,13 @@ it will be set to zero.</doc>
                      allow-none="1">
             <doc xml:space="preserve"
                  filename="gtksourceview/gtksourcecompletion.c"
-                 line="1504">the string to be searched.</doc>
+                 line="1509">the string to be searched.</doc>
             <type name="utf8" c:type="const char*"/>
           </parameter>
           <parameter name="casefold_needle" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="gtksourceview/gtksourcecompletion.c"
-                 line="1505">A g_utf8_casefold() version of the needle.</doc>
+                 line="1510">A g_utf8_casefold() version of the needle.</doc>
             <type name="utf8" c:type="const char*"/>
           </parameter>
           <parameter name="priority"
@@ -2271,7 +2271,7 @@ it will be set to zero.</doc>
                      allow-none="1">
             <doc xml:space="preserve"
                  filename="gtksourceview/gtksourcecompletion.c"
-                 line="1506">An optional location for the score of the match</doc>
+                 line="1511">An optional location for the score of the match</doc>
             <type name="guint" c:type="guint*"/>
           </parameter>
         </parameters>
@@ -2280,7 +2280,7 @@ it will be set to zero.</doc>
               c:identifier="gtk_source_completion_add_provider">
         <doc xml:space="preserve"
              filename="gtksourceview/gtksourcecompletion.c"
-             line="1329">Adds a [iface@CompletionProvider] to the list of providers to be queried
+             line="1334">Adds a [iface@CompletionProvider] to the list of providers to be queried
 for completion results.</doc>
         <source-position filename="gtksourceview/gtksourcecompletion.h"
                          line="44"/>
@@ -2291,13 +2291,13 @@ for completion results.</doc>
           <instance-parameter name="self" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="gtksourceview/gtksourcecompletion.c"
-                 line="1331">a #GtkSourceCompletion</doc>
+                 line="1336">a #GtkSourceCompletion</doc>
             <type name="Completion" c:type="GtkSourceCompletion*"/>
           </instance-parameter>
           <parameter name="provider" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="gtksourceview/gtksourcecompletion.c"
-                 line="1332">a #GtkSourceCompletionProvider</doc>
+                 line="1337">a #GtkSourceCompletionProvider</doc>
             <type name="CompletionProvider"
                   c:type="GtkSourceCompletionProvider*"/>
           </parameter>
@@ -2321,20 +2321,20 @@ for completion results.</doc>
               glib:get-property="buffer">
         <doc xml:space="preserve"
              filename="gtksourceview/gtksourcecompletion.c"
-             line="1313">Gets the connected [class@View]'s [class@Buffer]</doc>
+             line="1318">Gets the connected [class@View]'s [class@Buffer]</doc>
         <source-position filename="gtksourceview/gtksourcecompletion.h"
                          line="38"/>
         <return-value transfer-ownership="none">
           <doc xml:space="preserve"
                filename="gtksourceview/gtksourcecompletion.c"
-               line="1319">A #GtkSourceBuffer</doc>
+               line="1324">A #GtkSourceBuffer</doc>
           <type name="Buffer" c:type="GtkSourceBuffer*"/>
         </return-value>
         <parameters>
           <instance-parameter name="self" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="gtksourceview/gtksourcecompletion.c"
-                 line="1315">a #GtkSourceCompletion</doc>
+                 line="1320">a #GtkSourceCompletion</doc>
             <type name="Completion" c:type="GtkSourceCompletion*"/>
           </instance-parameter>
         </parameters>
@@ -2358,20 +2358,20 @@ for completion results.</doc>
               glib:get-property="view">
         <doc xml:space="preserve"
              filename="gtksourceview/gtksourcecompletion.c"
-             line="1297">Gets the [class@View] that owns the [class@Completion].</doc>
+             line="1302">Gets the [class@View] that owns the [class@Completion].</doc>
         <source-position filename="gtksourceview/gtksourcecompletion.h"
                          line="36"/>
         <return-value transfer-ownership="none">
           <doc xml:space="preserve"
                filename="gtksourceview/gtksourcecompletion.c"
-               line="1303">A #GtkSourceView</doc>
+               line="1308">A #GtkSourceView</doc>
           <type name="View" c:type="GtkSourceView*"/>
         </return-value>
         <parameters>
           <instance-parameter name="self" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="gtksourceview/gtksourcecompletion.c"
-                 line="1299">a #GtkSourceCompletion</doc>
+                 line="1304">a #GtkSourceCompletion</doc>
             <type name="Completion" c:type="GtkSourceCompletion*"/>
           </instance-parameter>
         </parameters>
@@ -2379,7 +2379,7 @@ for completion results.</doc>
       <method name="hide" c:identifier="gtk_source_completion_hide">
         <doc xml:space="preserve"
              filename="gtksourceview/gtksourcecompletion.c"
-             line="1398">Emits the "hide" signal.
+             line="1403">Emits the "hide" signal.
 
 When the "hide" signal is emitted, the completion window will be
 dismissed.</doc>
@@ -2392,7 +2392,7 @@ dismissed.</doc>
           <instance-parameter name="self" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="gtksourceview/gtksourcecompletion.c"
-                 line="1400">a #GtkSourceCompletion</doc>
+                 line="1405">a #GtkSourceCompletion</doc>
             <type name="Completion" c:type="GtkSourceCompletion*"/>
           </instance-parameter>
         </parameters>
@@ -2401,7 +2401,7 @@ dismissed.</doc>
               c:identifier="gtk_source_completion_remove_provider">
         <doc xml:space="preserve"
              filename="gtksourceview/gtksourcecompletion.c"
-             line="1348">Removes a [iface@CompletionProvider] previously added with
+             line="1353">Removes a [iface@CompletionProvider] previously added with
 [method@Completion.add_provider].</doc>
         <source-position filename="gtksourceview/gtksourcecompletion.h"
                          line="47"/>
@@ -2412,13 +2412,13 @@ dismissed.</doc>
           <instance-parameter name="self" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="gtksourceview/gtksourcecompletion.c"
-                 line="1350">a #GtkSourceCompletion</doc>
+                 line="1355">a #GtkSourceCompletion</doc>
             <type name="Completion" c:type="GtkSourceCompletion*"/>
           </instance-parameter>
           <parameter name="provider" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="gtksourceview/gtksourcecompletion.c"
-                 line="1351">a #GtkSourceCompletionProvider</doc>
+                 line="1356">a #GtkSourceCompletionProvider</doc>
             <type name="CompletionProvider"
                   c:type="GtkSourceCompletionProvider*"/>
           </parameter>
@@ -2444,7 +2444,7 @@ dismissed.</doc>
       <method name="show" c:identifier="gtk_source_completion_show">
         <doc xml:space="preserve"
              filename="gtksourceview/gtksourcecompletion.c"
-             line="1375">Emits the "show" signal.
+             line="1380">Emits the "show" signal.
 
 When the "show" signal is emitted, the completion window will be
 displayed if there are any results available.</doc>
@@ -2457,7 +2457,7 @@ displayed if there are any results available.</doc>
           <instance-parameter name="self" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="gtksourceview/gtksourcecompletion.c"
-                 line="1377">a #GtkSourceCompletion</doc>
+                 line="1382">a #GtkSourceCompletion</doc>
             <type name="Completion" c:type="GtkSourceCompletion*"/>
           </instance-parameter>
         </parameters>
@@ -2478,7 +2478,7 @@ displayed if there are any results available.</doc>
       <property name="buffer" transfer-ownership="none" getter="get_buffer">
         <doc xml:space="preserve"
              filename="gtksourceview/gtksourcecompletion.c"
-             line="1072">The #GtkTextBuffer for the #GtkSourceCompletion:view.
+             line="1077">The #GtkTextBuffer for the #GtkSourceCompletion:view.
 This is a convenience property for providers.</doc>
         <type name="Gtk.TextView"/>
       </property>
@@ -2490,7 +2490,7 @@ This is a convenience property for providers.</doc>
                 default-value="5">
         <doc xml:space="preserve"
              filename="gtksourceview/gtksourcecompletion.c"
-             line="1085">The number of rows to display to the user before scrolling.</doc>
+             line="1090">The number of rows to display to the user before scrolling.</doc>
         <type name="guint" c:type="guint"/>
       </property>
       <property name="remember-info-visibility"
@@ -2499,7 +2499,7 @@ This is a convenience property for providers.</doc>
                 default-value="FALSE">
         <doc xml:space="preserve"
              filename="gtksourceview/gtksourcecompletion.c"
-             line="1097">Determines whether the visibility of the info window should be saved when the
+             line="1102">Determines whether the visibility of the info window should be saved when the
 completion is hidden, and restored when the completion is shown again.</doc>
         <type name="gboolean" c:type="gboolean"/>
       </property>
@@ -2509,7 +2509,7 @@ completion is hidden, and restored when the completion is shown again.</doc>
                 default-value="FALSE">
         <doc xml:space="preserve"
              filename="gtksourceview/gtksourcecompletion.c"
-             line="1110">Determines whether the first proposal should be selected when the completion
+             line="1115">Determines whether the first proposal should be selected when the completion
 is first shown.</doc>
         <type name="gboolean" c:type="gboolean"/>
       </property>
@@ -2519,7 +2519,7 @@ is first shown.</doc>
                 default-value="TRUE">
         <doc xml:space="preserve"
              filename="gtksourceview/gtksourcecompletion.c"
-             line="1123">The "show-icons" property denotes if icons should be displayed within
+             line="1128">The "show-icons" property denotes if icons should be displayed within
 the list of completions presented to the user.</doc>
         <type name="gboolean" c:type="gboolean"/>
       </property>
@@ -2530,14 +2530,14 @@ the list of completions presented to the user.</doc>
                 getter="get_view">
         <doc xml:space="preserve"
              filename="gtksourceview/gtksourcecompletion.c"
-             line="1136">The "view" property is the #GtkTextView for which this #GtkSourceCompletion
+             line="1141">The "view" property is the #GtkTextView for which this #GtkSourceCompletion
 is providing completion features.</doc>
         <type name="View"/>
       </property>
       <glib:signal name="hide" when="last" action="1">
         <doc xml:space="preserve"
              filename="gtksourceview/gtksourcecompletion.c"
-             line="1189">The "hide" signal is emitted when the completion window should
+             line="1194">The "hide" signal is emitted when the completion window should
 be hidden.</doc>
         <return-value transfer-ownership="none">
           <type name="none" c:type="void"/>
@@ -2546,7 +2546,7 @@ be hidden.</doc>
       <glib:signal name="provider-added" when="last">
         <doc xml:space="preserve"
              filename="gtksourceview/gtksourcecompletion.c"
-             line="1151">The "provided-added" signal is emitted when a new provider is
+             line="1156">The "provided-added" signal is emitted when a new provider is
 added to the completion.</doc>
         <return-value transfer-ownership="none">
           <type name="none" c:type="void"/>
@@ -2555,7 +2555,7 @@ added to the completion.</doc>
           <parameter name="provider" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="gtksourceview/gtksourcecompletion.c"
-                 line="1154">a #GtkSourceCompletionProvider</doc>
+                 line="1159">a #GtkSourceCompletionProvider</doc>
             <type name="CompletionProvider"/>
           </parameter>
         </parameters>
@@ -2563,7 +2563,7 @@ added to the completion.</doc>
       <glib:signal name="provider-removed" when="last">
         <doc xml:space="preserve"
              filename="gtksourceview/gtksourcecompletion.c"
-             line="1170">The "provided-removed" signal is emitted when a provider has
+             line="1175">The "provided-removed" signal is emitted when a provider has
 been removed from the completion.</doc>
         <return-value transfer-ownership="none">
           <type name="none" c:type="void"/>
@@ -2572,7 +2572,7 @@ been removed from the completion.</doc>
           <parameter name="provider" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="gtksourceview/gtksourcecompletion.c"
-                 line="1173">a #GtkSourceCompletionProvider</doc>
+                 line="1178">a #GtkSourceCompletionProvider</doc>
             <type name="CompletionProvider"/>
           </parameter>
         </parameters>
@@ -2580,7 +2580,7 @@ been removed from the completion.</doc>
       <glib:signal name="show" when="last" action="1">
         <doc xml:space="preserve"
              filename="gtksourceview/gtksourcecompletion.c"
-             line="1208">The "show" signal is emitted when the completion window should
+             line="1213">The "show" signal is emitted when the completion window should
 be shown.</doc>
         <return-value transfer-ownership="none">
           <type name="none" c:type="void"/>
@@ -4916,20 +4916,20 @@ encoded in UTF-8.</doc>
       <method name="copy" c:identifier="gtk_source_encoding_copy">
         <doc xml:space="preserve"
              filename="gtksourceview/gtksourceencoding.c"
-             line="678">Used by language bindings.</doc>
+             line="699">Used by language bindings.</doc>
         <source-position filename="gtksourceview/gtksourceencoding.h"
                          line="57"/>
         <return-value transfer-ownership="full">
           <doc xml:space="preserve"
                filename="gtksourceview/gtksourceencoding.c"
-               line="684">a copy of @enc.</doc>
+               line="705">a copy of @enc.</doc>
           <type name="Encoding" c:type="GtkSourceEncoding*"/>
         </return-value>
         <parameters>
           <instance-parameter name="enc" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="gtksourceview/gtksourceencoding.c"
-                 line="680">a #GtkSourceEncoding.</doc>
+                 line="701">a #GtkSourceEncoding.</doc>
             <type name="Encoding" c:type="const GtkSourceEncoding*"/>
           </instance-parameter>
         </parameters>
@@ -4937,7 +4937,7 @@ encoded in UTF-8.</doc>
       <method name="free" c:identifier="gtk_source_encoding_free">
         <doc xml:space="preserve"
              filename="gtksourceview/gtksourceencoding.c"
-             line="694">Used by language bindings.</doc>
+             line="715">Used by language bindings.</doc>
         <source-position filename="gtksourceview/gtksourceencoding.h"
                          line="59"/>
         <return-value transfer-ownership="none">
@@ -4947,7 +4947,7 @@ encoded in UTF-8.</doc>
           <instance-parameter name="enc" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="gtksourceview/gtksourceencoding.c"
-                 line="696">a #GtkSourceEncoding.</doc>
+                 line="717">a #GtkSourceEncoding.</doc>
             <type name="Encoding" c:type="GtkSourceEncoding*"/>
           </instance-parameter>
         </parameters>
@@ -4956,35 +4956,14 @@ encoded in UTF-8.</doc>
               c:identifier="gtk_source_encoding_get_charset">
         <doc xml:space="preserve"
              filename="gtksourceview/gtksourceencoding.c"
-             line="449">Gets the character set of the #GtkSourceEncoding, such as "UTF-8" or
+             line="470">Gets the character set of the #GtkSourceEncoding, such as "UTF-8" or
 "ISO-8859-1".</doc>
         <source-position filename="gtksourceview/gtksourceencoding.h"
                          line="45"/>
         <return-value transfer-ownership="none">
           <doc xml:space="preserve"
                filename="gtksourceview/gtksourceencoding.c"
-               line="456">the character set of the #GtkSourceEncoding.</doc>
-          <type name="utf8" c:type="const gchar*"/>
-        </return-value>
-        <parameters>
-          <instance-parameter name="enc" transfer-ownership="none">
-            <doc xml:space="preserve"
-                 filename="gtksourceview/gtksourceencoding.c"
-                 line="451">a #GtkSourceEncoding.</doc>
-            <type name="Encoding" c:type="const GtkSourceEncoding*"/>
-          </instance-parameter>
-        </parameters>
-      </method>
-      <method name="get_name" c:identifier="gtk_source_encoding_get_name">
-        <doc xml:space="preserve"
-             filename="gtksourceview/gtksourceencoding.c"
-             line="470">Gets the name of the #GtkSourceEncoding such as "Unicode" or "Western".</doc>
-        <source-position filename="gtksourceview/gtksourceencoding.h"
-                         line="43"/>
-        <return-value transfer-ownership="none">
-          <doc xml:space="preserve"
-               filename="gtksourceview/gtksourceencoding.c"
-               line="476">the name of the #GtkSourceEncoding.</doc>
+               line="477">the character set of the #GtkSourceEncoding.</doc>
           <type name="utf8" c:type="const gchar*"/>
         </return-value>
         <parameters>
@@ -4996,20 +4975,41 @@ encoded in UTF-8.</doc>
           </instance-parameter>
         </parameters>
       </method>
+      <method name="get_name" c:identifier="gtk_source_encoding_get_name">
+        <doc xml:space="preserve"
+             filename="gtksourceview/gtksourceencoding.c"
+             line="491">Gets the name of the #GtkSourceEncoding such as "Unicode" or "Western".</doc>
+        <source-position filename="gtksourceview/gtksourceencoding.h"
+                         line="43"/>
+        <return-value transfer-ownership="none">
+          <doc xml:space="preserve"
+               filename="gtksourceview/gtksourceencoding.c"
+               line="497">the name of the #GtkSourceEncoding.</doc>
+          <type name="utf8" c:type="const gchar*"/>
+        </return-value>
+        <parameters>
+          <instance-parameter name="enc" transfer-ownership="none">
+            <doc xml:space="preserve"
+                 filename="gtksourceview/gtksourceencoding.c"
+                 line="493">a #GtkSourceEncoding.</doc>
+            <type name="Encoding" c:type="const GtkSourceEncoding*"/>
+          </instance-parameter>
+        </parameters>
+      </method>
       <method name="to_string" c:identifier="gtk_source_encoding_to_string">
         <source-position filename="gtksourceview/gtksourceencoding.h"
                          line="41"/>
         <return-value transfer-ownership="full">
           <doc xml:space="preserve"
                filename="gtksourceview/gtksourceencoding.c"
-               line="424">a string representation. Free with g_free() when no longer needed.</doc>
+               line="449">a string representation. Free with g_free() when no longer needed.</doc>
           <type name="utf8" c:type="gchar*"/>
         </return-value>
         <parameters>
           <instance-parameter name="enc" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="gtksourceview/gtksourceencoding.c"
-                 line="422">a #GtkSourceEncoding.</doc>
+                 line="447">a #GtkSourceEncoding.</doc>
             <type name="Encoding" c:type="const GtkSourceEncoding*"/>
           </instance-parameter>
         </parameters>
@@ -5017,13 +5017,13 @@ encoded in UTF-8.</doc>
       <function name="get_all" c:identifier="gtk_source_encoding_get_all">
         <doc xml:space="preserve"
              filename="gtksourceview/gtksourceencoding.c"
-             line="342">Gets all encodings.</doc>
+             line="358">Gets all encodings for which conversion to and from UTF-8 is available.</doc>
         <source-position filename="gtksourceview/gtksourceencoding.h"
                          line="51"/>
         <return-value transfer-ownership="container">
           <doc xml:space="preserve"
                filename="gtksourceview/gtksourceencoding.c"
-               line="347">a list of
+               line="363">a list of
 all #GtkSourceEncoding's. Free with g_slist_free().</doc>
           <type name="GLib.SList" c:type="GSList*">
             <type name="Encoding"/>
@@ -5034,7 +5034,7 @@ all #GtkSourceEncoding's. Free with g_slist_free().</doc>
                 c:identifier="gtk_source_encoding_get_current">
         <doc xml:space="preserve"
              filename="gtksourceview/gtksourceencoding.c"
-             line="377">Gets the #GtkSourceEncoding for the current locale.
+             line="402">Gets the #GtkSourceEncoding for the current locale.
 
 See also [func@GLib.get_charset].</doc>
         <source-position filename="gtksourceview/gtksourceencoding.h"
@@ -5042,7 +5042,7 @@ See also [func@GLib.get_charset].</doc>
         <return-value transfer-ownership="none">
           <doc xml:space="preserve"
                filename="gtksourceview/gtksourceencoding.c"
-               line="384">the current locale encoding.</doc>
+               line="409">the current locale encoding.</doc>
           <type name="Encoding" c:type="const GtkSourceEncoding*"/>
         </return-value>
       </function>
@@ -5050,7 +5050,7 @@ See also [func@GLib.get_charset].</doc>
                 c:identifier="gtk_source_encoding_get_default_candidates">
         <doc xml:space="preserve"
              filename="gtksourceview/gtksourceencoding.c"
-             line="590">Gets the list of default candidate encodings to try when loading a file.
+             line="611">Gets the list of default candidate encodings to try when loading a file.
 
 See [method@FileLoader.set_candidate_encodings].
 
@@ -5062,7 +5062,7 @@ locale encoding are guaranteed to be present in the returned list.</doc>
         <return-value transfer-ownership="container">
           <doc xml:space="preserve"
                filename="gtksourceview/gtksourceencoding.c"
-               line="601">the list of
+               line="622">the list of
 default candidate encodings. Free with g_slist_free().</doc>
           <type name="GLib.SList" c:type="GSList*">
             <type name="Encoding"/>
@@ -5073,14 +5073,14 @@ default candidate encodings. Free with g_slist_free().</doc>
                 c:identifier="gtk_source_encoding_get_from_charset">
         <doc xml:space="preserve"
              filename="gtksourceview/gtksourceencoding.c"
-             line="301">Gets a #GtkSourceEncoding from a character set such as "UTF-8" or
+             line="309">Gets a #GtkSourceEncoding from a character set such as "UTF-8" or
 "ISO-8859-1".</doc>
         <source-position filename="gtksourceview/gtksourceencoding.h"
                          line="39"/>
         <return-value transfer-ownership="none" nullable="1">
           <doc xml:space="preserve"
                filename="gtksourceview/gtksourceencoding.c"
-               line="308">the corresponding #GtkSourceEncoding, or %NULL
+               line="316">the corresponding #GtkSourceEncoding, or %NULL
 if not found.</doc>
           <type name="Encoding" c:type="const GtkSourceEncoding*"/>
         </return-value>
@@ -5088,7 +5088,7 @@ if not found.</doc>
           <parameter name="charset" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="gtksourceview/gtksourceencoding.c"
-                 line="303">a character set.</doc>
+                 line="311">a character set.</doc>
             <type name="utf8" c:type="const gchar*"/>
           </parameter>
         </parameters>
@@ -5099,7 +5099,7 @@ if not found.</doc>
         <return-value transfer-ownership="none">
           <doc xml:space="preserve"
                filename="gtksourceview/gtksourceencoding.c"
-               line="369">the UTF-8 encoding.</doc>
+               line="394">the UTF-8 encoding.</doc>
           <type name="Encoding" c:type="const GtkSourceEncoding*"/>
         </return-value>
       </function>
@@ -5513,7 +5513,7 @@ probably call [method@Gtk.TextBuffer.set_modified] with %TRUE after calling
       <constructor name="new" c:identifier="gtk_source_file_loader_new">
         <doc xml:space="preserve"
              filename="gtksourceview/gtksourcefileloader.c"
-             line="1144">Creates a new `GtkSourceFileLoader` object. The contents is read from the
+             line="1153">Creates a new `GtkSourceFileLoader` object. The contents is read from the
 [class@File]'s location.
 
 If not already done, call [method@File.set_location] before calling this constructor.
@@ -5528,20 +5528,20 @@ load operation is running.</doc>
         <return-value transfer-ownership="full">
           <doc xml:space="preserve"
                filename="gtksourceview/gtksourcefileloader.c"
-               line="1160">a new #GtkSourceFileLoader object.</doc>
+               line="1169">a new #GtkSourceFileLoader object.</doc>
           <type name="FileLoader" c:type="GtkSourceFileLoader*"/>
         </return-value>
         <parameters>
           <parameter name="buffer" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="gtksourceview/gtksourcefileloader.c"
-                 line="1146">the #GtkSourceBuffer to load the contents into.</doc>
+                 line="1155">the #GtkSourceBuffer to load the contents into.</doc>
             <type name="Buffer" c:type="GtkSourceBuffer*"/>
           </parameter>
           <parameter name="file" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="gtksourceview/gtksourcefileloader.c"
-                 line="1147">the #GtkSourceFile.</doc>
+                 line="1156">the #GtkSourceFile.</doc>
             <type name="File" c:type="GtkSourceFile*"/>
           </parameter>
         </parameters>
@@ -5550,32 +5550,32 @@ load operation is running.</doc>
                    c:identifier="gtk_source_file_loader_new_from_stream">
         <doc xml:space="preserve"
              filename="gtksourceview/gtksourcefileloader.c"
-             line="1175">Creates a new #GtkSourceFileLoader object. The contents is read from @stream.</doc>
+             line="1184">Creates a new #GtkSourceFileLoader object. The contents is read from @stream.</doc>
         <source-position filename="gtksourceview/gtksourcefileloader.h"
                          line="65"/>
         <return-value transfer-ownership="full">
           <doc xml:space="preserve"
                filename="gtksourceview/gtksourcefileloader.c"
-               line="1183">a new #GtkSourceFileLoader object.</doc>
+               line="1192">a new #GtkSourceFileLoader object.</doc>
           <type name="FileLoader" c:type="GtkSourceFileLoader*"/>
         </return-value>
         <parameters>
           <parameter name="buffer" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="gtksourceview/gtksourcefileloader.c"
-                 line="1177">the #GtkSourceBuffer to load the contents into.</doc>
+                 line="1186">the #GtkSourceBuffer to load the contents into.</doc>
             <type name="Buffer" c:type="GtkSourceBuffer*"/>
           </parameter>
           <parameter name="file" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="gtksourceview/gtksourcefileloader.c"
-                 line="1178">the #GtkSourceFile.</doc>
+                 line="1187">the #GtkSourceFile.</doc>
             <type name="File" c:type="GtkSourceFile*"/>
           </parameter>
           <parameter name="stream" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="gtksourceview/gtksourcefileloader.c"
-                 line="1179">the #GInputStream to load, e.g. stdin.</doc>
+                 line="1188">the #GInputStream to load, e.g. stdin.</doc>
             <type name="Gio.InputStream" c:type="GInputStream*"/>
           </parameter>
         </parameters>
@@ -5588,14 +5588,14 @@ load operation is running.</doc>
         <return-value transfer-ownership="none">
           <doc xml:space="preserve"
                filename="gtksourceview/gtksourcefileloader.c"
-               line="1284">the #GtkSourceBuffer to load the contents into.</doc>
+               line="1293">the #GtkSourceBuffer to load the contents into.</doc>
           <type name="Buffer" c:type="GtkSourceBuffer*"/>
         </return-value>
         <parameters>
           <instance-parameter name="loader" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="gtksourceview/gtksourcefileloader.c"
-                 line="1282">a #GtkSourceFileLoader.</doc>
+                 line="1291">a #GtkSourceFileLoader.</doc>
             <type name="FileLoader" c:type="GtkSourceFileLoader*"/>
           </instance-parameter>
         </parameters>
@@ -5607,14 +5607,14 @@ load operation is running.</doc>
         <return-value transfer-ownership="none">
           <doc xml:space="preserve"
                filename="gtksourceview/gtksourcefileloader.c"
-               line="1600">the detected compression type.</doc>
+               line="1609">the detected compression type.</doc>
           <type name="CompressionType" c:type="GtkSourceCompressionType"/>
         </return-value>
         <parameters>
           <instance-parameter name="loader" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="gtksourceview/gtksourcefileloader.c"
-                 line="1598">a #GtkSourceFileLoader.</doc>
+                 line="1607">a #GtkSourceFileLoader.</doc>
             <type name="FileLoader" c:type="GtkSourceFileLoader*"/>
           </instance-parameter>
         </parameters>
@@ -5626,14 +5626,14 @@ load operation is running.</doc>
         <return-value transfer-ownership="none">
           <doc xml:space="preserve"
                filename="gtksourceview/gtksourcefileloader.c"
-               line="1571">the detected file encoding.</doc>
+               line="1580">the detected file encoding.</doc>
           <type name="Encoding" c:type="const GtkSourceEncoding*"/>
         </return-value>
         <parameters>
           <instance-parameter name="loader" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="gtksourceview/gtksourcefileloader.c"
-                 line="1569">a #GtkSourceFileLoader.</doc>
+                 line="1578">a #GtkSourceFileLoader.</doc>
             <type name="FileLoader" c:type="GtkSourceFileLoader*"/>
           </instance-parameter>
         </parameters>
@@ -5646,14 +5646,14 @@ load operation is running.</doc>
         <return-value transfer-ownership="none">
           <doc xml:space="preserve"
                filename="gtksourceview/gtksourcefileloader.c"
-               line="1298">the #GtkSourceFile.</doc>
+               line="1307">the #GtkSourceFile.</doc>
           <type name="File" c:type="GtkSourceFile*"/>
         </return-value>
         <parameters>
           <instance-parameter name="loader" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="gtksourceview/gtksourcefileloader.c"
-                 line="1296">a #GtkSourceFileLoader.</doc>
+                 line="1305">a #GtkSourceFileLoader.</doc>
             <type name="FileLoader" c:type="GtkSourceFileLoader*"/>
           </instance-parameter>
         </parameters>
@@ -5666,7 +5666,7 @@ load operation is running.</doc>
         <return-value transfer-ownership="none" nullable="1">
           <doc xml:space="preserve"
                filename="gtksourceview/gtksourcefileloader.c"
-               line="1327">the #GInputStream to load, or %NULL
+               line="1336">the #GInputStream to load, or %NULL
 if a #GFile is used.</doc>
           <type name="Gio.InputStream" c:type="GInputStream*"/>
         </return-value>
@@ -5674,7 +5674,7 @@ if a #GFile is used.</doc>
           <instance-parameter name="loader" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="gtksourceview/gtksourcefileloader.c"
-                 line="1325">a #GtkSourceFileLoader.</doc>
+                 line="1334">a #GtkSourceFileLoader.</doc>
             <type name="FileLoader" c:type="GtkSourceFileLoader*"/>
           </instance-parameter>
         </parameters>
@@ -5687,7 +5687,7 @@ if a #GFile is used.</doc>
         <return-value transfer-ownership="none" nullable="1">
           <doc xml:space="preserve"
                filename="gtksourceview/gtksourcefileloader.c"
-               line="1312">the #GFile to load, or %NULL
+               line="1321">the #GFile to load, or %NULL
 if an input stream is used.</doc>
           <type name="Gio.File" c:type="GFile*"/>
         </return-value>
@@ -5695,7 +5695,7 @@ if an input stream is used.</doc>
           <instance-parameter name="loader" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="gtksourceview/gtksourcefileloader.c"
-                 line="1310">a #GtkSourceFileLoader.</doc>
+                 line="1319">a #GtkSourceFileLoader.</doc>
             <type name="FileLoader" c:type="GtkSourceFileLoader*"/>
           </instance-parameter>
         </parameters>
@@ -5706,20 +5706,20 @@ if an input stream is used.</doc>
               version="5.22">
         <doc xml:space="preserve"
              filename="gtksourceview/gtksourcefileloader.c"
-             line="1262">Gets the maximum expanded size that @loader will insert into the buffer.</doc>
+             line="1271">Gets the maximum expanded size that @loader will insert into the buffer.</doc>
         <source-position filename="gtksourceview/gtksourcefileloader.h"
                          line="75"/>
         <return-value transfer-ownership="none">
           <doc xml:space="preserve"
                filename="gtksourceview/gtksourcefileloader.c"
-               line="1268">the maximum expanded size in bytes, or 0 if the limit is disabled.</doc>
+               line="1277">the maximum expanded size in bytes, or 0 if the limit is disabled.</doc>
           <type name="guint64" c:type="guint64"/>
         </return-value>
         <parameters>
           <instance-parameter name="loader" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="gtksourceview/gtksourcefileloader.c"
-                 line="1264">a #GtkSourceFileLoader.</doc>
+                 line="1273">a #GtkSourceFileLoader.</doc>
             <type name="FileLoader" c:type="GtkSourceFileLoader*"/>
           </instance-parameter>
         </parameters>
@@ -5731,14 +5731,14 @@ if an input stream is used.</doc>
         <return-value transfer-ownership="none">
           <doc xml:space="preserve"
                filename="gtksourceview/gtksourcefileloader.c"
-               line="1585">the detected newline type.</doc>
+               line="1594">the detected newline type.</doc>
           <type name="NewlineType" c:type="GtkSourceNewlineType"/>
         </return-value>
         <parameters>
           <instance-parameter name="loader" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="gtksourceview/gtksourcefileloader.c"
-                 line="1583">a #GtkSourceFileLoader.</doc>
+                 line="1592">a #GtkSourceFileLoader.</doc>
             <type name="FileLoader" c:type="GtkSourceFileLoader*"/>
           </instance-parameter>
         </parameters>
@@ -5748,7 +5748,7 @@ if an input stream is used.</doc>
               glib:finish-func="load_finish">
         <doc xml:space="preserve"
              filename="gtksourceview/gtksourcefileloader.c"
-             line="1338">Loads asynchronously the file or input stream contents into the [class@Buffer].
+             line="1347">Loads asynchronously the file or input stream contents into the [class@Buffer].
 
 See the [iface@Gio.AsyncResult] documentation to know how to use this
 function.</doc>
@@ -5761,13 +5761,13 @@ function.</doc>
           <instance-parameter name="loader" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="gtksourceview/gtksourcefileloader.c"
-                 line="1340">a #GtkSourceFileLoader.</doc>
+                 line="1349">a #GtkSourceFileLoader.</doc>
             <type name="FileLoader" c:type="GtkSourceFileLoader*"/>
           </instance-parameter>
           <parameter name="io_priority" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="gtksourceview/gtksourcefileloader.c"
-                 line="1341">the I/O priority of the request. E.g. %G_PRIORITY_LOW,
+                 line="1350">the I/O priority of the request. E.g. %G_PRIORITY_LOW,
   %G_PRIORITY_DEFAULT or %G_PRIORITY_HIGH.</doc>
             <type name="gint" c:type="gint"/>
           </parameter>
@@ -5777,7 +5777,7 @@ function.</doc>
                      allow-none="1">
             <doc xml:space="preserve"
                  filename="gtksourceview/gtksourcefileloader.c"
-                 line="1343">optional #GCancellable object, %NULL to ignore.</doc>
+                 line="1352">optional #GCancellable object, %NULL to ignore.</doc>
             <type name="Gio.Cancellable" c:type="GCancellable*"/>
           </parameter>
           <parameter name="progress_callback"
@@ -5789,7 +5789,7 @@ function.</doc>
                      destroy="4">
             <doc xml:space="preserve"
                  filename="gtksourceview/gtksourcefileloader.c"
-                 line="1344">
+                 line="1353">
   function to call back with progress information, or %NULL if progress
   information is not needed.</doc>
             <type name="Gio.FileProgressCallback"
@@ -5801,7 +5801,7 @@ function.</doc>
                      allow-none="1">
             <doc xml:space="preserve"
                  filename="gtksourceview/gtksourcefileloader.c"
-                 line="1347">user data to pass to @progress_callback.</doc>
+                 line="1356">user data to pass to @progress_callback.</doc>
             <type name="gpointer" c:type="gpointer"/>
           </parameter>
           <parameter name="progress_callback_notify"
@@ -5811,7 +5811,7 @@ function.</doc>
                      scope="async">
             <doc xml:space="preserve"
                  filename="gtksourceview/gtksourcefileloader.c"
-                 line="1348">function to call on
+                 line="1357">function to call on
   @progress_callback_data when the @progress_callback is no longer needed, or
   %NULL.</doc>
             <type name="GLib.DestroyNotify" c:type="GDestroyNotify"/>
@@ -5824,7 +5824,7 @@ function.</doc>
                      closure="6">
             <doc xml:space="preserve"
                  filename="gtksourceview/gtksourcefileloader.c"
-                 line="1351">a #GAsyncReadyCallback to call when the request is
+                 line="1360">a #GAsyncReadyCallback to call when the request is
   satisfied.</doc>
             <type name="Gio.AsyncReadyCallback" c:type="GAsyncReadyCallback"/>
           </parameter>
@@ -5834,7 +5834,7 @@ function.</doc>
                      allow-none="1">
             <doc xml:space="preserve"
                  filename="gtksourceview/gtksourcefileloader.c"
-                 line="1353">user data to pass to @callback.</doc>
+                 line="1362">user data to pass to @callback.</doc>
             <type name="gpointer" c:type="gpointer"/>
           </parameter>
         </parameters>
@@ -5844,7 +5844,7 @@ function.</doc>
               throws="1">
         <doc xml:space="preserve"
              filename="gtksourceview/gtksourcefileloader.c"
-             line="1454">Finishes a file loading started with [method@FileLoader.load_async].
+             line="1463">Finishes a file loading started with [method@FileLoader.load_async].
 
 If the contents has been loaded, the following [class@File] properties will
 be updated: the location, the encoding, the newline type and the compression
@@ -5854,20 +5854,20 @@ type.</doc>
         <return-value transfer-ownership="none">
           <doc xml:space="preserve"
                filename="gtksourceview/gtksourcefileloader.c"
-               line="1466">whether the contents has been loaded successfully.</doc>
+               line="1475">whether the contents has been loaded successfully.</doc>
           <type name="gboolean" c:type="gboolean"/>
         </return-value>
         <parameters>
           <instance-parameter name="loader" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="gtksourceview/gtksourcefileloader.c"
-                 line="1456">a #GtkSourceFileLoader.</doc>
+                 line="1465">a #GtkSourceFileLoader.</doc>
             <type name="FileLoader" c:type="GtkSourceFileLoader*"/>
           </instance-parameter>
           <parameter name="result" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="gtksourceview/gtksourcefileloader.c"
-                 line="1457">a #GAsyncResult.</doc>
+                 line="1466">a #GAsyncResult.</doc>
             <type name="Gio.AsyncResult" c:type="GAsyncResult*"/>
           </parameter>
         </parameters>
@@ -5876,7 +5876,7 @@ type.</doc>
               c:identifier="gtk_source_file_loader_set_candidate_encodings">
         <doc xml:space="preserve"
              filename="gtksourceview/gtksourcefileloader.c"
-             line="1201">Sets the candidate encodings for the file loading.
+             line="1210">Sets the candidate encodings for the file loading.
 
 The encodings are tried in the same order as the list.
 
@@ -5896,13 +5896,13 @@ By default the candidate encodings are (in that order in the list):
           <instance-parameter name="loader" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="gtksourceview/gtksourcefileloader.c"
-                 line="1203">a #GtkSourceFileLoader.</doc>
+                 line="1212">a #GtkSourceFileLoader.</doc>
             <type name="FileLoader" c:type="GtkSourceFileLoader*"/>
           </instance-parameter>
           <parameter name="candidate_encodings" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="gtksourceview/gtksourcefileloader.c"
-                 line="1204">a list of
+                 line="1213">a list of
   #GtkSourceEncoding&lt;!-- --&gt;s.</doc>
             <type name="GLib.SList" c:type="GSList*">
               <type name="Encoding"/>
@@ -5916,7 +5916,7 @@ By default the candidate encodings are (in that order in the list):
               version="5.22">
         <doc xml:space="preserve"
              filename="gtksourceview/gtksourcefileloader.c"
-             line="1235">Sets the maximum expanded size that @loader will insert into the buffer.
+             line="1244">Sets the maximum expanded size that @loader will insert into the buffer.
 
 The limit is checked after decompression, so compressed files are limited by
 the size of their uncompressed contents rather than their on-disk size.</doc>
@@ -5929,13 +5929,13 @@ the size of their uncompressed contents rather than their on-disk size.</doc>
           <instance-parameter name="loader" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="gtksourceview/gtksourcefileloader.c"
-                 line="1237">a #GtkSourceFileLoader.</doc>
+                 line="1246">a #GtkSourceFileLoader.</doc>
             <type name="FileLoader" c:type="GtkSourceFileLoader*"/>
           </instance-parameter>
           <parameter name="max_size" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="gtksourceview/gtksourcefileloader.c"
-                 line="1238">maximum expanded size in bytes, or 0 to disable the limit.</doc>
+                 line="1247">maximum expanded size in bytes, or 0 to disable the limit.</doc>
             <type name="guint64" c:type="guint64"/>
           </parameter>
         </parameters>
@@ -5947,7 +5947,7 @@ the size of their uncompressed contents rather than their on-disk size.</doc>
                 getter="get_buffer">
         <doc xml:space="preserve"
              filename="gtksourceview/gtksourcefileloader.c"
-             line="490">The #GtkSourceBuffer to load the contents into. The
+             line="499">The #GtkSourceBuffer to load the contents into. The
 #GtkSourceFileLoader object has a weak reference to the buffer.</doc>
         <type name="Buffer"/>
       </property>
@@ -5958,7 +5958,7 @@ the size of their uncompressed contents rather than their on-disk size.</doc>
                 getter="get_file">
         <doc xml:space="preserve"
              filename="gtksourceview/gtksourcefileloader.c"
-             line="505">The #GtkSourceFile. The #GtkSourceFileLoader object has a weak
+             line="514">The #GtkSourceFile. The #GtkSourceFileLoader object has a weak
 reference to the file.</doc>
         <type name="File"/>
       </property>
@@ -5969,7 +5969,7 @@ reference to the file.</doc>
                 getter="get_input_stream">
         <doc xml:space="preserve"
              filename="gtksourceview/gtksourcefileloader.c"
-             line="536">The #GInputStream to load. Useful for reading stdin. If this property
+             line="545">The #GInputStream to load. Useful for reading stdin. If this property
 is set, the #GtkSourceFileLoader:location property is ignored.</doc>
         <type name="Gio.InputStream"/>
       </property>
@@ -5980,7 +5980,7 @@ is set, the #GtkSourceFileLoader:location property is ignored.</doc>
                 getter="get_location">
         <doc xml:space="preserve"
              filename="gtksourceview/gtksourcefileloader.c"
-             line="520">The #GFile to load. If the #GtkSourceFileLoader:input-stream is
+             line="529">The #GFile to load. If the #GtkSourceFileLoader:input-stream is
 %NULL, by default the location is taken from the #GtkSourceFile at
 construction time.</doc>
         <type name="Gio.File"/>
@@ -5994,7 +5994,7 @@ construction time.</doc>
                 default-value="1073741824">
         <doc xml:space="preserve"
              filename="gtksourceview/gtksourcefileloader.c"
-             line="551">The maximum expanded size, in bytes, that the loader will insert into
+             line="560">The maximum expanded size, in bytes, that the loader will insert into
 the buffer. A value of 0 disables the limit.</doc>
         <type name="guint64" c:type="guint64"/>
       </property>
@@ -6073,7 +6073,7 @@ operation with [method@FileSaver.save_async].</doc>
       <constructor name="new" c:identifier="gtk_source_file_saver_new">
         <doc xml:space="preserve"
              filename="gtksourceview/gtksourcefilesaver.c"
-             line="1083">Creates a new #GtkSourceFileSaver object. The @buffer will be saved to the
+             line="1079">Creates a new #GtkSourceFileSaver object. The @buffer will be saved to the
 [class@File]'s location.
 
 This constructor is suitable for a simple "save" operation, when the @file
@@ -6083,20 +6083,20 @@ already contains a non-%NULL [property@File:location].</doc>
         <return-value transfer-ownership="full">
           <doc xml:space="preserve"
                filename="gtksourceview/gtksourcefilesaver.c"
-               line="1094">a new #GtkSourceFileSaver object.</doc>
+               line="1090">a new #GtkSourceFileSaver object.</doc>
           <type name="FileSaver" c:type="GtkSourceFileSaver*"/>
         </return-value>
         <parameters>
           <parameter name="buffer" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="gtksourceview/gtksourcefilesaver.c"
-                 line="1085">the #GtkSourceBuffer to save.</doc>
+                 line="1081">the #GtkSourceBuffer to save.</doc>
             <type name="Buffer" c:type="GtkSourceBuffer*"/>
           </parameter>
           <parameter name="file" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="gtksourceview/gtksourcefilesaver.c"
-                 line="1086">the #GtkSourceFile.</doc>
+                 line="1082">the #GtkSourceFile.</doc>
             <type name="File" c:type="GtkSourceFile*"/>
           </parameter>
         </parameters>
@@ -6105,7 +6105,7 @@ already contains a non-%NULL [property@File:location].</doc>
                    c:identifier="gtk_source_file_saver_new_with_target">
         <doc xml:space="preserve"
              filename="gtksourceview/gtksourcefilesaver.c"
-             line="1109">Creates a new #GtkSourceFileSaver object with a target location.
+             line="1105">Creates a new #GtkSourceFileSaver object with a target location.
 
 When the file saving is finished successfully, @target_location is set to the @file's
 [property@File:location] property. If an error occurs, the previous valid
@@ -6118,26 +6118,26 @@ buffer for the first time.</doc>
         <return-value transfer-ownership="full">
           <doc xml:space="preserve"
                filename="gtksourceview/gtksourcefilesaver.c"
-               line="1124">a new #GtkSourceFileSaver object.</doc>
+               line="1120">a new #GtkSourceFileSaver object.</doc>
           <type name="FileSaver" c:type="GtkSourceFileSaver*"/>
         </return-value>
         <parameters>
           <parameter name="buffer" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="gtksourceview/gtksourcefilesaver.c"
-                 line="1111">the #GtkSourceBuffer to save.</doc>
+                 line="1107">the #GtkSourceBuffer to save.</doc>
             <type name="Buffer" c:type="GtkSourceBuffer*"/>
           </parameter>
           <parameter name="file" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="gtksourceview/gtksourcefilesaver.c"
-                 line="1112">the #GtkSourceFile.</doc>
+                 line="1108">the #GtkSourceFile.</doc>
             <type name="File" c:type="GtkSourceFile*"/>
           </parameter>
           <parameter name="target_location" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="gtksourceview/gtksourcefilesaver.c"
-                 line="1113">the #GFile where to save the buffer to.</doc>
+                 line="1109">the #GFile where to save the buffer to.</doc>
             <type name="Gio.File" c:type="GFile*"/>
           </parameter>
         </parameters>
@@ -6150,14 +6150,14 @@ buffer for the first time.</doc>
         <return-value transfer-ownership="none">
           <doc xml:space="preserve"
                filename="gtksourceview/gtksourcefilesaver.c"
-               line="1146">the #GtkSourceBuffer to save.</doc>
+               line="1142">the #GtkSourceBuffer to save.</doc>
           <type name="Buffer" c:type="GtkSourceBuffer*"/>
         </return-value>
         <parameters>
           <instance-parameter name="saver" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="gtksourceview/gtksourcefilesaver.c"
-                 line="1144">a #GtkSourceFileSaver.</doc>
+                 line="1140">a #GtkSourceFileSaver.</doc>
             <type name="FileSaver" c:type="GtkSourceFileSaver*"/>
           </instance-parameter>
         </parameters>
@@ -6170,14 +6170,14 @@ buffer for the first time.</doc>
         <return-value transfer-ownership="none">
           <doc xml:space="preserve"
                filename="gtksourceview/gtksourcefilesaver.c"
-               line="1291">the compression type.</doc>
+               line="1287">the compression type.</doc>
           <type name="CompressionType" c:type="GtkSourceCompressionType"/>
         </return-value>
         <parameters>
           <instance-parameter name="saver" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="gtksourceview/gtksourcefilesaver.c"
-                 line="1289">a #GtkSourceFileSaver.</doc>
+                 line="1285">a #GtkSourceFileSaver.</doc>
             <type name="FileSaver" c:type="GtkSourceFileSaver*"/>
           </instance-parameter>
         </parameters>
@@ -6190,14 +6190,14 @@ buffer for the first time.</doc>
         <return-value transfer-ownership="none">
           <doc xml:space="preserve"
                filename="gtksourceview/gtksourcefilesaver.c"
-               line="1217">the encoding.</doc>
+               line="1213">the encoding.</doc>
           <type name="Encoding" c:type="const GtkSourceEncoding*"/>
         </return-value>
         <parameters>
           <instance-parameter name="saver" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="gtksourceview/gtksourcefilesaver.c"
-                 line="1215">a #GtkSourceFileSaver.</doc>
+                 line="1211">a #GtkSourceFileSaver.</doc>
             <type name="FileSaver" c:type="GtkSourceFileSaver*"/>
           </instance-parameter>
         </parameters>
@@ -6210,14 +6210,14 @@ buffer for the first time.</doc>
         <return-value transfer-ownership="none">
           <doc xml:space="preserve"
                filename="gtksourceview/gtksourcefilesaver.c"
-               line="1160">the #GtkSourceFile.</doc>
+               line="1156">the #GtkSourceFile.</doc>
           <type name="File" c:type="GtkSourceFile*"/>
         </return-value>
         <parameters>
           <instance-parameter name="saver" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="gtksourceview/gtksourcefilesaver.c"
-                 line="1158">a #GtkSourceFileSaver.</doc>
+                 line="1154">a #GtkSourceFileSaver.</doc>
             <type name="FileSaver" c:type="GtkSourceFileSaver*"/>
           </instance-parameter>
         </parameters>
@@ -6230,14 +6230,14 @@ buffer for the first time.</doc>
         <return-value transfer-ownership="none">
           <doc xml:space="preserve"
                filename="gtksourceview/gtksourcefilesaver.c"
-               line="1325">the flags.</doc>
+               line="1321">the flags.</doc>
           <type name="FileSaverFlags" c:type="GtkSourceFileSaverFlags"/>
         </return-value>
         <parameters>
           <instance-parameter name="saver" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="gtksourceview/gtksourcefilesaver.c"
-                 line="1323">a #GtkSourceFileSaver.</doc>
+                 line="1319">a #GtkSourceFileSaver.</doc>
             <type name="FileSaver" c:type="GtkSourceFileSaver*"/>
           </instance-parameter>
         </parameters>
@@ -6250,14 +6250,14 @@ buffer for the first time.</doc>
         <return-value transfer-ownership="none">
           <doc xml:space="preserve"
                filename="gtksourceview/gtksourcefilesaver.c"
-               line="1174">the #GFile where to save the buffer to.</doc>
+               line="1170">the #GFile where to save the buffer to.</doc>
           <type name="Gio.File" c:type="GFile*"/>
         </return-value>
         <parameters>
           <instance-parameter name="saver" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="gtksourceview/gtksourcefilesaver.c"
-                 line="1172">a #GtkSourceFileSaver.</doc>
+                 line="1168">a #GtkSourceFileSaver.</doc>
             <type name="FileSaver" c:type="GtkSourceFileSaver*"/>
           </instance-parameter>
         </parameters>
@@ -6270,14 +6270,14 @@ buffer for the first time.</doc>
         <return-value transfer-ownership="none">
           <doc xml:space="preserve"
                filename="gtksourceview/gtksourcefilesaver.c"
-               line="1254">the newline type.</doc>
+               line="1250">the newline type.</doc>
           <type name="NewlineType" c:type="GtkSourceNewlineType"/>
         </return-value>
         <parameters>
           <instance-parameter name="saver" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="gtksourceview/gtksourcefilesaver.c"
-                 line="1252">a #GtkSourceFileSaver.</doc>
+                 line="1248">a #GtkSourceFileSaver.</doc>
             <type name="FileSaver" c:type="GtkSourceFileSaver*"/>
           </instance-parameter>
         </parameters>
@@ -6287,7 +6287,7 @@ buffer for the first time.</doc>
               glib:finish-func="save_finish">
         <doc xml:space="preserve"
              filename="gtksourceview/gtksourcefilesaver.c"
-             line="1335">Saves asynchronously the buffer into the file.
+             line="1331">Saves asynchronously the buffer into the file.
 
 See the [iface@Gio.AsyncResult] documentation to know how to use this function.</doc>
         <source-position filename="gtksourceview/gtksourcefilesaver.h"
@@ -6299,13 +6299,13 @@ See the [iface@Gio.AsyncResult] documentation to know how to use this function.<
           <instance-parameter name="saver" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="gtksourceview/gtksourcefilesaver.c"
-                 line="1337">a #GtkSourceFileSaver.</doc>
+                 line="1333">a #GtkSourceFileSaver.</doc>
             <type name="FileSaver" c:type="GtkSourceFileSaver*"/>
           </instance-parameter>
           <parameter name="io_priority" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="gtksourceview/gtksourcefilesaver.c"
-                 line="1338">the I/O priority of the request. E.g. %G_PRIORITY_LOW,
+                 line="1334">the I/O priority of the request. E.g. %G_PRIORITY_LOW,
   %G_PRIORITY_DEFAULT or %G_PRIORITY_HIGH.</doc>
             <type name="gint" c:type="gint"/>
           </parameter>
@@ -6315,7 +6315,7 @@ See the [iface@Gio.AsyncResult] documentation to know how to use this function.<
                      allow-none="1">
             <doc xml:space="preserve"
                  filename="gtksourceview/gtksourcefilesaver.c"
-                 line="1340">optional #GCancellable object, %NULL to ignore.</doc>
+                 line="1336">optional #GCancellable object, %NULL to ignore.</doc>
             <type name="Gio.Cancellable" c:type="GCancellable*"/>
           </parameter>
           <parameter name="progress_callback"
@@ -6327,7 +6327,7 @@ See the [iface@Gio.AsyncResult] documentation to know how to use this function.<
                      destroy="4">
             <doc xml:space="preserve"
                  filename="gtksourceview/gtksourcefilesaver.c"
-                 line="1341">
+                 line="1337">
   function to call back with progress information, or %NULL if progress
   information is not needed.</doc>
             <type name="Gio.FileProgressCallback"
@@ -6339,7 +6339,7 @@ See the [iface@Gio.AsyncResult] documentation to know how to use this function.<
                      allow-none="1">
             <doc xml:space="preserve"
                  filename="gtksourceview/gtksourcefilesaver.c"
-                 line="1344">user data to pass to @progress_callback.</doc>
+                 line="1340">user data to pass to @progress_callback.</doc>
             <type name="gpointer" c:type="gpointer"/>
           </parameter>
           <parameter name="progress_callback_notify"
@@ -6349,7 +6349,7 @@ See the [iface@Gio.AsyncResult] documentation to know how to use this function.<
                      scope="async">
             <doc xml:space="preserve"
                  filename="gtksourceview/gtksourcefilesaver.c"
-                 line="1345">function to call on
+                 line="1341">function to call on
   @progress_callback_data when the @progress_callback is no longer needed, or
   %NULL.</doc>
             <type name="GLib.DestroyNotify" c:type="GDestroyNotify"/>
@@ -6362,7 +6362,7 @@ See the [iface@Gio.AsyncResult] documentation to know how to use this function.<
                      closure="6">
             <doc xml:space="preserve"
                  filename="gtksourceview/gtksourcefilesaver.c"
-                 line="1348">a #GAsyncReadyCallback to call when the request is
+                 line="1344">a #GAsyncReadyCallback to call when the request is
   satisfied.</doc>
             <type name="Gio.AsyncReadyCallback" c:type="GAsyncReadyCallback"/>
           </parameter>
@@ -6372,7 +6372,7 @@ See the [iface@Gio.AsyncResult] documentation to know how to use this function.<
                      allow-none="1">
             <doc xml:space="preserve"
                  filename="gtksourceview/gtksourcefilesaver.c"
-                 line="1350">user data to pass to @callback.</doc>
+                 line="1346">user data to pass to @callback.</doc>
             <type name="gpointer" c:type="gpointer"/>
           </parameter>
         </parameters>
@@ -6382,7 +6382,7 @@ See the [iface@Gio.AsyncResult] documentation to know how to use this function.<
               throws="1">
         <doc xml:space="preserve"
              filename="gtksourceview/gtksourcefilesaver.c"
-             line="1424">Finishes a file saving started with [method@FileSaver.save_async].
+             line="1435">Finishes a file saving started with [method@FileSaver.save_async].
 
 If the file has been saved successfully, the following [class@File]
 properties will be updated: the location, the encoding, the newline type and
@@ -6395,20 +6395,20 @@ if the file has been saved successfully.</doc>
         <return-value transfer-ownership="none">
           <doc xml:space="preserve"
                filename="gtksourceview/gtksourcefilesaver.c"
-               line="1439">whether the file was saved successfully.</doc>
+               line="1450">whether the file was saved successfully.</doc>
           <type name="gboolean" c:type="gboolean"/>
         </return-value>
         <parameters>
           <instance-parameter name="saver" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="gtksourceview/gtksourcefilesaver.c"
-                 line="1426">a #GtkSourceFileSaver.</doc>
+                 line="1437">a #GtkSourceFileSaver.</doc>
             <type name="FileSaver" c:type="GtkSourceFileSaver*"/>
           </instance-parameter>
           <parameter name="result" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="gtksourceview/gtksourcefilesaver.c"
-                 line="1427">a #GAsyncResult.</doc>
+                 line="1438">a #GAsyncResult.</doc>
             <type name="Gio.AsyncResult" c:type="GAsyncResult*"/>
           </parameter>
         </parameters>
@@ -6418,7 +6418,7 @@ if the file has been saved successfully.</doc>
               glib:set-property="compression-type">
         <doc xml:space="preserve"
              filename="gtksourceview/gtksourcefilesaver.c"
-             line="1264">Sets the compression type. By default the compression type is taken from the
+             line="1260">Sets the compression type. By default the compression type is taken from the
 #GtkSourceFile.</doc>
         <source-position filename="gtksourceview/gtksourcefilesaver.h"
                          line="100"/>
@@ -6429,13 +6429,13 @@ if the file has been saved successfully.</doc>
           <instance-parameter name="saver" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="gtksourceview/gtksourcefilesaver.c"
-                 line="1266">a #GtkSourceFileSaver.</doc>
+                 line="1262">a #GtkSourceFileSaver.</doc>
             <type name="FileSaver" c:type="GtkSourceFileSaver*"/>
           </instance-parameter>
           <parameter name="compression_type" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="gtksourceview/gtksourcefilesaver.c"
-                 line="1267">the new compression type.</doc>
+                 line="1263">the new compression type.</doc>
             <type name="CompressionType" c:type="GtkSourceCompressionType"/>
           </parameter>
         </parameters>
@@ -6445,7 +6445,7 @@ if the file has been saved successfully.</doc>
               glib:set-property="encoding">
         <doc xml:space="preserve"
              filename="gtksourceview/gtksourcefilesaver.c"
-             line="1184">Sets the encoding. If @encoding is %NULL, the UTF-8 encoding will be set.
+             line="1180">Sets the encoding. If @encoding is %NULL, the UTF-8 encoding will be set.
 
 By default the encoding is taken from the #GtkSourceFile.</doc>
         <source-position filename="gtksourceview/gtksourcefilesaver.h"
@@ -6457,7 +6457,7 @@ By default the encoding is taken from the #GtkSourceFile.</doc>
           <instance-parameter name="saver" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="gtksourceview/gtksourcefilesaver.c"
-                 line="1186">a #GtkSourceFileSaver.</doc>
+                 line="1182">a #GtkSourceFileSaver.</doc>
             <type name="FileSaver" c:type="GtkSourceFileSaver*"/>
           </instance-parameter>
           <parameter name="encoding"
@@ -6466,7 +6466,7 @@ By default the encoding is taken from the #GtkSourceFile.</doc>
                      allow-none="1">
             <doc xml:space="preserve"
                  filename="gtksourceview/gtksourcefilesaver.c"
-                 line="1187">the new encoding, or %NULL for UTF-8.</doc>
+                 line="1183">the new encoding, or %NULL for UTF-8.</doc>
             <type name="Encoding" c:type="const GtkSourceEncoding*"/>
           </parameter>
         </parameters>
@@ -6483,13 +6483,13 @@ By default the encoding is taken from the #GtkSourceFile.</doc>
           <instance-parameter name="saver" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="gtksourceview/gtksourcefilesaver.c"
-                 line="1303">a #GtkSourceFileSaver.</doc>
+                 line="1299">a #GtkSourceFileSaver.</doc>
             <type name="FileSaver" c:type="GtkSourceFileSaver*"/>
           </instance-parameter>
           <parameter name="flags" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="gtksourceview/gtksourcefilesaver.c"
-                 line="1304">the new flags.</doc>
+                 line="1300">the new flags.</doc>
             <type name="FileSaverFlags" c:type="GtkSourceFileSaverFlags"/>
           </parameter>
         </parameters>
@@ -6499,7 +6499,7 @@ By default the encoding is taken from the #GtkSourceFile.</doc>
               glib:set-property="newline-type">
         <doc xml:space="preserve"
              filename="gtksourceview/gtksourcefilesaver.c"
-             line="1227">Sets the newline type. By default the newline type is taken from the
+             line="1223">Sets the newline type. By default the newline type is taken from the
 #GtkSourceFile.</doc>
         <source-position filename="gtksourceview/gtksourcefilesaver.h"
                          line="95"/>
@@ -6510,13 +6510,13 @@ By default the encoding is taken from the #GtkSourceFile.</doc>
           <instance-parameter name="saver" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="gtksourceview/gtksourcefilesaver.c"
-                 line="1229">a #GtkSourceFileSaver.</doc>
+                 line="1225">a #GtkSourceFileSaver.</doc>
             <type name="FileSaver" c:type="GtkSourceFileSaver*"/>
           </instance-parameter>
           <parameter name="newline_type" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="gtksourceview/gtksourcefilesaver.c"
-                 line="1230">the new newline type.</doc>
+                 line="1226">the new newline type.</doc>
             <type name="NewlineType" c:type="GtkSourceNewlineType"/>
           </parameter>
         </parameters>
@@ -6528,7 +6528,7 @@ By default the encoding is taken from the #GtkSourceFile.</doc>
                 getter="get_buffer">
         <doc xml:space="preserve"
              filename="gtksourceview/gtksourcefilesaver.c"
-             line="354">The #GtkSourceBuffer to save. The #GtkSourceFileSaver object has a
+             line="356">The #GtkSourceBuffer to save. The #GtkSourceFileSaver object has a
 weak reference to the buffer.</doc>
         <type name="Buffer"/>
       </property>
@@ -6541,7 +6541,7 @@ weak reference to the buffer.</doc>
                 default-value="GTK_SOURCE_COMPRESSION_TYPE_NONE">
         <doc xml:space="preserve"
              filename="gtksourceview/gtksourcefilesaver.c"
-             line="428">The compression type.</doc>
+             line="430">The compression type.</doc>
         <type name="CompressionType"/>
       </property>
       <property name="encoding"
@@ -6552,7 +6552,7 @@ weak reference to the buffer.</doc>
                 getter="get_encoding">
         <doc xml:space="preserve"
              filename="gtksourceview/gtksourcefilesaver.c"
-             line="399">The file's encoding.</doc>
+             line="401">The file's encoding.</doc>
         <type name="Encoding"/>
       </property>
       <property name="file"
@@ -6562,7 +6562,7 @@ weak reference to the buffer.</doc>
                 getter="get_file">
         <doc xml:space="preserve"
              filename="gtksourceview/gtksourcefilesaver.c"
-             line="369">The #GtkSourceFile. The #GtkSourceFileSaver object has a weak
+             line="371">The #GtkSourceFile. The #GtkSourceFileSaver object has a weak
 reference to the file.</doc>
         <type name="File"/>
       </property>
@@ -6575,7 +6575,7 @@ reference to the file.</doc>
                 default-value="GTK_SOURCE_FILE_SAVER_FLAGS_NONE">
         <doc xml:space="preserve"
              filename="gtksourceview/gtksourcefilesaver.c"
-             line="443">File saving flags.</doc>
+             line="445">File saving flags.</doc>
         <type name="FileSaverFlags"/>
       </property>
       <property name="location"
@@ -6585,7 +6585,7 @@ reference to the file.</doc>
                 getter="get_location">
         <doc xml:space="preserve"
              filename="gtksourceview/gtksourcefilesaver.c"
-             line="384">The #GFile where to save the buffer. By default the location is taken
+             line="386">The #GFile where to save the buffer. By default the location is taken
 from the #GtkSourceFile at construction time.</doc>
         <type name="Gio.File"/>
       </property>
@@ -6598,7 +6598,7 @@ from the #GtkSourceFile at construction time.</doc>
                 default-value="GTK_SOURCE_NEWLINE_TYPE_LF">
         <doc xml:space="preserve"
              filename="gtksourceview/gtksourcefilesaver.c"
-             line="413">The newline type.</doc>
+             line="415">The newline type.</doc>
         <type name="NewlineType"/>
       </property>
     </class>
@@ -6726,14 +6726,14 @@ right of the line numbers.</doc>
         <return-value transfer-ownership="none">
           <doc xml:space="preserve"
                filename="gtksourceview/gtksourcegutter.c"
-               line="578">the associated #GtkSourceView.</doc>
+               line="614">the associated #GtkSourceView.</doc>
           <type name="View" c:type="GtkSourceView*"/>
         </return-value>
         <parameters>
           <instance-parameter name="gutter" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="gtksourceview/gtksourcegutter.c"
-                 line="576">a #GtkSourceGutter.</doc>
+                 line="612">a #GtkSourceGutter.</doc>
             <type name="Gutter" c:type="GtkSourceGutter*"/>
           </instance-parameter>
         </parameters>
@@ -6741,33 +6741,33 @@ right of the line numbers.</doc>
       <method name="insert" c:identifier="gtk_source_gutter_insert">
         <doc xml:space="preserve"
              filename="gtksourceview/gtksourcegutter.c"
-             line="588">Insert @renderer into the gutter. If @renderer is yet unowned then gutter
+             line="624">Insert @renderer into the gutter. If @renderer is yet unowned then gutter
 claims its ownership. Otherwise just increases renderer's reference count.
 @renderer cannot be already inserted to another gutter.</doc>
         <source-position filename="gtksourceview/gtksourcegutter.h" line="40"/>
         <return-value transfer-ownership="none">
           <doc xml:space="preserve"
                filename="gtksourceview/gtksourcegutter.c"
-               line="598">%TRUE if operation succeeded. Otherwise %FALSE.</doc>
+               line="634">%TRUE if operation succeeded. Otherwise %FALSE.</doc>
           <type name="gboolean" c:type="gboolean"/>
         </return-value>
         <parameters>
           <instance-parameter name="gutter" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="gtksourceview/gtksourcegutter.c"
-                 line="590">a #GtkSourceGutter.</doc>
+                 line="626">a #GtkSourceGutter.</doc>
             <type name="Gutter" c:type="GtkSourceGutter*"/>
           </instance-parameter>
           <parameter name="renderer" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="gtksourceview/gtksourcegutter.c"
-                 line="591">a gutter renderer (must inherit from #GtkSourceGutterRenderer).</doc>
+                 line="627">a gutter renderer (must inherit from #GtkSourceGutterRenderer).</doc>
             <type name="GutterRenderer" c:type="GtkSourceGutterRenderer*"/>
           </parameter>
           <parameter name="position" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="gtksourceview/gtksourcegutter.c"
-                 line="592">the renderer position.</doc>
+                 line="628">the renderer position.</doc>
             <type name="gint" c:type="gint"/>
           </parameter>
         </parameters>
@@ -6789,7 +6789,7 @@ claims its ownership. Otherwise just increases renderer's reference count.
       <method name="reorder" c:identifier="gtk_source_gutter_reorder">
         <doc xml:space="preserve"
              filename="gtksourceview/gtksourcegutter.c"
-             line="689">Reorders @renderer in @gutter to new @position.</doc>
+             line="725">Reorders @renderer in @gutter to new @position.</doc>
         <source-position filename="gtksourceview/gtksourcegutter.h" line="44"/>
         <return-value transfer-ownership="none">
           <type name="none" c:type="void"/>
@@ -6798,19 +6798,19 @@ claims its ownership. Otherwise just increases renderer's reference count.
           <instance-parameter name="gutter" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="gtksourceview/gtksourcegutter.c"
-                 line="691">a #GtkSourceGutterRenderer.</doc>
+                 line="727">a #GtkSourceGutterRenderer.</doc>
             <type name="Gutter" c:type="GtkSourceGutter*"/>
           </instance-parameter>
           <parameter name="renderer" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="gtksourceview/gtksourcegutter.c"
-                 line="692">a #GtkCellRenderer.</doc>
+                 line="728">a #GtkCellRenderer.</doc>
             <type name="GutterRenderer" c:type="GtkSourceGutterRenderer*"/>
           </parameter>
           <parameter name="position" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="gtksourceview/gtksourcegutter.c"
-                 line="693">the new renderer position.</doc>
+                 line="729">the new renderer position.</doc>
             <type name="gint" c:type="gint"/>
           </parameter>
         </parameters>
@@ -6822,7 +6822,7 @@ claims its ownership. Otherwise just increases renderer's reference count.
                 getter="get_view">
         <doc xml:space="preserve"
              filename="gtksourceview/gtksourcegutter.c"
-             line="460">The #GtkSourceView of the gutter.</doc>
+             line="496">The #GtkSourceView of the gutter.</doc>
         <type name="View"/>
       </property>
       <property name="window-type"
@@ -6832,7 +6832,7 @@ claims its ownership. Otherwise just increases renderer's reference count.
                 default-value="GTK_TEXT_WINDOW_LEFT">
         <doc xml:space="preserve"
              filename="gtksourceview/gtksourcegutter.c"
-             line="473">The text window type on which the window is placed.</doc>
+             line="509">The text window type on which the window is placed.</doc>
         <type name="Gtk.TextWindowType"/>
       </property>
     </class>
@@ -8871,13 +8871,13 @@ A `GtkSourceGutterRendererText` can be used to render text in a cell of
                    c:identifier="gtk_source_gutter_renderer_text_new">
         <doc xml:space="preserve"
              filename="gtksourceview/gtksourcegutterrenderertext.c"
-             line="497">Create a new #GtkSourceGutterRendererText.</doc>
+             line="489">Create a new #GtkSourceGutterRendererText.</doc>
         <source-position filename="gtksourceview/gtksourcegutterrenderertext.h"
                          line="45"/>
         <return-value transfer-ownership="full">
           <doc xml:space="preserve"
                filename="gtksourceview/gtksourcegutterrenderertext.c"
-               line="502">A #GtkSourceGutterRenderer</doc>
+               line="494">A #GtkSourceGutterRenderer</doc>
           <type name="GutterRenderer" c:type="GtkSourceGutterRenderer*"/>
         </return-value>
       </constructor>
@@ -8885,7 +8885,7 @@ A `GtkSourceGutterRendererText` can be used to render text in a cell of
               c:identifier="gtk_source_gutter_renderer_text_measure">
         <doc xml:space="preserve"
              filename="gtksourceview/gtksourcegutterrenderertext.c"
-             line="284">Measures the text provided using the pango layout used by the
+             line="276">Measures the text provided using the pango layout used by the
 #GtkSourceGutterRendererText.</doc>
         <source-position filename="gtksourceview/gtksourcegutterrenderertext.h"
                          line="55"/>
@@ -8896,14 +8896,14 @@ A `GtkSourceGutterRendererText` can be used to render text in a cell of
           <instance-parameter name="renderer" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="gtksourceview/gtksourcegutterrenderertext.c"
-                 line="286">a #GtkSourceGutterRendererText.</doc>
+                 line="278">a #GtkSourceGutterRendererText.</doc>
             <type name="GutterRendererText"
                   c:type="GtkSourceGutterRendererText*"/>
           </instance-parameter>
           <parameter name="text" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="gtksourceview/gtksourcegutterrenderertext.c"
-                 line="287">the text to measure.</doc>
+                 line="279">the text to measure.</doc>
             <type name="utf8" c:type="const gchar*"/>
           </parameter>
           <parameter name="width"
@@ -8914,7 +8914,7 @@ A `GtkSourceGutterRendererText` can be used to render text in a cell of
                      allow-none="1">
             <doc xml:space="preserve"
                  filename="gtksourceview/gtksourcegutterrenderertext.c"
-                 line="288">location to store the width of the text in pixels,
+                 line="280">location to store the width of the text in pixels,
   or %NULL.</doc>
             <type name="gint" c:type="gint*"/>
           </parameter>
@@ -8926,7 +8926,7 @@ A `GtkSourceGutterRendererText` can be used to render text in a cell of
                      allow-none="1">
             <doc xml:space="preserve"
                  filename="gtksourceview/gtksourcegutterrenderertext.c"
-                 line="290">location to store the height of the text in
+                 line="282">location to store the height of the text in
   pixels, or %NULL.</doc>
             <type name="gint" c:type="gint*"/>
           </parameter>
@@ -8936,7 +8936,7 @@ A `GtkSourceGutterRendererText` can be used to render text in a cell of
               c:identifier="gtk_source_gutter_renderer_text_measure_markup">
         <doc xml:space="preserve"
              filename="gtksourceview/gtksourcegutterrenderertext.c"
-             line="308">Measures the pango markup provided using the pango layout used by the
+             line="300">Measures the pango markup provided using the pango layout used by the
 #GtkSourceGutterRendererText.</doc>
         <source-position filename="gtksourceview/gtksourcegutterrenderertext.h"
                          line="60"/>
@@ -8947,14 +8947,14 @@ A `GtkSourceGutterRendererText` can be used to render text in a cell of
           <instance-parameter name="renderer" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="gtksourceview/gtksourcegutterrenderertext.c"
-                 line="310">a #GtkSourceGutterRendererText.</doc>
+                 line="302">a #GtkSourceGutterRendererText.</doc>
             <type name="GutterRendererText"
                   c:type="GtkSourceGutterRendererText*"/>
           </instance-parameter>
           <parameter name="markup" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="gtksourceview/gtksourcegutterrenderertext.c"
-                 line="311">the pango markup to measure.</doc>
+                 line="303">the pango markup to measure.</doc>
             <type name="utf8" c:type="const gchar*"/>
           </parameter>
           <parameter name="width"
@@ -8965,7 +8965,7 @@ A `GtkSourceGutterRendererText` can be used to render text in a cell of
                      allow-none="1">
             <doc xml:space="preserve"
                  filename="gtksourceview/gtksourcegutterrenderertext.c"
-                 line="312">location to store the width of the text in pixels,
+                 line="304">location to store the width of the text in pixels,
   or %NULL.</doc>
             <type name="gint" c:type="gint*"/>
           </parameter>
@@ -8977,7 +8977,7 @@ A `GtkSourceGutterRendererText` can be used to render text in a cell of
                      allow-none="1">
             <doc xml:space="preserve"
                  filename="gtksourceview/gtksourcegutterrenderertext.c"
-                 line="314">location to store the height of the text in
+                 line="306">location to store the height of the text in
   pixels, or %NULL.</doc>
             <type name="gint" c:type="gint*"/>
           </parameter>
@@ -10661,7 +10661,7 @@ against at application run time.</doc>
       <source-position filename="gtksourceview/gtksourceversion.h" line="34"/>
       <type name="gint" c:type="gint"/>
     </constant>
-    <constant name="MICRO_VERSION" value="0" c:type="GTK_SOURCE_MICRO_VERSION">
+    <constant name="MICRO_VERSION" value="1" c:type="GTK_SOURCE_MICRO_VERSION">
       <doc xml:space="preserve"
            filename="gtksourceview/gtksourceversion.h"
            line="45">Like gtk_source_get_micro_version(), but from the headers used at
@@ -10722,12 +10722,12 @@ When FontConfig is available, `GtkSourceMap` will try to use a bundled
       <constructor name="new" c:identifier="gtk_source_map_new">
         <doc xml:space="preserve"
              filename="gtksourceview/gtksourcemap.c"
-             line="1760">Creates a new `GtkSourceMap`.</doc>
+             line="1772">Creates a new `GtkSourceMap`.</doc>
         <source-position filename="gtksourceview/gtksourcemap.h" line="46"/>
         <return-value transfer-ownership="none">
           <doc xml:space="preserve"
                filename="gtksourceview/gtksourcemap.c"
-               line="1765">a new #GtkSourceMap.</doc>
+               line="1777">a new #GtkSourceMap.</doc>
           <type name="Gtk.Widget" c:type="GtkWidget*"/>
         </return-value>
       </constructor>
@@ -10736,19 +10736,19 @@ When FontConfig is available, `GtkSourceMap` will try to use a bundled
               glib:get-property="view">
         <doc xml:space="preserve"
              filename="gtksourceview/gtksourcemap.c"
-             line="1810">Gets the [property@Map:view] property, which is the view this widget is mapping.</doc>
+             line="1822">Gets the [property@Map:view] property, which is the view this widget is mapping.</doc>
         <source-position filename="gtksourceview/gtksourcemap.h" line="51"/>
         <return-value transfer-ownership="none" nullable="1">
           <doc xml:space="preserve"
                filename="gtksourceview/gtksourcemap.c"
-               line="1816">a #GtkSourceView or %NULL.</doc>
+               line="1828">a #GtkSourceView or %NULL.</doc>
           <type name="View" c:type="GtkSourceView*"/>
         </return-value>
         <parameters>
           <instance-parameter name="map" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="gtksourceview/gtksourcemap.c"
-                 line="1812">a #GtkSourceMap.</doc>
+                 line="1824">a #GtkSourceMap.</doc>
             <type name="Map" c:type="GtkSourceMap*"/>
           </instance-parameter>
         </parameters>
@@ -10758,7 +10758,7 @@ When FontConfig is available, `GtkSourceMap` will try to use a bundled
               glib:set-property="view">
         <doc xml:space="preserve"
              filename="gtksourceview/gtksourcemap.c"
-             line="1773">Sets the view that @map will be doing the mapping to.</doc>
+             line="1785">Sets the view that @map will be doing the mapping to.</doc>
         <source-position filename="gtksourceview/gtksourcemap.h" line="48"/>
         <return-value transfer-ownership="none">
           <type name="none" c:type="void"/>
@@ -10767,13 +10767,13 @@ When FontConfig is available, `GtkSourceMap` will try to use a bundled
           <instance-parameter name="map" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="gtksourceview/gtksourcemap.c"
-                 line="1775">a #GtkSourceMap</doc>
+                 line="1787">a #GtkSourceMap</doc>
             <type name="Map" c:type="GtkSourceMap*"/>
           </instance-parameter>
           <parameter name="view" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="gtksourceview/gtksourcemap.c"
-                 line="1776">a #GtkSourceView</doc>
+                 line="1788">a #GtkSourceView</doc>
             <type name="View" c:type="GtkSourceView*"/>
           </parameter>
         </parameters>
@@ -18297,7 +18297,7 @@ the default font set in CSS.</doc>
       <constructor name="new" c:identifier="gtk_source_view_new">
         <doc xml:space="preserve"
              filename="gtksourceview/gtksourceview.c"
-             line="2958">Creates a new `GtkSourceView`.
+             line="3004">Creates a new `GtkSourceView`.
 
 By default, an empty [class@Buffer] will be lazily created and can be
 retrieved with [method@Gtk.TextView.get_buffer].
@@ -18309,7 +18309,7 @@ If you want to specify your own buffer, either override the
         <return-value transfer-ownership="none">
           <doc xml:space="preserve"
                filename="gtksourceview/gtksourceview.c"
-               line="2970">a new #GtkSourceView.</doc>
+               line="3016">a new #GtkSourceView.</doc>
           <type name="Gtk.Widget" c:type="GtkWidget*"/>
         </return-value>
       </constructor>
@@ -18317,21 +18317,21 @@ If you want to specify your own buffer, either override the
                    c:identifier="gtk_source_view_new_with_buffer">
         <doc xml:space="preserve"
              filename="gtksourceview/gtksourceview.c"
-             line="2978">Creates a new #GtkSourceView widget displaying the buffer @buffer.
+             line="3024">Creates a new #GtkSourceView widget displaying the buffer @buffer.
 
 One buffer can be shared among many widgets.</doc>
         <source-position filename="gtksourceview/gtksourceview.h" line="108"/>
         <return-value transfer-ownership="none">
           <doc xml:space="preserve"
                filename="gtksourceview/gtksourceview.c"
-               line="2986">a new #GtkSourceView.</doc>
+               line="3032">a new #GtkSourceView.</doc>
           <type name="Gtk.Widget" c:type="GtkWidget*"/>
         </return-value>
         <parameters>
           <parameter name="buffer" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="gtksourceview/gtksourceview.c"
-                 line="2980">a #GtkSourceBuffer.</doc>
+                 line="3026">a #GtkSourceBuffer.</doc>
             <type name="Buffer" c:type="GtkSourceBuffer*"/>
           </parameter>
         </parameters>
@@ -18390,7 +18390,7 @@ One buffer can be shared among many widgets.</doc>
       <virtual-method name="push_snippet" invoker="push_snippet">
         <doc xml:space="preserve"
              filename="gtksourceview/gtksourceview.c"
-             line="5666">Inserts a new snippet at @location
+             line="5713">Inserts a new snippet at @location
 
 If another snippet was already active, it will be paused and the new
 snippet will become active. Once the focus positions of @snippet have
@@ -18403,13 +18403,13 @@ been exhausted, editing will return to the previous snippet.</doc>
           <instance-parameter name="view" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="gtksourceview/gtksourceview.c"
-                 line="5668">a #GtkSourceView</doc>
+                 line="5715">a #GtkSourceView</doc>
             <type name="View" c:type="GtkSourceView*"/>
           </instance-parameter>
           <parameter name="snippet" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="gtksourceview/gtksourceview.c"
-                 line="5669">a #GtkSourceSnippet</doc>
+                 line="5716">a #GtkSourceSnippet</doc>
             <type name="Snippet" c:type="GtkSourceSnippet*"/>
           </parameter>
           <parameter name="location"
@@ -18418,7 +18418,7 @@ been exhausted, editing will return to the previous snippet.</doc>
                      allow-none="1">
             <doc xml:space="preserve"
                  filename="gtksourceview/gtksourceview.c"
-                 line="5670">a #GtkTextIter or %NULL for the cursor position</doc>
+                 line="5717">a #GtkTextIter or %NULL for the cursor position</doc>
             <type name="Gtk.TextIter" c:type="GtkTextIter*"/>
           </parameter>
         </parameters>
@@ -18440,7 +18440,7 @@ been exhausted, editing will return to the previous snippet.</doc>
               version="5.18">
         <doc xml:space="preserve"
              filename="gtksourceview/gtksourceview.c"
-             line="5542">Gets the [class@Annotations] associated with @view.
+             line="5589">Gets the [class@Annotations] associated with @view.
 
 The returned object is guaranteed to be the same for the lifetime of @view.
 Each [class@View] object has a different [class@Annotations].</doc>
@@ -18448,14 +18448,14 @@ Each [class@View] object has a different [class@Annotations].</doc>
         <return-value transfer-ownership="none">
           <doc xml:space="preserve"
                filename="gtksourceview/gtksourceview.c"
-               line="5551">the #GtkSourceAnnotations associated with @view.</doc>
+               line="5598">the #GtkSourceAnnotations associated with @view.</doc>
           <type name="Annotations" c:type="GtkSourceAnnotations*"/>
         </return-value>
         <parameters>
           <instance-parameter name="view" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="gtksourceview/gtksourceview.c"
-                 line="5544">a #GtkSourceView.</doc>
+                 line="5591">a #GtkSourceView.</doc>
             <type name="View" c:type="GtkSourceView*"/>
           </instance-parameter>
         </parameters>
@@ -18465,19 +18465,19 @@ Each [class@View] object has a different [class@Annotations].</doc>
               glib:get-property="auto-indent">
         <doc xml:space="preserve"
              filename="gtksourceview/gtksourceview.c"
-             line="4539">Returns whether auto-indentation of text is enabled.</doc>
+             line="4585">Returns whether auto-indentation of text is enabled.</doc>
         <source-position filename="gtksourceview/gtksourceview.h" line="128"/>
         <return-value transfer-ownership="none">
           <doc xml:space="preserve"
                filename="gtksourceview/gtksourceview.c"
-               line="4545">%TRUE if auto indentation is enabled.</doc>
+               line="4591">%TRUE if auto indentation is enabled.</doc>
           <type name="gboolean" c:type="gboolean"/>
         </return-value>
         <parameters>
           <instance-parameter name="view" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="gtksourceview/gtksourceview.c"
-                 line="4541">a #GtkSourceView.</doc>
+                 line="4587">a #GtkSourceView.</doc>
             <type name="View" c:type="GtkSourceView*"/>
           </instance-parameter>
         </parameters>
@@ -18487,13 +18487,13 @@ Each [class@View] object has a different [class@Annotations].</doc>
               glib:get-property="background-pattern">
         <doc xml:space="preserve"
              filename="gtksourceview/gtksourceview.c"
-             line="5502">Returns the #GtkSourceBackgroundPatternType specifying if and how
+             line="5549">Returns the #GtkSourceBackgroundPatternType specifying if and how
 the background pattern should be displayed for this @view.</doc>
         <source-position filename="gtksourceview/gtksourceview.h" line="210"/>
         <return-value transfer-ownership="none">
           <doc xml:space="preserve"
                filename="gtksourceview/gtksourceview.c"
-               line="5509">the #GtkSourceBackgroundPatternType.</doc>
+               line="5556">the #GtkSourceBackgroundPatternType.</doc>
           <type name="BackgroundPatternType"
                 c:type="GtkSourceBackgroundPatternType"/>
         </return-value>
@@ -18501,7 +18501,7 @@ the background pattern should be displayed for this @view.</doc>
           <instance-parameter name="view" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="gtksourceview/gtksourceview.c"
-                 line="5504">a #GtkSourceView</doc>
+                 line="5551">a #GtkSourceView</doc>
             <type name="View" c:type="GtkSourceView*"/>
           </instance-parameter>
         </parameters>
@@ -18511,7 +18511,7 @@ the background pattern should be displayed for this @view.</doc>
               glib:get-property="completion">
         <doc xml:space="preserve"
              filename="gtksourceview/gtksourceview.c"
-             line="5296">Gets the [class@Completion] associated with @view.
+             line="5343">Gets the [class@Completion] associated with @view.
 
 The returned object is guaranteed to be the same for the lifetime of @view.
 Each `GtkSourceView` object has a different [class@Completion].</doc>
@@ -18519,14 +18519,14 @@ Each `GtkSourceView` object has a different [class@Completion].</doc>
         <return-value transfer-ownership="none">
           <doc xml:space="preserve"
                filename="gtksourceview/gtksourceview.c"
-               line="5305">the #GtkSourceCompletion associated with @view.</doc>
+               line="5352">the #GtkSourceCompletion associated with @view.</doc>
           <type name="Completion" c:type="GtkSourceCompletion*"/>
         </return-value>
         <parameters>
           <instance-parameter name="view" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="gtksourceview/gtksourceview.c"
-                 line="5298">a #GtkSourceView.</doc>
+                 line="5345">a #GtkSourceView.</doc>
             <type name="View" c:type="GtkSourceView*"/>
           </instance-parameter>
         </parameters>
@@ -18536,7 +18536,7 @@ Each `GtkSourceView` object has a different [class@Completion].</doc>
               glib:get-property="enable-snippets">
         <doc xml:space="preserve"
              filename="gtksourceview/gtksourceview.c"
-             line="5720">Gets the [property@View:enable-snippets] property.
+             line="5767">Gets the [property@View:enable-snippets] property.
 
 If %TRUE, matching snippets found in the [class@SnippetManager]
 may be expanded when the user presses Tab after a word in the [class@View].</doc>
@@ -18544,14 +18544,14 @@ may be expanded when the user presses Tab after a word in the [class@View].</doc
         <return-value transfer-ownership="none">
           <doc xml:space="preserve"
                filename="gtksourceview/gtksourceview.c"
-               line="5729">%TRUE if enabled</doc>
+               line="5776">%TRUE if enabled</doc>
           <type name="gboolean" c:type="gboolean"/>
         </return-value>
         <parameters>
           <instance-parameter name="view" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="gtksourceview/gtksourceview.c"
-                 line="5722">a #GtkSourceView</doc>
+                 line="5769">a #GtkSourceView</doc>
             <type name="View" c:type="GtkSourceView*"/>
           </instance-parameter>
         </parameters>
@@ -18559,7 +18559,7 @@ may be expanded when the user presses Tab after a word in the [class@View].</doc
       <method name="get_gutter" c:identifier="gtk_source_view_get_gutter">
         <doc xml:space="preserve"
              filename="gtksourceview/gtksourceview.c"
-             line="5348">Returns the [class@Gutter] object associated with @window_type for @view.
+             line="5395">Returns the [class@Gutter] object associated with @window_type for @view.
 
 Only %GTK_TEXT_WINDOW_LEFT and %GTK_TEXT_WINDOW_RIGHT are supported,
 respectively corresponding to the left and right gutter. The line numbers
@@ -18568,20 +18568,20 @@ and mark category icons are rendered in the left gutter.</doc>
         <return-value transfer-ownership="none">
           <doc xml:space="preserve"
                filename="gtksourceview/gtksourceview.c"
-               line="5359">the #GtkSourceGutter.</doc>
+               line="5406">the #GtkSourceGutter.</doc>
           <type name="Gutter" c:type="GtkSourceGutter*"/>
         </return-value>
         <parameters>
           <instance-parameter name="view" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="gtksourceview/gtksourceview.c"
-                 line="5350">a #GtkSourceView.</doc>
+                 line="5397">a #GtkSourceView.</doc>
             <type name="View" c:type="GtkSourceView*"/>
           </instance-parameter>
           <parameter name="window_type" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="gtksourceview/gtksourceview.c"
-                 line="5351">the gutter window type.</doc>
+                 line="5398">the gutter window type.</doc>
             <type name="Gtk.TextWindowType" c:type="GtkTextWindowType"/>
           </parameter>
         </parameters>
@@ -18591,19 +18591,19 @@ and mark category icons are rendered in the left gutter.</doc>
               glib:get-property="highlight-current-line">
         <doc xml:space="preserve"
              filename="gtksourceview/gtksourceview.c"
-             line="4739">Returns whether the current line is highlighted.</doc>
+             line="4786">Returns whether the current line is highlighted.</doc>
         <source-position filename="gtksourceview/gtksourceview.h" line="151"/>
         <return-value transfer-ownership="none">
           <doc xml:space="preserve"
                filename="gtksourceview/gtksourceview.c"
-               line="4745">%TRUE if the current line is highlighted.</doc>
+               line="4792">%TRUE if the current line is highlighted.</doc>
           <type name="gboolean" c:type="gboolean"/>
         </return-value>
         <parameters>
           <instance-parameter name="view" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="gtksourceview/gtksourceview.c"
-                 line="4741">a #GtkSourceView.</doc>
+                 line="4788">a #GtkSourceView.</doc>
             <type name="View" c:type="GtkSourceView*"/>
           </instance-parameter>
         </parameters>
@@ -18611,7 +18611,7 @@ and mark category icons are rendered in the left gutter.</doc>
       <method name="get_hover" c:identifier="gtk_source_view_get_hover">
         <doc xml:space="preserve"
              filename="gtksourceview/gtksourceview.c"
-             line="5322">Gets the [class@Hover] associated with @view.
+             line="5369">Gets the [class@Hover] associated with @view.
 
 The returned object is guaranteed to be the same for the lifetime of @view.
 Each [class@View] object has a different [class@Hover].</doc>
@@ -18619,14 +18619,14 @@ Each [class@View] object has a different [class@Hover].</doc>
         <return-value transfer-ownership="none">
           <doc xml:space="preserve"
                filename="gtksourceview/gtksourceview.c"
-               line="5331">a #GtkSourceHover associated with @view.</doc>
+               line="5378">a #GtkSourceHover associated with @view.</doc>
           <type name="Hover" c:type="GtkSourceHover*"/>
         </return-value>
         <parameters>
           <instance-parameter name="view" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="gtksourceview/gtksourceview.c"
-                 line="5324">a #GtkSourceView.</doc>
+                 line="5371">a #GtkSourceView.</doc>
             <type name="View" c:type="GtkSourceView*"/>
           </instance-parameter>
         </parameters>
@@ -18636,20 +18636,20 @@ Each [class@View] object has a different [class@Hover].</doc>
               glib:get-property="indent-on-tab">
         <doc xml:space="preserve"
              filename="gtksourceview/gtksourceview.c"
-             line="4634">Returns whether when the tab key is pressed the current selection
+             line="4680">Returns whether when the tab key is pressed the current selection
 should get indented instead of replaced with the `\t` character.</doc>
         <source-position filename="gtksourceview/gtksourceview.h" line="138"/>
         <return-value transfer-ownership="none">
           <doc xml:space="preserve"
                filename="gtksourceview/gtksourceview.c"
-               line="4641">%TRUE if the selection is indented when tab is pressed.</doc>
+               line="4687">%TRUE if the selection is indented when tab is pressed.</doc>
           <type name="gboolean" c:type="gboolean"/>
         </return-value>
         <parameters>
           <instance-parameter name="view" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="gtksourceview/gtksourceview.c"
-                 line="4636">a #GtkSourceView.</doc>
+                 line="4682">a #GtkSourceView.</doc>
             <type name="View" c:type="GtkSourceView*"/>
           </instance-parameter>
         </parameters>
@@ -18659,21 +18659,21 @@ should get indented instead of replaced with the `\t` character.</doc>
               glib:get-property="indent-width">
         <doc xml:space="preserve"
              filename="gtksourceview/gtksourceview.c"
-             line="3270">Returns the number of spaces to use for each step of indent.
+             line="3316">Returns the number of spaces to use for each step of indent.
 
 See [method@View.set_indent_width] for details.</doc>
         <source-position filename="gtksourceview/gtksourceview.h" line="123"/>
         <return-value transfer-ownership="none">
           <doc xml:space="preserve"
                filename="gtksourceview/gtksourceview.c"
-               line="3278">indent width.</doc>
+               line="3324">indent width.</doc>
           <type name="gint" c:type="gint"/>
         </return-value>
         <parameters>
           <instance-parameter name="view" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="gtksourceview/gtksourceview.c"
-                 line="3272">a #GtkSourceView.</doc>
+                 line="3318">a #GtkSourceView.</doc>
             <type name="View" c:type="GtkSourceView*"/>
           </instance-parameter>
         </parameters>
@@ -18683,19 +18683,19 @@ See [method@View.set_indent_width] for details.</doc>
               glib:get-property="indenter">
         <doc xml:space="preserve"
              filename="gtksourceview/gtksourceview.c"
-             line="5771">Gets the [property@View:indenter] property.</doc>
+             line="5818">Gets the [property@View:indenter] property.</doc>
         <source-position filename="gtksourceview/gtksourceview.h" line="199"/>
         <return-value transfer-ownership="none" nullable="1">
           <doc xml:space="preserve"
                filename="gtksourceview/gtksourceview.c"
-               line="5777">a #GtkSourceIndenter or %NULL</doc>
+               line="5824">a #GtkSourceIndenter or %NULL</doc>
           <type name="Indenter" c:type="GtkSourceIndenter*"/>
         </return-value>
         <parameters>
           <instance-parameter name="view" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="gtksourceview/gtksourceview.c"
-                 line="5773">a #GtkSourceView</doc>
+                 line="5820">a #GtkSourceView</doc>
             <type name="View" c:type="GtkSourceView*"/>
           </instance-parameter>
         </parameters>
@@ -18705,20 +18705,20 @@ See [method@View.set_indent_width] for details.</doc>
               glib:get-property="insert-spaces-instead-of-tabs">
         <doc xml:space="preserve"
              filename="gtksourceview/gtksourceview.c"
-             line="4587">Returns whether when inserting a tabulator character it should
+             line="4633">Returns whether when inserting a tabulator character it should
 be replaced by a group of space characters.</doc>
         <source-position filename="gtksourceview/gtksourceview.h" line="133"/>
         <return-value transfer-ownership="none">
           <doc xml:space="preserve"
                filename="gtksourceview/gtksourceview.c"
-               line="4594">%TRUE if spaces are inserted instead of tabs.</doc>
+               line="4640">%TRUE if spaces are inserted instead of tabs.</doc>
           <type name="gboolean" c:type="gboolean"/>
         </return-value>
         <parameters>
           <instance-parameter name="view" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="gtksourceview/gtksourceview.c"
-                 line="4589">a #GtkSourceView.</doc>
+                 line="4635">a #GtkSourceView.</doc>
             <type name="View" c:type="GtkSourceView*"/>
           </instance-parameter>
         </parameters>
@@ -18727,12 +18727,12 @@ be replaced by a group of space characters.</doc>
               c:identifier="gtk_source_view_get_mark_attributes">
         <doc xml:space="preserve"
              filename="gtksourceview/gtksourceview.c"
-             line="5438">Gets attributes and priority for the @category.</doc>
+             line="5485">Gets attributes and priority for the @category.</doc>
         <source-position filename="gtksourceview/gtksourceview.h" line="173"/>
         <return-value transfer-ownership="none">
           <doc xml:space="preserve"
                filename="gtksourceview/gtksourceview.c"
-               line="5446">#GtkSourceMarkAttributes for the @category.
+               line="5493">#GtkSourceMarkAttributes for the @category.
 The object belongs to @view, so it must not be unreffed.</doc>
           <type name="MarkAttributes" c:type="GtkSourceMarkAttributes*"/>
         </return-value>
@@ -18740,19 +18740,19 @@ The object belongs to @view, so it must not be unreffed.</doc>
           <instance-parameter name="view" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="gtksourceview/gtksourceview.c"
-                 line="5440">a #GtkSourceView.</doc>
+                 line="5487">a #GtkSourceView.</doc>
             <type name="View" c:type="GtkSourceView*"/>
           </instance-parameter>
           <parameter name="category" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="gtksourceview/gtksourceview.c"
-                 line="5441">the category.</doc>
+                 line="5488">the category.</doc>
             <type name="utf8" c:type="const gchar*"/>
           </parameter>
           <parameter name="priority" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="gtksourceview/gtksourceview.c"
-                 line="5442">place where priority of the category will be stored.</doc>
+                 line="5489">place where priority of the category will be stored.</doc>
             <type name="gint" c:type="gint*"/>
           </parameter>
         </parameters>
@@ -18762,19 +18762,19 @@ The object belongs to @view, so it must not be unreffed.</doc>
               glib:get-property="right-margin-position">
         <doc xml:space="preserve"
              filename="gtksourceview/gtksourceview.c"
-             line="4831">Gets the position of the right margin in the given @view.</doc>
+             line="4878">Gets the position of the right margin in the given @view.</doc>
         <source-position filename="gtksourceview/gtksourceview.h" line="161"/>
         <return-value transfer-ownership="none">
           <doc xml:space="preserve"
                filename="gtksourceview/gtksourceview.c"
-               line="4837">the position of the right margin.</doc>
+               line="4884">the position of the right margin.</doc>
           <type name="guint" c:type="guint"/>
         </return-value>
         <parameters>
           <instance-parameter name="view" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="gtksourceview/gtksourceview.c"
-                 line="4833">a #GtkSourceView.</doc>
+                 line="4880">a #GtkSourceView.</doc>
             <type name="View" c:type="GtkSourceView*"/>
           </instance-parameter>
         </parameters>
@@ -18784,19 +18784,19 @@ The object belongs to @view, so it must not be unreffed.</doc>
               glib:get-property="show-line-marks">
         <doc xml:space="preserve"
              filename="gtksourceview/gtksourceview.c"
-             line="3064">Returns whether line marks are displayed beside the text.</doc>
+             line="3110">Returns whether line marks are displayed beside the text.</doc>
         <source-position filename="gtksourceview/gtksourceview.h" line="166"/>
         <return-value transfer-ownership="none">
           <doc xml:space="preserve"
                filename="gtksourceview/gtksourceview.c"
-               line="3070">%TRUE if the line marks are displayed.</doc>
+               line="3116">%TRUE if the line marks are displayed.</doc>
           <type name="gboolean" c:type="gboolean"/>
         </return-value>
         <parameters>
           <instance-parameter name="view" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="gtksourceview/gtksourceview.c"
-                 line="3066">a #GtkSourceView.</doc>
+                 line="3112">a #GtkSourceView.</doc>
             <type name="View" c:type="GtkSourceView*"/>
           </instance-parameter>
         </parameters>
@@ -18806,19 +18806,19 @@ The object belongs to @view, so it must not be unreffed.</doc>
               glib:get-property="show-line-numbers">
         <doc xml:space="preserve"
              filename="gtksourceview/gtksourceview.c"
-             line="2998">Returns whether line numbers are displayed beside the text.</doc>
+             line="3044">Returns whether line numbers are displayed beside the text.</doc>
         <source-position filename="gtksourceview/gtksourceview.h" line="113"/>
         <return-value transfer-ownership="none">
           <doc xml:space="preserve"
                filename="gtksourceview/gtksourceview.c"
-               line="3004">%TRUE if the line numbers are displayed.</doc>
+               line="3050">%TRUE if the line numbers are displayed.</doc>
           <type name="gboolean" c:type="gboolean"/>
         </return-value>
         <parameters>
           <instance-parameter name="view" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="gtksourceview/gtksourceview.c"
-                 line="3000">a #GtkSourceView.</doc>
+                 line="3046">a #GtkSourceView.</doc>
             <type name="View" c:type="GtkSourceView*"/>
           </instance-parameter>
         </parameters>
@@ -18828,19 +18828,19 @@ The object belongs to @view, so it must not be unreffed.</doc>
               glib:get-property="show-right-margin">
         <doc xml:space="preserve"
              filename="gtksourceview/gtksourceview.c"
-             line="4785">Returns whether a right margin is displayed.</doc>
+             line="4832">Returns whether a right margin is displayed.</doc>
         <source-position filename="gtksourceview/gtksourceview.h" line="156"/>
         <return-value transfer-ownership="none">
           <doc xml:space="preserve"
                filename="gtksourceview/gtksourceview.c"
-               line="4791">%TRUE if the right margin is shown.</doc>
+               line="4838">%TRUE if the right margin is shown.</doc>
           <type name="gboolean" c:type="gboolean"/>
         </return-value>
         <parameters>
           <instance-parameter name="view" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="gtksourceview/gtksourceview.c"
-                 line="4787">a #GtkSourceView.</doc>
+                 line="4834">a #GtkSourceView.</doc>
             <type name="View" c:type="GtkSourceView*"/>
           </instance-parameter>
         </parameters>
@@ -18850,20 +18850,20 @@ The object belongs to @view, so it must not be unreffed.</doc>
               glib:get-property="smart-backspace">
         <doc xml:space="preserve"
              filename="gtksourceview/gtksourceview.c"
-             line="4903">Returns %TRUE if pressing the Backspace key will try to delete spaces
+             line="4950">Returns %TRUE if pressing the Backspace key will try to delete spaces
 up to the previous tab stop.</doc>
         <source-position filename="gtksourceview/gtksourceview.h" line="180"/>
         <return-value transfer-ownership="none">
           <doc xml:space="preserve"
                filename="gtksourceview/gtksourceview.c"
-               line="4910">%TRUE if smart Backspace handling is enabled.</doc>
+               line="4957">%TRUE if smart Backspace handling is enabled.</doc>
           <type name="gboolean" c:type="gboolean"/>
         </return-value>
         <parameters>
           <instance-parameter name="view" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="gtksourceview/gtksourceview.c"
-                 line="4905">a #GtkSourceView.</doc>
+                 line="4952">a #GtkSourceView.</doc>
             <type name="View" c:type="GtkSourceView*"/>
           </instance-parameter>
         </parameters>
@@ -18873,20 +18873,20 @@ up to the previous tab stop.</doc>
               glib:get-property="smart-home-end">
         <doc xml:space="preserve"
              filename="gtksourceview/gtksourceview.c"
-             line="4946">Returns a [enum@SmartHomeEndType] end value specifying
+             line="4993">Returns a [enum@SmartHomeEndType] end value specifying
 how the cursor will move when HOME and END keys are pressed.</doc>
         <source-position filename="gtksourceview/gtksourceview.h" line="185"/>
         <return-value transfer-ownership="none">
           <doc xml:space="preserve"
                filename="gtksourceview/gtksourceview.c"
-               line="4953">a #GtkSourceSmartHomeEndType value.</doc>
+               line="5000">a #GtkSourceSmartHomeEndType value.</doc>
           <type name="SmartHomeEndType" c:type="GtkSourceSmartHomeEndType"/>
         </return-value>
         <parameters>
           <instance-parameter name="view" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="gtksourceview/gtksourceview.c"
-                 line="4948">a #GtkSourceView.</doc>
+                 line="4995">a #GtkSourceView.</doc>
             <type name="View" c:type="GtkSourceView*"/>
           </instance-parameter>
         </parameters>
@@ -18896,7 +18896,7 @@ how the cursor will move when HOME and END keys are pressed.</doc>
               glib:get-property="space-drawer">
         <doc xml:space="preserve"
              filename="gtksourceview/gtksourceview.c"
-             line="5521">Gets the [class@SpaceDrawer] associated with @view.
+             line="5568">Gets the [class@SpaceDrawer] associated with @view.
 
 The returned object is guaranteed to be the same for the lifetime of @view.
 Each [class@View] object has a different [class@SpaceDrawer].</doc>
@@ -18904,14 +18904,14 @@ Each [class@View] object has a different [class@SpaceDrawer].</doc>
         <return-value transfer-ownership="none">
           <doc xml:space="preserve"
                filename="gtksourceview/gtksourceview.c"
-               line="5530">the #GtkSourceSpaceDrawer associated with @view.</doc>
+               line="5577">the #GtkSourceSpaceDrawer associated with @view.</doc>
           <type name="SpaceDrawer" c:type="GtkSourceSpaceDrawer*"/>
         </return-value>
         <parameters>
           <instance-parameter name="view" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="gtksourceview/gtksourceview.c"
-                 line="5523">a #GtkSourceView.</doc>
+                 line="5570">a #GtkSourceView.</doc>
             <type name="View" c:type="GtkSourceView*"/>
           </instance-parameter>
         </parameters>
@@ -18921,19 +18921,19 @@ Each [class@View] object has a different [class@SpaceDrawer].</doc>
               glib:get-property="tab-width">
         <doc xml:space="preserve"
              filename="gtksourceview/gtksourceview.c"
-             line="3207">Returns the width of tabulation in characters.</doc>
+             line="3253">Returns the width of tabulation in characters.</doc>
         <source-position filename="gtksourceview/gtksourceview.h" line="118"/>
         <return-value transfer-ownership="none">
           <doc xml:space="preserve"
                filename="gtksourceview/gtksourceview.c"
-               line="3213">width of tab.</doc>
+               line="3259">width of tab.</doc>
           <type name="guint" c:type="guint"/>
         </return-value>
         <parameters>
           <instance-parameter name="view" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="gtksourceview/gtksourceview.c"
-                 line="3209">a #GtkSourceView.</doc>
+                 line="3255">a #GtkSourceView.</doc>
             <type name="View" c:type="GtkSourceView*"/>
           </instance-parameter>
         </parameters>
@@ -18942,26 +18942,26 @@ Each [class@View] object has a different [class@SpaceDrawer].</doc>
               c:identifier="gtk_source_view_get_visual_column">
         <doc xml:space="preserve"
              filename="gtksourceview/gtksourceview.c"
-             line="4965">Determines the visual column at @iter taking into consideration the
+             line="5012">Determines the visual column at @iter taking into consideration the
 [property@View:tab-width] of @view.</doc>
         <source-position filename="gtksourceview/gtksourceview.h" line="192"/>
         <return-value transfer-ownership="none">
           <doc xml:space="preserve"
                filename="gtksourceview/gtksourceview.c"
-               line="4973">the visual column at @iter.</doc>
+               line="5020">the visual column at @iter.</doc>
           <type name="guint" c:type="guint"/>
         </return-value>
         <parameters>
           <instance-parameter name="view" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="gtksourceview/gtksourceview.c"
-                 line="4967">a #GtkSourceView.</doc>
+                 line="5014">a #GtkSourceView.</doc>
             <type name="View" c:type="GtkSourceView*"/>
           </instance-parameter>
           <parameter name="iter" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="gtksourceview/gtksourceview.c"
-                 line="4968">a position in @view.</doc>
+                 line="5015">a position in @view.</doc>
             <type name="Gtk.TextIter" c:type="const GtkTextIter*"/>
           </parameter>
         </parameters>
@@ -18969,7 +18969,7 @@ Each [class@View] object has a different [class@SpaceDrawer].</doc>
       <method name="indent_lines" c:identifier="gtk_source_view_indent_lines">
         <doc xml:space="preserve"
              filename="gtksourceview/gtksourceview.c"
-             line="3323">Inserts one indentation level at the beginning of the specified lines. The
+             line="3369">Inserts one indentation level at the beginning of the specified lines. The
 empty lines are not indented.</doc>
         <source-position filename="gtksourceview/gtksourceview.h" line="140"/>
         <return-value transfer-ownership="none">
@@ -18979,19 +18979,19 @@ empty lines are not indented.</doc>
           <instance-parameter name="view" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="gtksourceview/gtksourceview.c"
-                 line="3325">a #GtkSourceView.</doc>
+                 line="3371">a #GtkSourceView.</doc>
             <type name="View" c:type="GtkSourceView*"/>
           </instance-parameter>
           <parameter name="start" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="gtksourceview/gtksourceview.c"
-                 line="3326">#GtkTextIter of the first line to indent</doc>
+                 line="3372">#GtkTextIter of the first line to indent</doc>
             <type name="Gtk.TextIter" c:type="GtkTextIter*"/>
           </parameter>
           <parameter name="end" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="gtksourceview/gtksourceview.c"
-                 line="3327">#GtkTextIter of the last line to indent</doc>
+                 line="3373">#GtkTextIter of the last line to indent</doc>
             <type name="Gtk.TextIter" c:type="GtkTextIter*"/>
           </parameter>
         </parameters>
@@ -18999,7 +18999,7 @@ empty lines are not indented.</doc>
       <method name="push_snippet" c:identifier="gtk_source_view_push_snippet">
         <doc xml:space="preserve"
              filename="gtksourceview/gtksourceview.c"
-             line="5666">Inserts a new snippet at @location
+             line="5713">Inserts a new snippet at @location
 
 If another snippet was already active, it will be paused and the new
 snippet will become active. Once the focus positions of @snippet have
@@ -19012,13 +19012,13 @@ been exhausted, editing will return to the previous snippet.</doc>
           <instance-parameter name="view" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="gtksourceview/gtksourceview.c"
-                 line="5668">a #GtkSourceView</doc>
+                 line="5715">a #GtkSourceView</doc>
             <type name="View" c:type="GtkSourceView*"/>
           </instance-parameter>
           <parameter name="snippet" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="gtksourceview/gtksourceview.c"
-                 line="5669">a #GtkSourceSnippet</doc>
+                 line="5716">a #GtkSourceSnippet</doc>
             <type name="Snippet" c:type="GtkSourceSnippet*"/>
           </parameter>
           <parameter name="location"
@@ -19027,7 +19027,7 @@ been exhausted, editing will return to the previous snippet.</doc>
                      allow-none="1">
             <doc xml:space="preserve"
                  filename="gtksourceview/gtksourceview.c"
-                 line="5670">a #GtkTextIter or %NULL for the cursor position</doc>
+                 line="5717">a #GtkTextIter or %NULL for the cursor position</doc>
             <type name="Gtk.TextIter" c:type="GtkTextIter*"/>
           </parameter>
         </parameters>
@@ -19037,7 +19037,7 @@ been exhausted, editing will return to the previous snippet.</doc>
               glib:set-property="auto-indent">
         <doc xml:space="preserve"
              filename="gtksourceview/gtksourceview.c"
-             line="4557">If %TRUE auto-indentation of text is enabled.
+             line="4603">If %TRUE auto-indentation of text is enabled.
 
 When Enter is pressed to create a new line, the auto-indentation inserts the
 same indentation as the previous line. This is **not** a
@@ -19051,13 +19051,13 @@ on the context.</doc>
           <instance-parameter name="view" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="gtksourceview/gtksourceview.c"
-                 line="4559">a #GtkSourceView.</doc>
+                 line="4605">a #GtkSourceView.</doc>
             <type name="View" c:type="GtkSourceView*"/>
           </instance-parameter>
           <parameter name="enable" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="gtksourceview/gtksourceview.c"
-                 line="4560">whether to enable auto indentation.</doc>
+                 line="4606">whether to enable auto indentation.</doc>
             <type name="gboolean" c:type="gboolean"/>
           </parameter>
         </parameters>
@@ -19067,7 +19067,7 @@ on the context.</doc>
               glib:set-property="background-pattern">
         <doc xml:space="preserve"
              filename="gtksourceview/gtksourceview.c"
-             line="5476">Set if and how the background pattern should be displayed.</doc>
+             line="5523">Set if and how the background pattern should be displayed.</doc>
         <source-position filename="gtksourceview/gtksourceview.h" line="207"/>
         <return-value transfer-ownership="none">
           <type name="none" c:type="void"/>
@@ -19076,13 +19076,13 @@ on the context.</doc>
           <instance-parameter name="view" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="gtksourceview/gtksourceview.c"
-                 line="5478">a #GtkSourceView.</doc>
+                 line="5525">a #GtkSourceView.</doc>
             <type name="View" c:type="GtkSourceView*"/>
           </instance-parameter>
           <parameter name="background_pattern" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="gtksourceview/gtksourceview.c"
-                 line="5479">the #GtkSourceBackgroundPatternType.</doc>
+                 line="5526">the #GtkSourceBackgroundPatternType.</doc>
             <type name="BackgroundPatternType"
                   c:type="GtkSourceBackgroundPatternType"/>
           </parameter>
@@ -19093,7 +19093,7 @@ on the context.</doc>
               glib:set-property="enable-snippets">
         <doc xml:space="preserve"
              filename="gtksourceview/gtksourceview.c"
-             line="5741">Sets the [property@View:enable-snippets] property.
+             line="5788">Sets the [property@View:enable-snippets] property.
 
 If @enable_snippets is %TRUE, matching snippets found in the
 [class@SnippetManager] may be expanded when the user presses
@@ -19106,13 +19106,13 @@ Tab after a word in the [class@View].</doc>
           <instance-parameter name="view" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="gtksourceview/gtksourceview.c"
-                 line="5743">a #GtkSourceView</doc>
+                 line="5790">a #GtkSourceView</doc>
             <type name="View" c:type="GtkSourceView*"/>
           </instance-parameter>
           <parameter name="enable_snippets" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="gtksourceview/gtksourceview.c"
-                 line="5744">if snippets should be enabled</doc>
+                 line="5791">if snippets should be enabled</doc>
             <type name="gboolean" c:type="gboolean"/>
           </parameter>
         </parameters>
@@ -19122,7 +19122,7 @@ Tab after a word in the [class@View].</doc>
               glib:set-property="highlight-current-line">
         <doc xml:space="preserve"
              filename="gtksourceview/gtksourceview.c"
-             line="4757">If @highlight is %TRUE the current line will be highlighted.</doc>
+             line="4804">If @highlight is %TRUE the current line will be highlighted.</doc>
         <source-position filename="gtksourceview/gtksourceview.h" line="148"/>
         <return-value transfer-ownership="none">
           <type name="none" c:type="void"/>
@@ -19131,13 +19131,13 @@ Tab after a word in the [class@View].</doc>
           <instance-parameter name="view" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="gtksourceview/gtksourceview.c"
-                 line="4759">a #GtkSourceView.</doc>
+                 line="4806">a #GtkSourceView.</doc>
             <type name="View" c:type="GtkSourceView*"/>
           </instance-parameter>
           <parameter name="highlight" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="gtksourceview/gtksourceview.c"
-                 line="4760">whether to highlight the current line.</doc>
+                 line="4807">whether to highlight the current line.</doc>
             <type name="gboolean" c:type="gboolean"/>
           </parameter>
         </parameters>
@@ -19147,7 +19147,7 @@ Tab after a word in the [class@View].</doc>
               glib:set-property="indent-on-tab">
         <doc xml:space="preserve"
              filename="gtksourceview/gtksourceview.c"
-             line="4653">If %TRUE, when the tab key is pressed when several lines are selected, the
+             line="4699">If %TRUE, when the tab key is pressed when several lines are selected, the
 selected lines are indented of one level instead of being replaced with a `\t`
 character. Shift+Tab unindents the selection.
 
@@ -19164,13 +19164,13 @@ the selection with a normal `\t` character.</doc>
           <instance-parameter name="view" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="gtksourceview/gtksourceview.c"
-                 line="4655">a #GtkSourceView.</doc>
+                 line="4701">a #GtkSourceView.</doc>
             <type name="View" c:type="GtkSourceView*"/>
           </instance-parameter>
           <parameter name="enable" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="gtksourceview/gtksourceview.c"
-                 line="4656">whether to indent a block when tab is pressed.</doc>
+                 line="4702">whether to indent a block when tab is pressed.</doc>
             <type name="gboolean" c:type="gboolean"/>
           </parameter>
         </parameters>
@@ -19180,7 +19180,7 @@ the selection with a normal `\t` character.</doc>
               glib:set-property="indent-width">
         <doc xml:space="preserve"
              filename="gtksourceview/gtksourceview.c"
-             line="3225">Sets the number of spaces to use for each step of indent when the tab key is
+             line="3271">Sets the number of spaces to use for each step of indent when the tab key is
 pressed.
 
 If @width is -1, the value of the [property@View:tab-width] property
@@ -19210,13 +19210,13 @@ drawing!).</doc>
           <instance-parameter name="view" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="gtksourceview/gtksourceview.c"
-                 line="3227">a #GtkSourceView.</doc>
+                 line="3273">a #GtkSourceView.</doc>
             <type name="View" c:type="GtkSourceView*"/>
           </instance-parameter>
           <parameter name="width" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="gtksourceview/gtksourceview.c"
-                 line="3228">indent width in characters.</doc>
+                 line="3274">indent width in characters.</doc>
             <type name="gint" c:type="gint"/>
           </parameter>
         </parameters>
@@ -19226,7 +19226,7 @@ drawing!).</doc>
               glib:set-property="indenter">
         <doc xml:space="preserve"
              filename="gtksourceview/gtksourceview.c"
-             line="5789">Sets the indenter for @view to @indenter.
+             line="5836">Sets the indenter for @view to @indenter.
 
 Note that the indenter will not be used unless #GtkSourceView:auto-indent
 has been set to %TRUE.</doc>
@@ -19238,7 +19238,7 @@ has been set to %TRUE.</doc>
           <instance-parameter name="view" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="gtksourceview/gtksourceview.c"
-                 line="5791">a #GtkSourceView</doc>
+                 line="5838">a #GtkSourceView</doc>
             <type name="View" c:type="GtkSourceView*"/>
           </instance-parameter>
           <parameter name="indenter"
@@ -19247,7 +19247,7 @@ has been set to %TRUE.</doc>
                      allow-none="1">
             <doc xml:space="preserve"
                  filename="gtksourceview/gtksourceview.c"
-                 line="5792">a #GtkSourceIndenter or %NULL</doc>
+                 line="5839">a #GtkSourceIndenter or %NULL</doc>
             <type name="Indenter" c:type="GtkSourceIndenter*"/>
           </parameter>
         </parameters>
@@ -19257,7 +19257,7 @@ has been set to %TRUE.</doc>
               glib:set-property="insert-spaces-instead-of-tabs">
         <doc xml:space="preserve"
              filename="gtksourceview/gtksourceview.c"
-             line="4606">If %TRUE a tab key pressed is replaced by a group of space characters.
+             line="4652">If %TRUE a tab key pressed is replaced by a group of space characters.
 
 Of course it is still possible to insert a real `\t` programmatically with the
 [class@Gtk.TextBuffer] API.</doc>
@@ -19269,13 +19269,13 @@ Of course it is still possible to insert a real `\t` programmatically with the
           <instance-parameter name="view" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="gtksourceview/gtksourceview.c"
-                 line="4608">a #GtkSourceView.</doc>
+                 line="4654">a #GtkSourceView.</doc>
             <type name="View" c:type="GtkSourceView*"/>
           </instance-parameter>
           <parameter name="enable" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="gtksourceview/gtksourceview.c"
-                 line="4609">whether to insert spaces instead of tabs.</doc>
+                 line="4655">whether to insert spaces instead of tabs.</doc>
             <type name="gboolean" c:type="gboolean"/>
           </parameter>
         </parameters>
@@ -19284,7 +19284,7 @@ Of course it is still possible to insert a real `\t` programmatically with the
               c:identifier="gtk_source_view_set_mark_attributes">
         <doc xml:space="preserve"
              filename="gtksourceview/gtksourceview.c"
-             line="5409">Sets attributes and priority for the @category.</doc>
+             line="5456">Sets attributes and priority for the @category.</doc>
         <source-position filename="gtksourceview/gtksourceview.h" line="168"/>
         <return-value transfer-ownership="none">
           <type name="none" c:type="void"/>
@@ -19293,25 +19293,25 @@ Of course it is still possible to insert a real `\t` programmatically with the
           <instance-parameter name="view" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="gtksourceview/gtksourceview.c"
-                 line="5411">a #GtkSourceView.</doc>
+                 line="5458">a #GtkSourceView.</doc>
             <type name="View" c:type="GtkSourceView*"/>
           </instance-parameter>
           <parameter name="category" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="gtksourceview/gtksourceview.c"
-                 line="5412">the category.</doc>
+                 line="5459">the category.</doc>
             <type name="utf8" c:type="const gchar*"/>
           </parameter>
           <parameter name="attributes" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="gtksourceview/gtksourceview.c"
-                 line="5413">mark attributes.</doc>
+                 line="5460">mark attributes.</doc>
             <type name="MarkAttributes" c:type="GtkSourceMarkAttributes*"/>
           </parameter>
           <parameter name="priority" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="gtksourceview/gtksourceview.c"
-                 line="5414">priority of the category.</doc>
+                 line="5461">priority of the category.</doc>
             <type name="gint" c:type="gint"/>
           </parameter>
         </parameters>
@@ -19321,7 +19321,7 @@ Of course it is still possible to insert a real `\t` programmatically with the
               glib:set-property="right-margin-position">
         <doc xml:space="preserve"
              filename="gtksourceview/gtksourceview.c"
-             line="4849">Sets the position of the right margin in the given @view.</doc>
+             line="4896">Sets the position of the right margin in the given @view.</doc>
         <source-position filename="gtksourceview/gtksourceview.h" line="158"/>
         <return-value transfer-ownership="none">
           <type name="none" c:type="void"/>
@@ -19330,13 +19330,13 @@ Of course it is still possible to insert a real `\t` programmatically with the
           <instance-parameter name="view" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="gtksourceview/gtksourceview.c"
-                 line="4851">a #GtkSourceView.</doc>
+                 line="4898">a #GtkSourceView.</doc>
             <type name="View" c:type="GtkSourceView*"/>
           </instance-parameter>
           <parameter name="pos" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="gtksourceview/gtksourceview.c"
-                 line="4852">the width in characters where to position the right margin.</doc>
+                 line="4899">the width in characters where to position the right margin.</doc>
             <type name="guint" c:type="guint"/>
           </parameter>
         </parameters>
@@ -19346,7 +19346,7 @@ Of course it is still possible to insert a real `\t` programmatically with the
               glib:set-property="show-line-marks">
         <doc xml:space="preserve"
              filename="gtksourceview/gtksourceview.c"
-             line="3095">If %TRUE line marks will be displayed beside the text.</doc>
+             line="3141">If %TRUE line marks will be displayed beside the text.</doc>
         <source-position filename="gtksourceview/gtksourceview.h" line="163"/>
         <return-value transfer-ownership="none">
           <type name="none" c:type="void"/>
@@ -19355,13 +19355,13 @@ Of course it is still possible to insert a real `\t` programmatically with the
           <instance-parameter name="view" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="gtksourceview/gtksourceview.c"
-                 line="3097">a #GtkSourceView.</doc>
+                 line="3143">a #GtkSourceView.</doc>
             <type name="View" c:type="GtkSourceView*"/>
           </instance-parameter>
           <parameter name="show" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="gtksourceview/gtksourceview.c"
-                 line="3098">whether line marks should be displayed.</doc>
+                 line="3144">whether line marks should be displayed.</doc>
             <type name="gboolean" c:type="gboolean"/>
           </parameter>
         </parameters>
@@ -19371,7 +19371,7 @@ Of course it is still possible to insert a real `\t` programmatically with the
               glib:set-property="show-line-numbers">
         <doc xml:space="preserve"
              filename="gtksourceview/gtksourceview.c"
-             line="3016">If %TRUE line numbers will be displayed beside the text.</doc>
+             line="3062">If %TRUE line numbers will be displayed beside the text.</doc>
         <source-position filename="gtksourceview/gtksourceview.h" line="110"/>
         <return-value transfer-ownership="none">
           <type name="none" c:type="void"/>
@@ -19380,13 +19380,13 @@ Of course it is still possible to insert a real `\t` programmatically with the
           <instance-parameter name="view" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="gtksourceview/gtksourceview.c"
-                 line="3018">a #GtkSourceView.</doc>
+                 line="3064">a #GtkSourceView.</doc>
             <type name="View" c:type="GtkSourceView*"/>
           </instance-parameter>
           <parameter name="show" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="gtksourceview/gtksourceview.c"
-                 line="3019">whether line numbers should be displayed.</doc>
+                 line="3065">whether line numbers should be displayed.</doc>
             <type name="gboolean" c:type="gboolean"/>
           </parameter>
         </parameters>
@@ -19396,7 +19396,7 @@ Of course it is still possible to insert a real `\t` programmatically with the
               glib:set-property="show-right-margin">
         <doc xml:space="preserve"
              filename="gtksourceview/gtksourceview.c"
-             line="4803">If %TRUE a right margin is displayed.</doc>
+             line="4850">If %TRUE a right margin is displayed.</doc>
         <source-position filename="gtksourceview/gtksourceview.h" line="153"/>
         <return-value transfer-ownership="none">
           <type name="none" c:type="void"/>
@@ -19405,13 +19405,13 @@ Of course it is still possible to insert a real `\t` programmatically with the
           <instance-parameter name="view" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="gtksourceview/gtksourceview.c"
-                 line="4805">a #GtkSourceView.</doc>
+                 line="4852">a #GtkSourceView.</doc>
             <type name="View" c:type="GtkSourceView*"/>
           </instance-parameter>
           <parameter name="show" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="gtksourceview/gtksourceview.c"
-                 line="4806">whether to show a right margin.</doc>
+                 line="4853">whether to show a right margin.</doc>
             <type name="gboolean" c:type="gboolean"/>
           </parameter>
         </parameters>
@@ -19421,7 +19421,7 @@ Of course it is still possible to insert a real `\t` programmatically with the
               glib:set-property="smart-backspace">
         <doc xml:space="preserve"
              filename="gtksourceview/gtksourceview.c"
-             line="4877">When set to %TRUE, pressing the Backspace key will try to delete spaces
+             line="4924">When set to %TRUE, pressing the Backspace key will try to delete spaces
 up to the previous tab stop.</doc>
         <source-position filename="gtksourceview/gtksourceview.h" line="177"/>
         <return-value transfer-ownership="none">
@@ -19431,13 +19431,13 @@ up to the previous tab stop.</doc>
           <instance-parameter name="view" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="gtksourceview/gtksourceview.c"
-                 line="4879">a #GtkSourceView.</doc>
+                 line="4926">a #GtkSourceView.</doc>
             <type name="View" c:type="GtkSourceView*"/>
           </instance-parameter>
           <parameter name="smart_backspace" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="gtksourceview/gtksourceview.c"
-                 line="4880">whether to enable smart Backspace handling.</doc>
+                 line="4927">whether to enable smart Backspace handling.</doc>
             <type name="gboolean" c:type="gboolean"/>
           </parameter>
         </parameters>
@@ -19447,7 +19447,7 @@ up to the previous tab stop.</doc>
               glib:set-property="smart-home-end">
         <doc xml:space="preserve"
              filename="gtksourceview/gtksourceview.c"
-             line="4922">Set the desired movement of the cursor when HOME and END keys
+             line="4969">Set the desired movement of the cursor when HOME and END keys
 are pressed.</doc>
         <source-position filename="gtksourceview/gtksourceview.h" line="182"/>
         <return-value transfer-ownership="none">
@@ -19457,13 +19457,13 @@ are pressed.</doc>
           <instance-parameter name="view" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="gtksourceview/gtksourceview.c"
-                 line="4924">a #GtkSourceView.</doc>
+                 line="4971">a #GtkSourceView.</doc>
             <type name="View" c:type="GtkSourceView*"/>
           </instance-parameter>
           <parameter name="smart_home_end" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="gtksourceview/gtksourceview.c"
-                 line="4925">the desired behavior among #GtkSourceSmartHomeEndType.</doc>
+                 line="4972">the desired behavior among #GtkSourceSmartHomeEndType.</doc>
             <type name="SmartHomeEndType" c:type="GtkSourceSmartHomeEndType"/>
           </parameter>
         </parameters>
@@ -19473,7 +19473,7 @@ are pressed.</doc>
               glib:set-property="tab-width">
         <doc xml:space="preserve"
              filename="gtksourceview/gtksourceview.c"
-             line="3168">Sets the width of tabulation in characters.
+             line="3214">Sets the width of tabulation in characters.
 
 The #GtkTextBuffer still contains `\t` characters,
 but they can take a different visual width in a [class@View] widget.</doc>
@@ -19485,13 +19485,13 @@ but they can take a different visual width in a [class@View] widget.</doc>
           <instance-parameter name="view" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="gtksourceview/gtksourceview.c"
-                 line="3170">a #GtkSourceView.</doc>
+                 line="3216">a #GtkSourceView.</doc>
             <type name="View" c:type="GtkSourceView*"/>
           </instance-parameter>
           <parameter name="width" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="gtksourceview/gtksourceview.c"
-                 line="3171">width of tab in characters.</doc>
+                 line="3217">width of tab in characters.</doc>
             <type name="guint" c:type="guint"/>
           </parameter>
         </parameters>
@@ -19500,7 +19500,7 @@ but they can take a different visual width in a [class@View] widget.</doc>
               c:identifier="gtk_source_view_unindent_lines">
         <doc xml:space="preserve"
              filename="gtksourceview/gtksourceview.c"
-             line="3476">Removes one indentation level at the beginning of the
+             line="3522">Removes one indentation level at the beginning of the
 specified lines.</doc>
         <source-position filename="gtksourceview/gtksourceview.h" line="144"/>
         <return-value transfer-ownership="none">
@@ -19510,19 +19510,19 @@ specified lines.</doc>
           <instance-parameter name="view" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="gtksourceview/gtksourceview.c"
-                 line="3478">a #GtkSourceView.</doc>
+                 line="3524">a #GtkSourceView.</doc>
             <type name="View" c:type="GtkSourceView*"/>
           </instance-parameter>
           <parameter name="start" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="gtksourceview/gtksourceview.c"
-                 line="3479">#GtkTextIter of the first line to indent</doc>
+                 line="3525">#GtkTextIter of the first line to indent</doc>
             <type name="Gtk.TextIter" c:type="GtkTextIter*"/>
           </parameter>
           <parameter name="end" transfer-ownership="none">
             <doc xml:space="preserve"
                  filename="gtksourceview/gtksourceview.c"
-                 line="3480">#GtkTextIter of the last line to indent</doc>
+                 line="3526">#GtkTextIter of the last line to indent</doc>
             <type name="Gtk.TextIter" c:type="GtkTextIter*"/>
           </parameter>
         </parameters>
@@ -19831,8 +19831,8 @@ or the current line up or down by one line.</doc>
              filename="gtksourceview/gtksourceview.c"
              line="946">The signal is a keybinding which gets emitted when the user initiates moving a word.
 
-The default binding key is Alt+Left/Right Arrow and moves the current selection, or the current
-word by one word.</doc>
+The default binding key is Alt+Left/Right Arrow on platforms other than macOS.
+It moves the current selection, or the current word by one word.</doc>
         <return-value transfer-ownership="none">
           <type name="none" c:type="void"/>
         </return-value>
@@ -20006,13 +20006,13 @@ home/end.</doc>
             <parameter name="view" transfer-ownership="none">
               <doc xml:space="preserve"
                    filename="gtksourceview/gtksourceview.c"
-                   line="5668">a #GtkSourceView</doc>
+                   line="5715">a #GtkSourceView</doc>
               <type name="View" c:type="GtkSourceView*"/>
             </parameter>
             <parameter name="snippet" transfer-ownership="none">
               <doc xml:space="preserve"
                    filename="gtksourceview/gtksourceview.c"
-                   line="5669">a #GtkSourceSnippet</doc>
+                   line="5716">a #GtkSourceSnippet</doc>
               <type name="Snippet" c:type="GtkSourceSnippet*"/>
             </parameter>
             <parameter name="location"
@@ -20021,7 +20021,7 @@ home/end.</doc>
                        allow-none="1">
               <doc xml:space="preserve"
                    filename="gtksourceview/gtksourceview.c"
-                   line="5670">a #GtkTextIter or %NULL for the cursor position</doc>
+                   line="5717">a #GtkTextIter or %NULL for the cursor position</doc>
               <type name="Gtk.TextIter" c:type="GtkTextIter*"/>
             </parameter>
           </parameters>
@@ -20391,12 +20391,12 @@ is the same as or newer than the passed-in version.</doc>
               moved-to="Encoding.get_all">
       <doc xml:space="preserve"
            filename="gtksourceview/gtksourceencoding.c"
-           line="342">Gets all encodings.</doc>
+           line="358">Gets all encodings for which conversion to and from UTF-8 is available.</doc>
       <source-position filename="gtksourceview/gtksourceencoding.h" line="51"/>
       <return-value transfer-ownership="container">
         <doc xml:space="preserve"
              filename="gtksourceview/gtksourceencoding.c"
-             line="347">a list of
+             line="363">a list of
 all #GtkSourceEncoding's. Free with g_slist_free().</doc>
         <type name="GLib.SList" c:type="GSList*">
           <type name="Encoding"/>
@@ -20408,14 +20408,14 @@ all #GtkSourceEncoding's. Free with g_slist_free().</doc>
               moved-to="Encoding.get_current">
       <doc xml:space="preserve"
            filename="gtksourceview/gtksourceencoding.c"
-           line="377">Gets the #GtkSourceEncoding for the current locale.
+           line="402">Gets the #GtkSourceEncoding for the current locale.
 
 See also [func@GLib.get_charset].</doc>
       <source-position filename="gtksourceview/gtksourceencoding.h" line="49"/>
       <return-value transfer-ownership="none">
         <doc xml:space="preserve"
              filename="gtksourceview/gtksourceencoding.c"
-             line="384">the current locale encoding.</doc>
+             line="409">the current locale encoding.</doc>
         <type name="Encoding" c:type="const GtkSourceEncoding*"/>
       </return-value>
     </function>
@@ -20424,7 +20424,7 @@ See also [func@GLib.get_charset].</doc>
               moved-to="Encoding.get_default_candidates">
       <doc xml:space="preserve"
            filename="gtksourceview/gtksourceencoding.c"
-           line="590">Gets the list of default candidate encodings to try when loading a file.
+           line="611">Gets the list of default candidate encodings to try when loading a file.
 
 See [method@FileLoader.set_candidate_encodings].
 
@@ -20435,7 +20435,7 @@ locale encoding are guaranteed to be present in the returned list.</doc>
       <return-value transfer-ownership="container">
         <doc xml:space="preserve"
              filename="gtksourceview/gtksourceencoding.c"
-             line="601">the list of
+             line="622">the list of
 default candidate encodings. Free with g_slist_free().</doc>
         <type name="GLib.SList" c:type="GSList*">
           <type name="Encoding"/>
@@ -20447,13 +20447,13 @@ default candidate encodings. Free with g_slist_free().</doc>
               moved-to="Encoding.get_from_charset">
       <doc xml:space="preserve"
            filename="gtksourceview/gtksourceencoding.c"
-           line="301">Gets a #GtkSourceEncoding from a character set such as "UTF-8" or
+           line="309">Gets a #GtkSourceEncoding from a character set such as "UTF-8" or
 "ISO-8859-1".</doc>
       <source-position filename="gtksourceview/gtksourceencoding.h" line="39"/>
       <return-value transfer-ownership="none" nullable="1">
         <doc xml:space="preserve"
              filename="gtksourceview/gtksourceencoding.c"
-             line="308">the corresponding #GtkSourceEncoding, or %NULL
+             line="316">the corresponding #GtkSourceEncoding, or %NULL
 if not found.</doc>
         <type name="Encoding" c:type="const GtkSourceEncoding*"/>
       </return-value>
@@ -20461,7 +20461,7 @@ if not found.</doc>
         <parameter name="charset" transfer-ownership="none">
           <doc xml:space="preserve"
                filename="gtksourceview/gtksourceencoding.c"
-               line="303">a character set.</doc>
+               line="311">a character set.</doc>
           <type name="utf8" c:type="const gchar*"/>
         </parameter>
       </parameters>
@@ -20473,7 +20473,7 @@ if not found.</doc>
       <return-value transfer-ownership="none">
         <doc xml:space="preserve"
              filename="gtksourceview/gtksourceencoding.c"
-             line="369">the UTF-8 encoding.</doc>
+             line="394">the UTF-8 encoding.</doc>
         <type name="Encoding" c:type="const GtkSourceEncoding*"/>
       </return-value>
     </function>
